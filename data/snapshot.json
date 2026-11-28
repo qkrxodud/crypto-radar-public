@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-11-28T12:31:04Z",
+  "updatedAt": "2026-11-28T12:52:00Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -60,22 +60,8 @@
       "piCycleGap": "0.49",
       "historicalVolatility": "0.47",
       "btcClose": "60644.76",
-      "macd": {
-        "macdLine": "-4400.78",
-        "signalLine": "-4523.40",
-        "histogram": "122.63",
-        "crossType": "NONE",
-        "crossLabel": "크로스 없음",
-        "bullish": false
-      },
-      "adx": {
-        "adx": "50.6",
-        "plusDi": "11.1",
-        "minusDi": "35.1",
-        "strength": "STRONG_DOWN",
-        "strengthLabel": "강한 하락 추세",
-        "trending": true
-      },
+      "macd": null,
+      "adx": null,
       "optionsSkew25d": "-12.97",
       "perpBasisSpread": "-0.0518",
       "errorMessage": null
@@ -424,12 +410,7 @@
       ],
       "cumulativeFunding7d": "0.0001",
       "cumulativeFunding30d": "0.001631",
-      "ivRv": {
-        "iv": "41.46",
-        "rv": "47.00",
-        "spread": "-5.55",
-        "label": "저평가"
-      },
+      "ivRv": null,
       "fearGreedMa": {
         "currentFg": 12,
         "fgMa30": "24.9",
@@ -2531,52 +2512,31 @@
       "hasData": true
     },
     "api_bitcoin_mempool": {
-      "hasData": true,
-      "txCount": 48494,
-      "vsizeMb": "27.50",
-      "totalFeeBtc": "0.0491",
-      "congestionLevel": "보통 — 정상 대기열",
-      "congestionClass": "text-gray-300",
-      "errorMessage": null
+      "hasData": false,
+      "txCount": null,
+      "vsizeMb": null,
+      "totalFeeBtc": null,
+      "congestionLevel": null,
+      "congestionClass": null,
+      "errorMessage": "No mempool data available"
     },
     "api_bitcoin_mining_pools": {
-      "hasData": true,
-      "pools": [
-        {
-          "name": "Foundry USA",
-          "sharePct": "24.40"
-        },
-        {
-          "name": "AntPool",
-          "sharePct": "23.05"
-        },
-        {
-          "name": "F2Pool",
-          "sharePct": "15.53"
-        },
-        {
-          "name": "ViaBTC",
-          "sharePct": "8.49"
-        },
-        {
-          "name": "SpiderPool",
-          "sharePct": "8.29"
-        }
-      ],
-      "top3Concentration": "62.98",
-      "signal": "집중도 위험 -- 51% 공격 리스크 상승",
-      "signalClass": "text-red-400",
-      "errorMessage": null
+      "hasData": false,
+      "pools": null,
+      "top3Concentration": null,
+      "signal": null,
+      "signalClass": null,
+      "errorMessage": "No mining pool data available"
     },
     "api_bitcoin_lightning": {
-      "hasData": true,
-      "channelCount": 32536,
-      "nodeCount": 16228,
-      "capacityBtc": "3753.4053",
-      "avgChannelSizeBtc": "0.115362",
-      "signal": "Lightning 초기 단계 -- 채택률 모니터링 필요",
-      "signalClass": "text-gray-300",
-      "errorMessage": null
+      "hasData": false,
+      "channelCount": null,
+      "nodeCount": null,
+      "capacityBtc": null,
+      "avgChannelSizeBtc": null,
+      "signal": null,
+      "signalClass": null,
+      "errorMessage": "No Lightning Network data available"
     },
     "api_dashboard_buy_timing": {
       "hasData": true,
@@ -5690,191 +5650,62 @@
     },
     "api_ai_digest": {
       "hasData": true,
-      "generatedAt": "2026-11-28T12:30:57.578319Z",
+      "generatedAt": "2026-11-28T12:52:00.102905Z",
       "compositeScore": 66,
       "tone": "NEUTRAL",
       "toneDisplay": "중립",
       "toneHexColor": "#FBBF24",
-      "modelName": "gpt-4o-mini",
+      "modelName": "gpt-4o-mini (fallback)",
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "매집 우세를 보이나 심리적 공포가 여전히 존재함."
-        },
-        {
-          "type": "RISK",
-          "content": "시장 심리가 극단적 공포 상태로, 추가 하락 가능성 있음."
-        },
-        {
-          "type": "RISK",
-          "content": "BTC 도미넌스가 높은 상황에서 알트코인 투자 리스크 증가."
+          "content": "종합 66점 중립 톤. LLM 미가용으로 룰 기반 요약을 제공합니다."
         },
         {
           "type": "ACTION",
-          "content": "매수 기회를 노리되, 손절매 설정 필수."
+          "content": "매수 우호 구간 — DCA 비중 유지 또는 소폭 확대 고려."
         },
         {
           "type": "ACTION",
-          "content": "포트폴리오 다각화로 리스크 분산 고려."
+          "content": "BTC 도미넌스 55% 이상 — 알트 비중 축소 검토."
         }
       ],
       "errorMessage": null
     },
     "api_ai_digest_en": {
       "hasData": true,
-      "generatedAt": "2026-11-28T12:30:59.774337Z",
+      "generatedAt": "2026-11-28T12:52:00.111898Z",
       "compositeScore": 66,
       "tone": "NEUTRAL",
       "toneDisplay": "Neutral",
       "toneHexColor": "#FBBF24",
-      "modelName": "gpt-4o-mini",
+      "modelName": "gpt-4o-mini (fallback)",
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "Market shows accumulation strength but is still in a fearful state."
-        },
-        {
-          "type": "RISK",
-          "content": "Low RSI values indicate potential oversold conditions."
-        },
-        {
-          "type": "RISK",
-          "content": "High BTC dominance suggests altcoin weakness."
+          "content": "Composite 66 pts, Neutral tone. Rule-based summary provided (LLM unavailable)."
         },
         {
           "type": "ACTION",
-          "content": "Consider accumulating BTC for long-term hold."
+          "content": "Buy-favorable zone -- maintain or slightly increase DCA allocation."
         },
         {
           "type": "ACTION",
-          "content": "Monitor market sentiment for potential reversals."
+          "content": "BTC dominance above 55% -- consider trimming altcoin allocation."
         }
       ],
       "errorMessage": null
     },
     "api_ai_news_sentiment": {
       "hasData": true,
-      "generatedAt": "2026-11-28T12:31:02.952274Z",
-      "compositeScore": "0.106",
+      "generatedAt": "2026-11-28T12:52:00.137458Z",
+      "compositeScore": "0",
       "label": "NEUTRAL",
       "labelDisplay": "중립",
       "labelHexColor": "#FBBF24",
-      "scoredCount": 16,
-      "modelName": "gpt-4o-mini",
-      "items": [
-        {
-          "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-          "publishedAt": "2026-11-28T09:32:51Z",
-          "score": "-0.6"
-        },
-        {
-          "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
-          "publishedAt": "2026-11-27T13:19:10Z",
-          "score": "0.0"
-        },
-        {
-          "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-          "publishedAt": "2026-11-27T12:16:07Z",
-          "score": "-0.4"
-        },
-        {
-          "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
-          "publishedAt": "2026-11-27T11:45:47Z",
-          "score": "0.5"
-        },
-        {
-          "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-          "publishedAt": "2026-11-27T11:34:37Z",
-          "score": "-0.2"
-        },
-        {
-          "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-          "publishedAt": "2026-11-27T11:22:42Z",
-          "score": "0.3"
-        },
-        {
-          "title": "Injective asks SEC to allow order books for tokenized stock trading",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-          "publishedAt": "2026-11-27T11:07:17Z",
-          "score": "0.2"
-        },
-        {
-          "title": "Brazilâs stock exchange teams up with major banks to launch real-pegged stablecoin",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-          "publishedAt": "2026-11-27T10:51:27Z",
-          "score": "0.4"
-        },
-        {
-          "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-11-28T10:31:00Z",
-          "score": "0.3"
-        },
-        {
-          "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-11-28T07:43:00Z",
-          "score": "0.6"
-        },
-        {
-          "title": "Here’s what happened in crypto today",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-11-27T22:12:51Z",
-          "score": "0.0"
-        },
-        {
-          "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-11-27T21:15:29Z",
-          "score": "0.4"
-        },
-        {
-          "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-11-27T19:23:00Z",
-          "score": "0.5"
-        },
-        {
-          "title": "China sets March 2027 rollout for blockchain identity regulations",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-11-27T17:37:23Z",
-          "score": "0.2"
-        },
-        {
-          "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-11-27T16:48:51Z",
-          "score": "-0.5"
-        },
-        {
-          "title": "What was Coinbase worth while Nasdaq was closed?",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-11-27T14:40:54Z",
-          "score": "0.0"
-        }
-      ],
+      "scoredCount": 0,
+      "modelName": "gpt-4o-mini (no-feed)",
+      "items": [],
       "errorMessage": null
     },
     "api_analysis_score_history": {
@@ -6706,8 +6537,8 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 193063.49,
-      "currentPrice": 60342.35,
-      "deviationPct": -68.74,
+      "currentPrice": 60237.47,
+      "deviationPct": -68.8,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
@@ -6905,17 +6736,17 @@
       "hasData": true
     },
     "api_expert_sth_cost_basis": {
-      "sthCostBasis": 72827.57,
-      "currentPrice": 60342.35,
-      "priceToSthRatio": 0.8286,
-      "premiumPct": -17.14,
+      "sthCostBasis": null,
+      "currentPrice": null,
+      "priceToSthRatio": null,
+      "premiumPct": null,
       "signal": {
-        "name": "BELOW_BAND",
-        "description": "STH 원가 디스카운트 — 저점 매집 구간"
+        "name": "IN_BAND",
+        "description": "STH 원가 밴드 내 — 중립"
       },
       "isAboveCostBasis": false,
-      "isAvailable": true,
-      "method": "온체인 실측 STH 실현가 (bitcoin-data.com)"
+      "isAvailable": false,
+      "method": "데이터 부족"
     },
     "api_analysis_season_scores": {
       "btcSeasonScore": 55,
@@ -6929,7 +6760,7 @@
       "hasData": true
     },
     "api_expert_dry_powder": {
-      "gaugeScore": 88.6,
+      "gaugeScore": 70.0,
       "level": {
         "name": "HIGH_FUEL",
         "description": "높은 매수연료 — 강세 기대"
