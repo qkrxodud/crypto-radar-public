@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-02T13:37:44Z",
+  "updatedAt": "2026-12-02T13:58:00Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -61,9 +61,9 @@
       "historicalVolatility": "0.43",
       "btcClose": "59817.10",
       "macd": {
-        "macdLine": "-3684.40",
-        "signalLine": "-4170.26",
-        "histogram": "485.85",
+        "macdLine": "-3691.59",
+        "signalLine": "-4171.70",
+        "histogram": "480.10",
         "crossType": "NONE",
         "crossLabel": "크로스 없음",
         "bullish": false
@@ -421,10 +421,10 @@
       "cumulativeFunding7d": "0.0002",
       "cumulativeFunding30d": "0.001551",
       "ivRv": {
-        "iv": "48.35",
+        "iv": "45.13",
         "rv": "43.00",
-        "spread": "+5.35",
-        "label": "과대"
+        "spread": "+2.13",
+        "label": "균형"
       },
       "fearGreedMa": {
         "currentFg": 12,
@@ -2528,9 +2528,9 @@
     },
     "api_bitcoin_mempool": {
       "hasData": true,
-      "txCount": 64888,
-      "vsizeMb": "29.97",
-      "totalFeeBtc": "0.0545",
+      "txCount": 66796,
+      "vsizeMb": "30.71",
+      "totalFeeBtc": "0.0620",
       "congestionLevel": "혼잡 — 수수료 상승 중",
       "congestionClass": "text-yellow-400",
       "errorMessage": null
@@ -2540,11 +2540,11 @@
       "pools": [
         {
           "name": "Foundry USA",
-          "sharePct": "25.16"
+          "sharePct": "25.05"
         },
         {
           "name": "AntPool",
-          "sharePct": "22.22"
+          "sharePct": "22.43"
         },
         {
           "name": "F2Pool",
@@ -2559,17 +2559,17 @@
           "sharePct": "7.97"
         }
       ],
-      "top3Concentration": "63.31",
+      "top3Concentration": "63.41",
       "signal": "집중도 위험 -- 51% 공격 리스크 상승",
       "signalClass": "text-red-400",
       "errorMessage": null
     },
     "api_bitcoin_lightning": {
       "hasData": true,
-      "channelCount": 32536,
-      "nodeCount": 16228,
-      "capacityBtc": "3753.4053",
-      "avgChannelSizeBtc": "0.115362",
+      "channelCount": 41087,
+      "nodeCount": 17437,
+      "capacityBtc": "4896.6034",
+      "avgChannelSizeBtc": "0.119176",
       "signal": "Lightning 초기 단계 -- 채택률 모니터링 필요",
       "signalClass": "text-gray-300",
       "errorMessage": null
@@ -4233,63 +4233,63 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "59910.60",
-      "openInterestUsd": "6213131481.75393400",
-      "longAccountRatio": "0.7383",
-      "shortAccountRatio": "0.2617",
-      "downsideLiquidationUsd": "4587154972.98",
-      "upsideLiquidationUsd": "1625976508.78",
+      "currentPrice": "59828.00",
+      "openInterestUsd": "6208597289.45520000",
+      "longAccountRatio": "0.7379",
+      "shortAccountRatio": "0.2621",
+      "downsideLiquidationUsd": "4581323939.89",
+      "upsideLiquidationUsd": "1627273349.57",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "53919.54",
+          "price": "53845.20",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1834861989.19"
+          "notionalUsd": "1832529575.96"
         },
         {
-          "price": "65901.66",
+          "price": "65810.80",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "650390603.51"
+          "notionalUsd": "650909339.83"
         },
         {
-          "price": "57514.18",
+          "price": "57434.88",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1605504240.54"
+          "notionalUsd": "1603463378.96"
         },
         {
-          "price": "62307.02",
+          "price": "62221.12",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "569091778.07"
+          "notionalUsd": "569545672.35"
         },
         {
-          "price": "58712.39",
+          "price": "58631.44",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "917430994.60"
+          "notionalUsd": "916264787.98"
         },
         {
-          "price": "61108.81",
+          "price": "61024.56",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "325195301.76"
+          "notionalUsd": "325454669.91"
         },
         {
-          "price": "59311.49",
+          "price": "59229.72",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "229357748.65"
+          "notionalUsd": "229066196.99"
         },
         {
-          "price": "60509.71",
+          "price": "60426.28",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "81298825.44"
+          "notionalUsd": "81363667.48"
         }
       ],
       "errorMessage": null
@@ -5686,7 +5686,7 @@
     },
     "api_ai_digest": {
       "hasData": true,
-      "generatedAt": "2026-12-02T13:37:38.060870Z",
+      "generatedAt": "2026-12-02T13:57:53.146648Z",
       "compositeScore": 65,
       "tone": "NEUTRAL",
       "toneDisplay": "중립",
@@ -5695,30 +5695,30 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "현재 매집 우세로 보이나 심리 지표가 낮아 조심스러운 접근이 필요하다."
+          "content": "매집 우세가 나타나지만 공포 심리가 지배적이다."
         },
         {
           "type": "RISK",
-          "content": "공포탐욕 지수가 12로 극단적인 공포를 나타내고 있다."
+          "content": "낮은 RSI 수치로 인해 추가 하락 가능성이 존재한다."
         },
         {
           "type": "RISK",
-          "content": "RSI 지표가 모두 30 이하로 과매도 상태이다."
+          "content": "BTC 도미넌스가 높아 알트코인 시장에 부정적 영향을 미칠 수 있다."
         },
         {
           "type": "ACTION",
-          "content": "매수 기회를 염두에 두되, 포지션 크기를 제한하라."
+          "content": "매수 기회를 노리되 손절매 설정을 권장한다."
         },
         {
           "type": "ACTION",
-          "content": "시장 심리를 주의 깊게 모니터링하라."
+          "content": "시장 심리를 주의 깊게 관찰하며 추가 매수 여부를 결정하라."
         }
       ],
       "errorMessage": null
     },
     "api_ai_digest_en": {
       "hasData": true,
-      "generatedAt": "2026-12-02T13:37:40.564797Z",
+      "generatedAt": "2026-12-02T13:57:55.709663Z",
       "compositeScore": 65,
       "tone": "NEUTRAL",
       "toneDisplay": "Neutral",
@@ -5727,31 +5727,31 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "Market sentiment indicates accumulation dominance despite bearish signals."
+          "content": "Market sentiment shows accumulation dominance, but indicators suggest caution."
         },
         {
           "type": "RISK",
-          "content": "Low RSI values suggest potential oversold conditions."
+          "content": "Low RSI values indicate potential oversold conditions."
         },
         {
           "type": "RISK",
-          "content": "High BTC dominance may limit altcoin growth."
+          "content": "High BTC dominance may limit altcoin performance."
         },
         {
           "type": "ACTION",
-          "content": "Consider accumulating BTC during this accumulation phase."
+          "content": "Consider accumulating BTC during this consolidation phase."
         },
         {
           "type": "ACTION",
-          "content": "Monitor market sentiment for potential reversal signals."
+          "content": "Monitor macroeconomic indicators for potential impacts on market trends."
         }
       ],
       "errorMessage": null
     },
     "api_ai_news_sentiment": {
       "hasData": true,
-      "generatedAt": "2026-12-02T13:37:43.666619Z",
-      "compositeScore": "-0.050",
+      "generatedAt": "2026-12-02T13:57:59.078578Z",
+      "compositeScore": "-0.063",
       "label": "NEUTRAL",
       "labelDisplay": "중립",
       "labelHexColor": "#FBBF24",
@@ -5759,18 +5759,25 @@
       "modelName": "gpt-4o-mini",
       "items": [
         {
+          "title": "Trump-linked USD1âs administrator moves $28 million out of Binance hackerâs wallet",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+          "publishedAt": "2026-12-02T13:45:23Z",
+          "score": "-0.5"
+        },
+        {
           "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
           "publishedAt": "2026-12-02T13:09:40Z",
-          "score": "0.2"
+          "score": "0.4"
         },
         {
           "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
           "publishedAt": "2026-12-02T12:33:53Z",
-          "score": "-0.5"
+          "score": "-0.7"
         },
         {
           "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
@@ -5791,7 +5798,7 @@
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
           "publishedAt": "2026-12-02T11:22:38Z",
-          "score": "0.1"
+          "score": "0.2"
         },
         {
           "title": "Worldâs second-largest Perp DEX opens registrations for its VAR token airdrop",
@@ -5808,25 +5815,25 @@
           "score": "0.0"
         },
         {
-          "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-          "publishedAt": "2026-12-02T07:03:17Z",
-          "score": "-0.7"
+          "title": "Here’s what happened in crypto today",
+          "source": "CoinTelegraph",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedAt": "2026-12-02T13:50:25Z",
+          "score": "0.1"
         },
         {
           "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-02T13:30:00Z",
-          "score": "0.4"
+          "score": "0.5"
         },
         {
           "title": "At least a fifth of French adults have dabbled in crypto, AMF finds",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-02T12:38:26Z",
-          "score": "0.5"
+          "score": "0.3"
         },
         {
           "title": "Dutch cop jailed for stealing crypto using police records",
@@ -5847,28 +5854,21 @@
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-02T10:32:23Z",
-          "score": "-0.2"
+          "score": "-0.5"
         },
         {
           "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-02T09:51:47Z",
-          "score": "0.3"
+          "score": "0.4"
         },
         {
           "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-02T08:32:09Z",
-          "score": "-0.5"
-        },
-        {
-          "title": "Here’s what happened in crypto today",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-12-02T06:00:00Z",
-          "score": "0.0"
+          "score": "-0.8"
         }
       ],
       "errorMessage": null
@@ -6702,8 +6702,8 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 193754.92,
-      "currentPrice": 60744.28,
-      "deviationPct": -68.65,
+      "currentPrice": 60659.91,
+      "deviationPct": -68.69,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
@@ -6902,9 +6902,9 @@
     },
     "api_expert_sth_cost_basis": {
       "sthCostBasis": 72125.11,
-      "currentPrice": 60744.28,
-      "priceToSthRatio": 0.8422,
-      "premiumPct": -15.78,
+      "currentPrice": 60659.91,
+      "priceToSthRatio": 0.841,
+      "premiumPct": -15.9,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
