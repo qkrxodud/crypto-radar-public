@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-05T23:36:11Z",
+  "updatedAt": "2026-12-05T23:56:24Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -61,9 +61,9 @@
       "historicalVolatility": "0.69",
       "btcClose": "45175.78",
       "macd": {
-        "macdLine": "-5725.19",
-        "signalLine": "-4600.85",
-        "histogram": "-1124.34",
+        "macdLine": "-5694.71",
+        "signalLine": "-4594.75",
+        "histogram": "-1099.96",
         "crossType": "NONE",
         "crossLabel": "크로스 없음",
         "bullish": false
@@ -425,9 +425,9 @@
       "cumulativeFunding7d": "0.0004",
       "cumulativeFunding30d": "0.001559",
       "ivRv": {
-        "iv": "145.73",
+        "iv": "113.34",
         "rv": "69.00",
-        "spread": "+76.73",
+        "spread": "+44.34",
         "label": "과대"
       },
       "fearGreedMa": {
@@ -2532,9 +2532,9 @@
     },
     "api_bitcoin_mempool": {
       "hasData": true,
-      "txCount": 84655,
-      "vsizeMb": "31.63",
-      "totalFeeBtc": "0.0453",
+      "txCount": 86064,
+      "vsizeMb": "32.34",
+      "totalFeeBtc": "0.0661",
       "congestionLevel": "혼잡 — 수수료 상승 중",
       "congestionClass": "text-yellow-400",
       "errorMessage": null
@@ -2556,7 +2556,7 @@
         },
         {
           "name": "ViaBTC",
-          "sharePct": "8.67"
+          "sharePct": "8.56"
         },
         {
           "name": "SpiderPool",
@@ -2570,10 +2570,10 @@
     },
     "api_bitcoin_lightning": {
       "hasData": true,
-      "channelCount": 32536,
-      "nodeCount": 16228,
-      "capacityBtc": "3753.4053",
-      "avgChannelSizeBtc": "0.115362",
+      "channelCount": 41087,
+      "nodeCount": 17437,
+      "capacityBtc": "4896.6034",
+      "avgChannelSizeBtc": "0.119176",
       "signal": "Lightning 초기 단계 -- 채택률 모니터링 필요",
       "signalClass": "text-gray-300",
       "errorMessage": null
@@ -4237,63 +4237,63 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "42659.80",
-      "openInterestUsd": "4888897048.89420000",
-      "longAccountRatio": "0.7522",
-      "shortAccountRatio": "0.2478",
-      "downsideLiquidationUsd": "3677428360.18",
-      "upsideLiquidationUsd": "1211468688.72",
+      "currentPrice": "43037.80",
+      "openInterestUsd": "4913927509.27480000",
+      "longAccountRatio": "0.7553",
+      "shortAccountRatio": "0.2447",
+      "downsideLiquidationUsd": "3711489447.76",
+      "upsideLiquidationUsd": "1202438061.52",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "38393.82",
+          "price": "38734.02",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1470971344.07"
+          "notionalUsd": "1484595779.10"
         },
         {
-          "price": "46925.78",
+          "price": "47341.58",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "484587475.49"
+          "notionalUsd": "480975224.61"
         },
         {
-          "price": "40953.41",
+          "price": "41316.29",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1287099926.06"
+          "notionalUsd": "1299021306.71"
         },
         {
-          "price": "44366.19",
+          "price": "44759.31",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "424014041.05"
+          "notionalUsd": "420853321.53"
         },
         {
-          "price": "41806.60",
+          "price": "42177.04",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "735485672.04"
+          "notionalUsd": "742297889.55"
         },
         {
-          "price": "43513.00",
+          "price": "43898.56",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "242293737.74"
+          "notionalUsd": "240487612.30"
         },
         {
-          "price": "42233.20",
+          "price": "42607.42",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "183871418.01"
+          "notionalUsd": "185574472.39"
         },
         {
-          "price": "43086.40",
+          "price": "43468.18",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "60573434.44"
+          "notionalUsd": "60121903.08"
         }
       ],
       "errorMessage": null
@@ -5690,7 +5690,7 @@
     },
     "api_ai_digest": {
       "hasData": true,
-      "generatedAt": "2026-12-05T23:36:06.155885Z",
+      "generatedAt": "2026-12-05T23:56:18.702013Z",
       "compositeScore": 66,
       "tone": "NEUTRAL",
       "toneDisplay": "중립",
@@ -5699,30 +5699,30 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "현재 시장은 매집 우세를 보이며, 심리 지표는 공포에 가까운 상태이다."
+          "content": "현재 매집 우세로 보이나, 공포 심리가 지배적이다."
         },
         {
           "type": "RISK",
-          "content": "낮은 RSI 수치로 인해 매도 압력이 지속될 가능성이 있다."
+          "content": "낮은 RSI 수치로 인해 추가 하락 가능성이 존재한다."
         },
         {
           "type": "RISK",
-          "content": "BTC 도미넌스가 54로 높은 수준을 유지하고 있어 알트코인에 대한 투자 심리가 약할 수 있다."
+          "content": "BTC 도미넌스가 높아 알트코인에 대한 투자 심리가 약하다."
         },
         {
           "type": "ACTION",
-          "content": "단기 매매보다는 장기 보유 전략을 고려해야 한다."
+          "content": "매집 우세를 고려해 소량 매수 전략을 검토하라."
         },
         {
           "type": "ACTION",
-          "content": "시장의 심리 변화를 주의 깊게 관찰하며 매수 기회를 모색하라."
+          "content": "시장 심리를 주의 깊게 관찰하며 추가 매수 시점을 결정하라."
         }
       ],
       "errorMessage": null
     },
     "api_ai_digest_en": {
       "hasData": true,
-      "generatedAt": "2026-12-05T23:36:08.052269Z",
+      "generatedAt": "2026-12-05T23:56:20.690365Z",
       "compositeScore": 66,
       "tone": "NEUTRAL",
       "toneDisplay": "Neutral",
@@ -5731,7 +5731,7 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "The market shows a dominant accumulation phase with mixed indicators suggesting cautious optimism."
+          "content": "The market shows a bullish accumulation phase despite low sentiment indicators."
         },
         {
           "type": "RISK",
@@ -5743,18 +5743,18 @@
         },
         {
           "type": "ACTION",
-          "content": "Consider accumulating BTC during this accumulation phase."
+          "content": "Consider accumulating BTC for long-term gains."
         },
         {
           "type": "ACTION",
-          "content": "Monitor market sentiment closely for shifts in fear and greed."
+          "content": "Monitor sentiment indicators for potential market shifts."
         }
       ],
       "errorMessage": null
     },
     "api_ai_news_sentiment": {
       "hasData": true,
-      "generatedAt": "2026-12-05T23:36:09.952024Z",
+      "generatedAt": "2026-12-05T23:56:23.248628Z",
       "compositeScore": "-0.131",
       "label": "NEUTRAL",
       "labelDisplay": "중립",
@@ -5844,21 +5844,21 @@
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-05T07:46:00Z",
-          "score": "-0.4"
+          "score": "-0.3"
         },
         {
           "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-04T22:46:06Z",
-          "score": "-0.3"
+          "score": "-0.4"
         },
         {
           "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-04T21:48:33Z",
-          "score": "0.1"
+          "score": "0.2"
         },
         {
           "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
@@ -5872,7 +5872,7 @@
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-04T20:39:45Z",
-          "score": "0.2"
+          "score": "0.1"
         }
       ],
       "errorMessage": null
@@ -6706,8 +6706,8 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 194448.4,
-      "currentPrice": 44533.85,
-      "deviationPct": -77.1,
+      "currentPrice": 45003.6,
+      "deviationPct": -76.86,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
@@ -6906,9 +6906,9 @@
     },
     "api_expert_sth_cost_basis": {
       "sthCostBasis": 71873.78,
-      "currentPrice": 44533.85,
-      "priceToSthRatio": 0.6196,
-      "premiumPct": -38.04,
+      "currentPrice": 45002.84,
+      "priceToSthRatio": 0.6261,
+      "premiumPct": -37.39,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
