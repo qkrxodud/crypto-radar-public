@@ -608,6 +608,7 @@
             <span class="hero-price" id="heroPrice">BTC $43,315 · 일봉 종가</span>
           </div>
           <div id="heroCaution" style="display:none;font-size:12px;margin-top:6px;line-height:1.5"></div>
+          <div id="heroCrash" style="display:none;font-size:12px;margin-top:8px;line-height:1.55;padding:8px 10px;border-radius:8px;border:1px solid var(--line)"></div>
           <div id="heroCycle" style="display:none;font-size:12px;color:var(--t2);margin-top:6px;line-height:1.5"></div>
           <details class="hero-more" id="heroMore">
             <summary data-en="Why this verdict — history, percentile, other clocks">판정 근거 펼치기 — 과거 확률·백분위·다른 시계</summary>
@@ -1430,6 +1431,26 @@ async function init(){
       }
     }
   }catch(e){console.warn('[dashboard] timing-verdict render failed:',e&&e.message);}
+  /* [V17-N3] 급락 국면 배너 — 사전 고정 조건(일봉 7일 ≤ −20%) 발동일에만. 표본 30일 미만 시계는 분포 대신 에피소드 날짜 */
+  try{
+    var cr=(d.api_dashboard_timing_verdict||{}).crashRegime;
+    var crEn=window.BTCI18N&&window.BTCI18N.lang==='en';
+    if(cr&&cr.active){
+      var hcr=ge('heroCrash');hcr.style.display='';hcr.style.borderColor=RED;hcr.style.background=RED+'12';
+      var crRows=(cr.outcomes||[]).map(function(o){
+        var hd=o.horizonDays+T({ko:'일 뒤 ',en:'d later '});
+        if(!o.distributionShown) return hd+'<span style="color:var(--t3)">'+T({ko:'표본 '+o.sampleDays+'일 — 분포 생략',en:'n='+o.sampleDays+' days — distribution omitted'})+'</span>';
+        return hd+T({ko:'상승 ',en:'up '})+'<b>'+o.upRate+'</b> <span style="color:var(--t3)">('+T({ko:'기준 ',en:'base '})+o.baseUpRate+')</span> · '+T({ko:'중앙 ',en:'median '})+o.median+' · '+T({ko:'하위10% ',en:'bottom 10% '})+o.p10;
+      });
+      var anyHidden=(cr.outcomes||[]).some(function(o){return !o.distributionShown;});
+      var epDates=(cr.episodes||[]).map(function(e){return e.startDate;}).join(', ');
+      hcr.innerHTML='<b style="color:'+RED+'">🚨 '+T({ko:'급락 국면 — 7일 '+cr.latestReturn7d+' ('+cr.episodeStart+'부터)',en:'Crash regime — 7-day '+cr.latestReturn7d+' (since '+cr.episodeStart+')'})+'</b>'
+        +'<br><span style="color:var(--t3)">'+T({ko:'조건: '+cr.condition+' · 과거 같은 조건이던 날 '+cr.triggerDayCount+'일(에피소드 '+cr.episodeCount+'회) 이후:',en:'Condition: daily-close 7-day return of −20% or worse (fixed in advance) · after the '+cr.triggerDayCount+' past days that met it ('+cr.episodeCount+' episodes):'})+'</span>'
+        +'<br>'+crRows.join('<br>')
+        +(anyHidden&&epDates?'<br><span style="color:var(--t3)">'+T({ko:'과거 에피소드 시작일: ',en:'Past episode start dates: '})+epDates+'</span>':'')
+        +'<br><span style="font-size:11.5px;color:var(--t3)">'+T({ko:cr.note,en:'Trigger days run back-to-back, so the samples are not independent. Horizons with fewer than 30 sample days show dates only. Not a trading signal.'})+'</span>';
+    }
+  }catch(e){console.warn('[dashboard] crash-regime render failed:',e&&e.message);}
   /* [V17-N1] 사이클 낙폭 위치 — 사상 최고가 대비 낙폭·경과일과 과거 약세장 비교 (예측 아님, 위치 정보) */
   try{
     var cdd=(d.api_dashboard_timing_verdict||{}).cycleDrawdown;
