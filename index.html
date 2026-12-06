@@ -1200,7 +1200,10 @@ function barChart(id,values,colors){
 }
 
 /* ── 이중 축 오버레이 차트: 점수(좌축 0–100 고정) × 가격(우축 min–max) ── */
-function dualChart(id,scores,prices){
+function PROV_TIP(){return T({ko:'부분 수집일 — 일부 지표만 수집돼 점수가 높게 계산됨(잠정)',en:'Partial collection day — only some indicators were collected, so the score came out high (provisional)'});}
+// prov: 점별 잠정(부분 수집일) 여부 — 잠정 점에서 점수선을 끊고 속이 빈 회색 점으로 표시 (V17-05)
+function dualChart(id,scores,prices,prov){
+  prov=prov||[];
   var c=ge(id);if(!c||!scores||!scores.length)return;
   var dpr=window.devicePixelRatio||1;
   var w=c.clientWidth||c.offsetWidth||600,h=c.clientHeight||225;
@@ -1232,17 +1235,41 @@ function dualChart(id,scores,prices){
   // 점수 영역 + 라인 (좌축, 앰버)
   var grad=ctx.createLinearGradient(0,pad.t,0,h);
   grad.addColorStop(0,AMBER+'33');grad.addColorStop(1,AMBER+'00');
-  ctx.beginPath();ctx.moveTo(X(0),Ys(scores[0]!=null?scores[0]:0));
-  for(i=1;i<n;i++){ctx.lineTo(X(i),Ys(scores[i]!=null?scores[i]:0));}
-  ctx.lineTo(X(n-1),h-pad.b);ctx.lineTo(X(0),h-pad.b);ctx.closePath();ctx.fillStyle=grad;ctx.fill();
-  ctx.beginPath();ctx.moveTo(X(0),Ys(scores[0]!=null?scores[0]:0));
-  for(i=1;i<n;i++){ctx.lineTo(X(i),Ys(scores[i]!=null?scores[i]:0));}
-  ctx.strokeStyle=AMBER;ctx.lineWidth=2.2;ctx.lineJoin='round';ctx.shadowColor=AMBER;ctx.shadowBlur=6;ctx.stroke();ctx.shadowBlur=0;
+  // 잠정 점이 아닌 연속 구간(run)마다 영역·선을 따로 그린다
+  var runs=[],cur=[];
+  for(i=0;i<n;i++){
+    if(prov[i]||scores[i]==null){if(cur.length)runs.push(cur);cur=[];continue;}
+    cur.push(i);
+  }
+  if(cur.length)runs.push(cur);
+  runs.forEach(function(r){
+    ctx.beginPath();ctx.moveTo(X(r[0]),Ys(scores[r[0]]));
+    r.forEach(function(j){ctx.lineTo(X(j),Ys(scores[j]));});
+    ctx.lineTo(X(r[r.length-1]),h-pad.b);ctx.lineTo(X(r[0]),h-pad.b);ctx.closePath();ctx.fillStyle=grad;ctx.fill();
+  });
+  runs.forEach(function(r){
+    ctx.beginPath();ctx.moveTo(X(r[0]),Ys(scores[r[0]]));
+    r.forEach(function(j){ctx.lineTo(X(j),Ys(scores[j]));});
+    if(r.length===1){ctx.arc(X(r[0]),Ys(scores[r[0]]),1.5,0,7);}
+    ctx.strokeStyle=AMBER;ctx.lineWidth=2.2;ctx.lineJoin='round';ctx.shadowColor=AMBER;ctx.shadowBlur=6;ctx.stroke();ctx.shadowBlur=0;
+  });
+  // 잠정 점: 속이 빈 회색 점
+  for(i=0;i<n;i++){
+    if(!prov[i]||scores[i]==null)continue;
+    ctx.beginPath();ctx.arc(X(i),Ys(scores[i]),3.4,0,7);
+    ctx.fillStyle='#11141a';ctx.fill();ctx.strokeStyle='#8b93a7';ctx.lineWidth=1.5;ctx.stroke();
+  }
+  // 잠정 점 위에 마우스를 올리면 사유 툴팁(title)
+  c.onmousemove=function(ev){
+    var rect=c.getBoundingClientRect();
+    var k=Math.round((ev.clientX-rect.left-pad.l)/iw*(n-1));
+    c.title=(k>=0&&k<n&&prov[k])?PROV_TIP():'';
+  };
   // 우축 가격 라벨(상/하) + 마지막 값 점
   ctx.fillStyle='#8ab4ff';ctx.font='10px monospace';ctx.textAlign='left';
   ctx.fillText('$'+Math.round(pmx).toLocaleString(LOC),w-pad.r+5,Yp(pmx)+8);
   ctx.fillText('$'+Math.round(pmn).toLocaleString(LOC),w-pad.r+5,Yp(pmn)-2);
-  var lastS=scores[n-1];if(lastS!=null){ctx.beginPath();ctx.arc(X(n-1),Ys(lastS),3.2,0,7);ctx.fillStyle=AMBER;ctx.fill();}
+  var lastS=scores[n-1];if(lastS!=null&&!prov[n-1]){ctx.beginPath();ctx.arc(X(n-1),Ys(lastS),3.2,0,7);ctx.fillStyle=AMBER;ctx.fill();}
 }
 
 /* ── 게이지 애니메이션 (둘레 C=386.4, dash=C*score/100) ── */
@@ -1521,7 +1548,8 @@ async function init(){
   var hist=cyc.score90History||[];
   var hist30=hist.slice(-30);
   var priceHist=hist30.map(function(e){return pf(e.btcClose);});
-  var scoreHist=hist30.map(function(e){return pf(e.score);});
+  // 잠정(부분 수집일) 점수는 고점처럼 보이므로 스파크라인에서 뺀다 (V17-05)
+  var scoreHist=hist30.filter(function(e){return !e.provisional;}).map(function(e){return pf(e.score);});
   var fgHist=prism.slice(-30).map(function(e){return pf(e.fearGreed);});
 
   var wAvg=pf(m.weeklyAverageScore);
@@ -1976,9 +2004,12 @@ async function init(){
     var shScores=pJ(sh.scoreHistoryScores).map(pf);
     var shPrices=pJ(sh.scoreHistoryBtcPrices).map(pf);
     var shLabels=pJ(sh.scoreHistoryLabels);
+    var shProv=sh.scoreHistoryProvisional||[];
     if(sh.hasData&&shScores.length>=30){
-      ge('shMeta').textContent=shLabels.length?(shLabels[0]+' ~ '+shLabels[shLabels.length-1]+' · '+shScores.length+T({ko:'일',en:'d'})):'';
-      dualChart('chScoreBtc',shScores,shPrices);
+      var provN=shProv.filter(Boolean).length;
+      ge('shMeta').textContent=(shLabels.length?(shLabels[0]+' ~ '+shLabels[shLabels.length-1]+' · '+shScores.length+T({ko:'일',en:'d'})):'')
+        +(provN?T({ko:' · ○ 잠정 ',en:' · ○ provisional '})+provN+T({ko:'일(부분 수집일, 선 끊김)',en:'d (partial collection, line broken)'}):'');
+      dualChart('chScoreBtc',shScores,shPrices,shProv);
     }else{
       ge('shMeta').textContent=T({ko:'데이터 없음',en:'No data'});
     }
