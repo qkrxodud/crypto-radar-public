@@ -85,6 +85,22 @@ if ng_count > len(data) // 2:
     print(f"\n[build_snapshot] ABORT: {ng_count}/{len(data)} endpoints NG — app looks down, keeping last snapshot")
     sys.exit(2)
 
+# ── 잠정 점수일 표기 (V17-05) ──────────────────────────────────────────
+# 부분 수집일(일부 지표만 수집돼 점수가 높게 계산된 날)은 차트에서 고점처럼 보이므로 점마다 provisional 플래그를 붙인다.
+# 출처는 timing-verdict 응답의 provisionalDates(V17-02 ProvisionalScoreDays). 저장 점수·라벨은 바꾸지 않는다.
+def mark_provisional_points(data):
+    dates = set((data.get("api_dashboard_timing_verdict") or {}).get("provisionalDates") or [])
+    sh = data.get("api_analysis_score_history") or {}
+    labels = sh.get("scoreHistoryLabels")
+    labels = json.loads(labels) if isinstance(labels, str) else (labels or [])
+    sh["scoreHistoryProvisional"] = [lab in dates for lab in labels]
+    for point in (data.get("api_dashboard_cycle") or {}).get("score90History") or []:
+        point["provisional"] = str(point.get("date", ""))[:10] in dates
+    return len(dates)
+
+provisional_count = mark_provisional_points(data)
+print(f"  provisional score days marked: {provisional_count}")
+
 snapshot = {"hasData": True, "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "data": data}
 with open(OUT, "w", encoding="utf-8") as f:
     json.dump(snapshot, f, ensure_ascii=False, indent=2)
