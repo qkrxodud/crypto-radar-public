@@ -605,9 +605,11 @@
           <div class="hero-meta">
             <div class="hero-badge" id="heroBadge"><span class="sw"></span><span id="heroBadgeText">중립</span></div>
             <span class="hero-delta" id="heroDelta">▼ -3 (어제 대비)</span>
+            <span class="hero-delta" id="heroProvisional" style="display:none"></span>
             <span class="hero-price" id="heroPrice">BTC $43,315 · 일봉 종가</span>
           </div>
           <div id="heroCaution" style="display:none;font-size:12px;margin-top:6px;line-height:1.5"></div>
+          <div id="heroMismatch" style="display:none;font-size:12px;margin-top:6px;line-height:1.5"></div>
           <div id="heroCrash" style="display:none;font-size:12px;margin-top:8px;line-height:1.55;padding:8px 10px;border-radius:8px;border:1px solid var(--line)"></div>
           <div id="heroCycle" style="display:none;font-size:12px;color:var(--t2);margin-top:6px;line-height:1.5"></div>
           <details class="hero-more" id="heroMore">
@@ -1374,6 +1376,26 @@ async function init(){
             +' <span style="color:var(--t3)">('+T({ko:'전체 지표 점수와 '+gapTxt+'점 · 과거 '+cmp.percentileRank+'%의 날보다 높음 · 위 성적표의 잣대',en:gapTxt+' vs. full score · higher than '+cmp.percentileRank+'% of past days · the yardstick behind the track record above'})+')</span>'
             +(cmp.sameBand?'':'<span style="color:'+AMBER+'"> '+T({ko:'— 구간이 달라 표에서 '+ML(cmp.labelDisplay||cmp.label)+' 행도 함께 보세요',en:' — different band, so also read the '+ML(cmp.labelDisplay||cmp.label)+' row in the table'})+'</span>');
         }
+      }
+      /* [V17-06] 두 잣대 불일치 — 구간이 다를 때만 히어로에 명시, 차이를 만든 단기 지표 상위 6개는 판정 근거 펼침에 */
+      if(cmp&&!cmp.sameBand&&cmp.mismatchHeadline){
+        var hm=ge('heroMismatch');hm.style.display='';hm.style.color=AMBER;
+        hm.innerHTML='⚖ '+T({ko:'두 잣대가 다른 구간 — 전체 지표 '+tv.score+'('+ML(tv.labelDisplay||tv.label)+') · 장기 지표 '+cmp.score+'('+ML(cmp.labelDisplay||cmp.label)+')',en:'The two yardsticks disagree — all indicators '+tv.score+' ('+ML(tv.labelDisplay||tv.label)+') vs. long-sample indicators '+cmp.score+' ('+ML(cmp.labelDisplay||cmp.label)+')'});
+        if(cmp.gapContributors&&cmp.gapContributors.length){
+          var gcEn=window.BTCI18N&&window.BTCI18N.lang==='en';
+          var gc=cmp.gapContributors.map(function(c){
+            var nm=gcEn?c.indicator.toLowerCase().replace(/_/g,' '):c.displayName;
+            return nm+' '+c.score+T({ko:'점',en:''})+' <b style="color:'+(c.contribution.charAt(0)==='-'?RED:GREEN)+'">'+c.contribution+'</b>';
+          });
+          var heG=ge('heroEvidence');heG.style.display='';
+          heG.innerHTML+='<br><span style="color:var(--t2)">'+T({ko:'두 점수 차를 만든 단기 지표(점수 · 전체 점수를 움직인 크기): ',en:'Short-sample indicators behind the gap (score · points moved): '})+gc.join(' · ')
+            +'</span> <span style="color:var(--t3);font-size:11.5px">'+T({ko:'(기여 = 가중 비중 × (지표 점수 − 장기 점수), 합계가 두 점수 차)',en:'(contribution = weight share × (indicator score − long-sample score); they sum to the gap)'})+'</span>';
+        }
+      }
+      /* [V17-06] 오늘 점수가 부분 수집일(잠정)이면 표기 — 근거표에서는 이미 제외된 날 */
+      if(tv.todayProvisional){
+        var hp=ge('heroProvisional');hp.style.display='';hp.style.color=AMBER;
+        hp.textContent=T({ko:'· 잠정 점수(오늘 일부 지표 미수집)',en:'· provisional (some indicators not collected today)'});
       }
       if(tv.caution){
         var hc=ge('heroCaution');hc.style.display='';hc.style.color=AMBER;
