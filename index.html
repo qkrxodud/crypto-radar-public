@@ -608,11 +608,13 @@
             <span class="hero-price" id="heroPrice">BTC $43,315 · 일봉 종가</span>
           </div>
           <div id="heroCaution" style="display:none;font-size:12px;margin-top:6px;line-height:1.5"></div>
+          <div id="heroCycle" style="display:none;font-size:12px;color:var(--t2);margin-top:6px;line-height:1.5"></div>
           <details class="hero-more" id="heroMore">
             <summary data-en="Why this verdict — history, percentile, other clocks">판정 근거 펼치기 — 과거 확률·백분위·다른 시계</summary>
             <div id="heroDistance" style="display:none;font-size:12.5px;color:var(--t3);margin-top:8px"></div>
             <div id="heroEvidence" style="display:none;font-size:12.5px;color:var(--t2);margin-top:6px;line-height:1.55"></div>
             <div id="heroHorizons" style="display:none;font-size:12px;color:var(--t3);margin-top:8px;line-height:1.6"></div>
+            <div id="heroCycleDetail" style="display:none;font-size:12px;color:var(--t3);margin-top:8px;line-height:1.6"></div>
           </details>
           <div class="hero-cta">
             <a class="primary" href="guide.html" data-en="View Indicator Guide">지표 가이드 보기</a>
@@ -1428,6 +1430,34 @@ async function init(){
       }
     }
   }catch(e){console.warn('[dashboard] timing-verdict render failed:',e&&e.message);}
+  /* [V17-N1] 사이클 낙폭 위치 — 사상 최고가 대비 낙폭·경과일과 과거 약세장 비교 (예측 아님, 위치 정보) */
+  try{
+    var cdd=(d.api_dashboard_timing_verdict||{}).cycleDrawdown;
+    var cdEn=window.BTCI18N&&window.BTCI18N.lang==='en';
+    if(cdd&&cdd.peakClose){
+      var hcy=ge('heroCycle');hcy.style.display='';
+      var prevC=(cdd.cycles||[])[0];
+      var ddCol=cdd.atPeak?GREEN:(parseFloat(cdd.drawdown)<=-50?RED:AMBER);
+      hcy.innerHTML=cdd.atPeak
+        ?T({ko:'📍 사상 최고가 $'+cdd.peakClose+' 경신 중',en:'📍 At a new all-time high of $'+cdd.peakClose})
+        :'📍 '+T({ko:'사상 최고가 $'+cdd.peakClose+'('+cdd.peakDate+') 대비 ',en:'From the all-time high of $'+cdd.peakClose+' ('+cdd.peakDate+'): '})
+          +'<b style="color:'+ddCol+'">'+cdd.drawdown+'</b>'
+          +T({ko:' · 고점 후 '+cdd.daysSincePeak+'일',en:' · '+cdd.daysSincePeak+' days since the peak'})
+          +(prevC?'<span style="color:var(--t3)"> · '+T({ko:'직전 약세장 최대 낙폭 '+prevC.maxDrawdown+'('+prevC.peakToTroughDays+'일)의 '+prevC.depthRatio+' 깊이',en:prevC.depthRatio+' as deep as the previous bear market\'s '+prevC.maxDrawdown+' ('+prevC.peakToTroughDays+' days)'})+'</span>':'');
+      if(!cdd.atPeak&&cdd.cycles&&cdd.cycles.length){
+        var hcd=ge('heroCycleDetail');hcd.style.display='';
+        var lines=cdd.cycles.map(function(c){
+          var nm=cdEn?(c.peakDate.slice(0,4)+'–'+c.troughDate.slice(2,4)+' bear'):c.name;
+          var same=c.sameElapsedDrawdown?T({ko:' · 같은 '+cdd.daysSincePeak+'일째 낙폭 '+c.sameElapsedDrawdown,en:' · drawdown on day '+cdd.daysSincePeak+': '+c.sameElapsedDrawdown}):'';
+          var beyond=c.elapsedBeyondTrough?T({ko:' · 그 사이클은 이 시점 전에 바닥',en:' · that cycle had bottomed by this point'}):'';
+          return '<b style="color:var(--t2)">'+nm+'</b> $'+c.peakClose+' → $'+c.troughClose+' <span style="color:'+RED+'">'+c.maxDrawdown+'</span> · '+c.peakToTroughDays+T({ko:'일',en:'d'})+same+beyond;
+        });
+        hcd.innerHTML=T({ko:'사이클 낙폭 위치 — 고점 이후 최저 종가 $'+cdd.lowSincePeak+'('+cdd.lowSincePeakDate+'), 그 저점 대비 '+cdd.reboundFromLow,en:'Cycle drawdown — lowest close since the peak $'+cdd.lowSincePeak+' ('+cdd.lowSincePeakDate+'), now '+cdd.reboundFromLow+' from that low'})
+          +'<br>'+lines.join('<br>')
+          +'<br><span style="font-size:11.5px">'+T({ko:cdd.note,en:'Only '+cdd.cycles.length+' past bear markets — not a basis for predicting the bottom\'s timing or price. Cycles before 2021-03 are outside our stored history and use CoinMarketCap daily closes as constants.'})+'</span>';
+      }
+    }
+  }catch(e){console.warn('[dashboard] cycle-drawdown render failed:',e&&e.message);}
 
   /* ── [V15-03] 시계가 다른 세 판정을 한 줄로 — 새 합성 점수 없이 기존 키만 나열 ── */
   try{
