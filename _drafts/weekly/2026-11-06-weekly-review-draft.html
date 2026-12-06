@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[초안] 주간 지표 리뷰 (2026-11-06) — 게시 전 검수용</title>
+<meta name="author" content="BTC 타이밍 레이더 운영자">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+  /* ── 디자인 토큰 (index.html 기준) ── */
+  :root{
+    --bg:#08090c; --nav-bg:#0a0b0f; --card:#11141a; --card-2:#0c0e13;
+    --green:#16c784; --green-2:#2bd49a; --amber:#f0b90b; --red:#ea3943; --blue:#3b82f6;
+    --t1:#e8eaef; --t2:#cfd4de; --t3:#aab0bd; --m1:#8b93a7; --m2:#7c849a; --m3:#6b7388;
+    --line:rgba(255,255,255,.06); --line-2:rgba(255,255,255,.05);
+    --mono:'JetBrains Mono',monospace;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:'Pretendard',-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased;background:var(--bg);color:var(--t1);}
+  ::-webkit-scrollbar{height:10px;width:10px;}
+  ::-webkit-scrollbar-thumb{background:#2a2f3a;border-radius:8px;}
+  ::-webkit-scrollbar-track{background:transparent;}
+  a{color:inherit;}
+
+  /* ── 레이아웃 (V2 셸) ── */
+  .layout{display:flex;min-height:100vh;background:var(--bg);}
+  .sidebar{flex:none;width:240px;align-self:flex-start;position:sticky;top:0;height:100vh;
+    background:var(--nav-bg);border-right:1px solid var(--line);padding:22px 16px;
+    display:flex;flex-direction:column;}
+  .sb-brand{display:flex;align-items:center;gap:11px;padding:0 6px 24px;text-decoration:none;}
+  .sb-logo{width:36px;height:36px;border-radius:10px;background:var(--green);display:flex;align-items:center;justify-content:center;color:#04120c;font-weight:800;font-size:19px;}
+  .sb-brand .bt{color:var(--t1);font-size:14.5px;font-weight:700;}
+  .sb-brand .bs{color:var(--m2);font-size:11px;letter-spacing:.06em;}
+  .sb-menu-h{color:var(--m3);font-size:11px;letter-spacing:.12em;padding:0 12px 8px;}
+  .sb-nav{display:flex;flex-direction:column;gap:3px;}
+  .sb-nav a{display:flex;align-items:center;gap:11px;padding:11px 12px;border-radius:11px;text-decoration:none;font-size:14px;color:var(--m1);}
+  .sb-nav a .dot{width:7px;height:7px;border-radius:50%;background:#2a2f3a;flex:none;}
+  .sb-nav a.active{background:rgba(22,199,132,.12);color:var(--green);font-weight:600;}
+  .sb-nav a.active .dot{background:var(--green);}
+  .sb-live{margin-top:24px;padding:16px;border-radius:14px;background:linear-gradient(160deg,rgba(22,199,132,.14),rgba(22,199,132,.03));border:1px solid rgba(22,199,132,.18);}
+  .sb-live .lh{display:flex;align-items:center;gap:7px;}
+  .sb-live .lh .d{width:7px;height:7px;border-radius:50%;background:var(--green);}
+  .sb-live .lh .t{color:var(--green);font-family:var(--mono);font-size:11px;font-weight:600;}
+  .sb-live .lb{color:var(--t2);font-size:13px;margin-top:9px;line-height:1.5;}
+  /* 사이드바 방문자 카운터 */
+  .sb-visitor{margin-top:14px;padding:13px 14px;border-radius:14px;background:rgba(255,255,255,.02);border:1px solid var(--line);}
+  .sb-visitor .vh{color:var(--m2);font-size:11px;letter-spacing:.08em;margin-bottom:9px;font-family:var(--mono);}
+  .sb-visitor .vr{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--m1);padding:3px 0;}
+  .sb-visitor .vr .vc-n{color:var(--t1);font-weight:700;font-family:var(--mono);}
+  .sb-visitor .vr.now .vc-n{color:var(--green);}
+  .sb-visitor .vr .vc-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);animation:vcPulse 1.6s ease-in-out infinite;margin-right:5px;}
+  @keyframes vcPulse{0%,100%{opacity:1}50%{opacity:.35}}
+  .sb-foot{margin-top:auto;padding:14px 12px 4px;color:var(--m3);font-size:11px;line-height:1.6;}
+
+  .main{flex:1;min-width:0;}
+  .topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:16px 32px;background:rgba(8,9,12,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+  .crumb{color:var(--m1);font-size:13px;}
+  .crumb b{color:var(--t1);font-weight:600;}
+  .topbar .right{display:flex;align-items:center;gap:12px;}
+  .topbar .live{display:flex;align-items:center;gap:7px;padding:8px 13px;border-radius:10px;background:rgba(22,199,132,.12);color:var(--green);font-size:12px;font-weight:600;font-family:var(--mono);}
+  .topbar .live .d{width:7px;height:7px;border-radius:50%;background:var(--green);}
+
+  .content{max-width:880px;margin:0 auto;padding:28px 32px 64px;}
+
+  /* ── 모바일 햄버거 ── */
+  .mobile-bar{display:none;position:sticky;top:0;z-index:30;align-items:center;justify-content:space-between;padding:12px 16px;background:rgba(8,9,12,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  .mobile-bar .mb-brand{display:flex;align-items:center;gap:9px;text-decoration:none;}
+  .mobile-bar .mb-logo{width:30px;height:30px;border-radius:8px;background:var(--green);display:flex;align-items:center;justify-content:center;color:#04120c;font-weight:800;font-size:16px;}
+  .mobile-bar .mb-t{color:var(--t1);font-size:14px;font-weight:700;}
+  .mb-toggle{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:9px;width:38px;height:38px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--t1);}
+  .mb-toggle span{display:block;width:18px;height:2px;background:var(--t1);position:relative;}
+  .mb-toggle span::before,.mb-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--t1);}
+  .mb-toggle span::before{top:-6px;}.mb-toggle span::after{top:6px;}
+
+  /* ── 지표 상세 본문 (원본 클래스 → V2 토큰 재정의) ── */
+  /* 브레드크럼 */
+  .crumb-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--m2);font-family:var(--mono);margin-bottom:18px}
+  .crumb-nav a{color:var(--m1);text-decoration:none}
+  .crumb-nav a:hover{color:var(--t1)}
+  .crumb-nav .sep{opacity:.5}
+  /* 히어로 */
+  .ind-hero{margin:6px 0 8px}
+  .ind-hero .cat-pill{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--blue);background:rgba(59,130,246,.1);border:1px solid rgba(59,130,246,.25);padding:5px 12px;border-radius:100px;margin-bottom:14px}
+  .ind-hero .cat-pill .d{width:8px;height:8px;border-radius:50%;background:var(--blue)}
+  .ind-hero h1{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.25;margin:0 0 12px;color:var(--t1)}
+  .ind-hero h1 .hl{color:var(--green)}
+  .ind-hero .lead{font-size:15.5px;color:var(--t3);line-height:1.74;max-width:720px;margin:0}
+  .ind-hero .lead b{color:var(--t1);font-weight:600}
+  /* 한눈 요약 박스 */
+  .summary-box{margin:26px 0 0;background:linear-gradient(180deg,var(--card),var(--card-2));border:1px solid var(--line);border-radius:16px;padding:22px 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:680px){.summary-box{grid-template-columns:1fr;gap:16px}}
+  .summary-box .sb{display:flex;flex-direction:column;gap:6px}
+  .summary-box .sb .k{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--m2)}
+  .summary-box .sb .v{font-size:13.5px;color:var(--t2);line-height:1.6}
+  .summary-box .sb .v b{color:var(--t1);font-weight:600}
+  .impact-inline{font-size:11.5px;font-family:var(--mono);font-weight:600;padding:4px 9px;border-radius:7px;display:inline-flex;align-self:flex-start}
+  .impact-inline.buy{color:var(--green);background:rgba(22,199,132,.12)}
+  /* 본문 섹션 */
+  .sec{margin:46px 0 0;scroll-margin-top:80px;max-width:780px}
+  .sec h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:0 0 14px;display:flex;align-items:center;gap:10px;color:var(--t1)}
+  .sec h2 .ix{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--green);background:rgba(22,199,132,.12);width:30px;height:30px;border-radius:9px;display:grid;place-items:center;flex:none}
+  .sec p{font-size:14.5px;color:var(--t3);line-height:1.78;margin:0 0 14px}
+  .sec p b{color:var(--t1);font-weight:600}
+  .sec p code,.sec li code{font-family:var(--mono);font-size:12.5px;color:var(--t2);background:rgba(255,255,255,.05);padding:1px 6px;border-radius:5px}
+  .sec ul{margin:0 0 14px;padding-left:20px}
+  .sec li{font-size:14.5px;color:var(--t3);line-height:1.72;margin:0 0 8px}
+  .sec li b{color:var(--t1);font-weight:600}
+  /* 해석 구간 테이블 */
+  .zone-table{margin:8px 0 6px;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+  .zone-table .zrow{display:grid;grid-template-columns:128px 1fr;border-bottom:1px solid var(--line)}
+  .zone-table .zrow:last-child{border-bottom:0}
+  .zone-table .zr-band{font-family:var(--mono);font-size:12.5px;font-weight:700;padding:13px 15px;display:flex;align-items:center;background:rgba(255,255,255,.02)}
+  .zone-table .zr-desc{font-size:13px;color:var(--t3);line-height:1.58;padding:13px 15px}
+  .zone-table .zr-band.z-strong{color:var(--green)}
+  .zone-table .zr-band.z-mild{color:var(--blue)}
+  .zone-table .zr-band.z-wait{color:var(--m1)}
+  .zone-table .zr-band.z-bear{color:var(--amber)}
+  @media(max-width:480px){.zone-table .zrow{grid-template-columns:100px 1fr}}
+  /* 콜아웃 */
+  .callout{margin:18px 0;border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:11px;background:rgba(240,185,11,.06);padding:15px 18px}
+  .callout .ct{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--amber);margin-bottom:6px}
+  .callout p{font-size:13.5px;color:var(--t2);line-height:1.7;margin:0}
+  /* 함께 보면 좋은 지표 */
+  .related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:8px}
+  @media(max-width:760px){.related-grid{grid-template-columns:1fr}}
+  .related-grid a{background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:13px;padding:15px 16px;text-decoration:none;transition:.2s;display:flex;flex-direction:column;gap:5px}
+  .related-grid a:hover{border-color:rgba(255,255,255,.14);transform:translateY(-2px);background:rgba(255,255,255,.04)}
+  .related-grid a .rn{font-size:14.5px;font-weight:700;color:var(--t1)}
+  .related-grid a .rd{font-size:12.5px;color:var(--t3);line-height:1.5}
+  /* FAQ */
+  .faq-list{margin-top:14px;display:flex;flex-direction:column;gap:11px;max-width:820px}
+  .faq-item{background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:13px;overflow:hidden}
+  .faq-item summary{font-size:14.5px;font-weight:600;color:var(--t1);padding:16px 18px;cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;line-height:1.5}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary .q{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--green);flex:none}
+  .faq-item summary::after{content:"+";margin-left:auto;font-family:var(--mono);font-size:18px;color:var(--m2);transition:.2s;flex:none}
+  .faq-item[open] summary::after{transform:rotate(45deg)}
+  .faq-item .ans{font-size:13.5px;color:var(--t3);line-height:1.74;padding:0 18px 16px}
+  .faq-item .ans b{color:var(--t1);font-weight:600}
+  /* 하단 CTA */
+  .page-cta{margin:50px 0 10px;background:linear-gradient(180deg,var(--card),var(--card-2));border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  .page-cta .ct-tx h3{font-size:17px;font-weight:700;margin:0 0 5px;color:var(--t1)}
+  .page-cta .ct-tx p{font-size:13.5px;color:var(--t3);margin:0;line-height:1.6}
+  .page-cta .ct-btn{font-size:14px;font-weight:700;color:#04120c;background:var(--green);border-radius:11px;padding:13px 22px;text-decoration:none;white-space:nowrap;transition:.2s}
+  .page-cta .ct-btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(22,199,132,.25)}
+
+  /* ── 푸터 ── */
+  .foot{border-top:1px solid var(--line);margin-top:48px;padding-top:24px;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:20px;}
+  .foot .fa{max-width:360px;}
+  .foot .fb{display:flex;align-items:center;gap:9px;margin-bottom:10px;}
+  .foot .fb .lo{width:28px;height:28px;border-radius:8px;background:var(--green);display:flex;align-items:center;justify-content:center;color:#04120c;font-weight:800;font-size:15px;}
+  .foot .fb .nm{color:var(--t1);font-size:14px;font-weight:700;}
+  .foot .fd{color:var(--m2);font-size:12.5px;line-height:1.7;}
+  .foot .cols{display:flex;gap:48px;flex-wrap:wrap;}
+  .foot .col h4{color:var(--m1);font-size:12px;font-weight:600;margin:0 0 10px;}
+  .foot .col a{display:block;color:var(--m2);font-size:13px;text-decoration:none;margin-bottom:8px;}
+  .foot .col a:hover{color:var(--t2);}
+  .foot .copy{color:var(--m3);font-size:11.5px;width:100%;border-top:1px solid rgba(255,255,255,.04);padding-top:16px;}
+
+  /* ── 반응형 ── */
+  @media(max-width:768px){
+    html,body{overflow-x:hidden;max-width:100vw;}
+    .sidebar{position:fixed;left:0;top:0;z-index:40;transform:translateX(-100%);transition:transform .25s ease;height:100vh;box-shadow:2px 0 20px rgba(0,0,0,.5);}
+    .layout.nav-open .sidebar{transform:translateX(0);}
+    .nav-backdrop{display:none;position:fixed;inset:0;z-index:35;background:rgba(0,0,0,.5);}
+    .layout.nav-open .nav-backdrop{display:block;}
+    .mobile-bar{display:flex;}
+    .topbar{display:none;}
+    .content{padding:18px 16px 56px;max-width:100%;}
+    .ind-hero h1{font-size:24px;}
+    .sec h2{font-size:19px;}
+    .foot{flex-direction:column;}
+    .foot .cols{gap:32px;}
+  }
+  @media(max-width:480px){
+    .content{padding:16px 12px 48px;}
+    .ind-hero h1{font-size:21px;}
+  }
+  /* 저자·발행일 바이라인 */
+  .byline{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:16px 0 22px;padding:11px 15px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--m1);font-size:12.5px;}
+  .byline .au{color:var(--t1);font-weight:700;}
+  .byline .au a{color:inherit;text-decoration:none;}
+  .byline .au small{color:var(--m1);font-weight:400;margin-left:6px;font-size:11px;}
+  .byline .dt{font-family:var(--mono);}
+  /* 방문자 카운터: 심사·UX 상 비노출 (데이터 수집은 유지) */
+  .sb-visitor{display:none !important;}
+</style>
+<style>
+  .post-hero{padding:8px 0 10px;}
+  .post-hero h1{color:var(--t1);font-size:30px;font-weight:800;line-height:1.3;letter-spacing:-.02em;margin:10px 0 12px;}
+  .post-hero .lead{color:var(--t2);font-size:15.5px;line-height:1.75;margin:0;}
+  .byline{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:14px 0 26px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--m1);font-size:12.5px;}
+  .byline .au{color:var(--t1);font-weight:700;}
+  .byline .au small{color:var(--m1);font-weight:400;margin-left:6px;font-size:11px;}
+  .byline .dt{font-family:var(--mono);}
+  .byline .tag{margin-left:auto;padding:3px 9px;border-radius:999px;background:rgba(22,199,132,.12);color:var(--green);font-weight:600;font-size:11.5px;}
+  .data-table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0 6px;}
+  .data-table th,.data-table td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;}
+  .data-table th{color:var(--m1);font-weight:600;font-size:12px;letter-spacing:.02em;}
+  .data-table td{color:var(--t2);}
+  .data-table td.num,.data-table th.num{text-align:right;font-family:var(--mono);}
+  .data-table .pos{color:var(--green);} .data-table .neg{color:var(--red);} .data-table .cur{background:rgba(22,199,132,.07);}
+  .data-table tr.hl td{color:var(--t1);font-weight:600;}
+  .post-nav{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 8px;}
+  .post-nav a{flex:1;min-width:220px;display:block;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);text-decoration:none;color:var(--t2);font-size:13.5px;line-height:1.5;}
+  .post-nav a:hover{border-color:rgba(22,199,132,.4);}
+  .post-nav a .k{display:block;color:var(--m2);font-size:11px;margin-bottom:4px;}
+  .post-list{display:flex;flex-direction:column;gap:12px;margin-top:8px;}
+  .post-card{display:block;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-decoration:none;transition:border-color .18s,transform .18s;}
+  .post-card:hover{border-color:rgba(22,199,132,.4);transform:translateY(-2px);}
+  .post-card .pc-meta{display:flex;gap:10px;color:var(--m2);font-size:12px;font-family:var(--mono);margin-bottom:8px;}
+  .post-card .pc-meta .cat{color:var(--green);font-family:'Pretendard',sans-serif;font-weight:600;}
+  .post-card h2{margin:0 0 8px;color:var(--t1);font-size:18px;font-weight:700;line-height:1.4;}
+  .post-card p{margin:0;color:var(--t3);font-size:13.5px;line-height:1.65;}
+  .sec .note{color:var(--m1);font-size:12.5px;line-height:1.6;margin:8px 0 0;}
+  @media(max-width:768px){.post-hero h1{font-size:23px;}}
+</style>
+</head>
+<body>
+<div class="content" style="max-width:860px;margin:0 auto;padding:24px 16px">
+  <p class="note" style="border:1px dashed var(--amber,#f0a020);padding:10px 12px">
+    <b>초안 — 게시하지 않은 파일입니다.</b> 수치표는 scripts/build_weekly_draft.py가 스냅샷
+    c78aebf8(2026-11-06T23:55:07+09:00)와 db3d9f88(2026-10-30T23:59:42+09:00)에서 자동으로 채웠습니다.
+    해설은 운영자가 직접 써야 하며, 게시할 때는 posts/ 템플릿(byline·JSON-LD·투자 유의·이전 글 링크)으로 옮기고
+    posts/index.html·sitemap.xml·홈 #todayNote를 함께 갱신합니다.
+  </p>
+
+  <div class="post-hero">
+    <span class="cat-pill">주간 지표 리뷰</span>
+    <h1><!-- 제목: 운영자 작성 --> 주간 지표 리뷰 (2026-11-06)</h1>
+    <p class="lead"><!-- 리드: 운영자 작성 --></p>
+  </div>
+  <div class="byline"><span class="au">운영자<small>백엔드 개발자 · BTC 타이밍 레이더 1인 운영</small></span><span>발행 <span class="dt">(게시일)</span></span><span class="tag">주간 지표 리뷰</span></div>
+
+  <section class="sec">
+    <h2><span class="ix">1</span>이번 주 수치표 (2026-10-30 → 2026-11-06)</h2>
+    
+    <table class="data-table">
+      <thead><tr><th>항목</th><th>지난주</th><th>이번 주</th><th>변화</th></tr></thead>
+      <tbody>
+        <tr><td>종합 점수</td><td class="num">62</td><td class="num">59</td><td class="num">-3</td></tr>
+        <tr><td>구간</td><td>중립</td><td>중립</td><td></td></tr>
+        <tr><td>주간 점수 범위</td><td></td><td class="num">58~62</td><td></td></tr>
+        <tr><td>주간 평균 / 월간 평균</td><td></td><td class="num">60 / 60</td><td></td></tr>
+        <tr><td>BTC 일봉 종가</td><td class="num">78,004달러</td><td class="num">76,267달러</td><td class="num">-2.2%</td></tr>
+      </tbody>
+    </table>
+    
+  </section>
+
+  <section class="sec">
+    <h2><span class="ix">2</span>판정 전환</h2>
+    <ul><li>이번 주 구간 전환 없음</li></ul>
+    <table class="data-table">
+      <thead><tr><th>날짜</th><th>점수</th><th>구간</th><th>BTC 종가</th></tr></thead>
+      <tbody><tr><td>2026-10-31</td><td class="num">62</td><td>중립</td><td class="num">77,326</td></tr><tr><td>2026-11-01</td><td class="num">61</td><td>중립</td><td class="num">77,544</td></tr><tr><td>2026-11-02</td><td class="num">61</td><td>중립</td><td class="num">78,455</td></tr><tr><td>2026-11-03</td><td class="num">59</td><td>중립</td><td class="num">76,787</td></tr><tr><td>2026-11-04</td><td class="num">58</td><td>중립</td><td class="num">77,474</td></tr><tr><td>2026-11-05</td><td class="num">61</td><td>중립</td><td class="num">80,624</td></tr><tr><td>2026-11-06</td><td class="num">59</td><td>중립</td><td class="num">76,267</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2><span class="ix">3</span>주요 지표 변화</h2>
+    <table class="data-table">
+      <thead><tr><th>지표</th><th>2026-10-30</th><th>2026-11-06</th><th>변화</th></tr></thead>
+      <tbody><tr><td>공포탐욕</td><td class="num">30</td><td class="num">28</td><td class="num">-2</td></tr><tr><td>RSI 일봉</td><td class="num">36.1</td><td class="num">39.1</td><td class="num">+3.0</td></tr><tr><td>RSI 주봉</td><td class="num">51.5</td><td class="num">49.3</td><td class="num">-2.1</td></tr><tr><td>200일선 대비</td><td class="num">7.0%</td><td class="num">4.0%</td><td class="num">-3.0%</td></tr><tr><td>MVRV Z-Score</td><td class="num">0.93</td><td class="num">0.76</td><td class="num">-0.17</td></tr><tr><td>NUPL</td><td class="num">0.31</td><td class="num">0.29</td><td class="num">-0.02</td></tr><tr><td>실현가격</td><td class="num">53,693달러</td><td class="num">54,019달러</td><td class="num">+326달러</td></tr><tr><td>펀딩비(8h)</td><td class="num">0.0036%</td><td class="num">0.0100%</td><td class="num">+0.0064%</td></tr><tr><td>롱숏 비율</td><td class="num">2.37</td><td class="num">2.92</td><td class="num">+0.55</td></tr><tr><td>ETF 일간 순유입</td><td class="num">171.8M달러</td><td class="num">-112.3M달러</td><td class="num">-284.1M달러</td></tr><tr><td>ETF 90일 누적</td><td class="num">4,083.7M달러</td><td class="num">4,868.1M달러</td><td class="num">+784.4M달러</td></tr><tr><td>DXY</td><td class="num">101.88</td><td class="num">101.57</td><td class="num">-0.31</td></tr><tr><td>김치 프리미엄</td><td class="num">1.05%</td><td class="num">0.87%</td><td class="num">-0.18%</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2><span class="ix">4</span>해설</h2>
+    <!-- 운영자 작성: 지난주에 지켜보자고 한 조건의 결과, 점수가 움직인 이유, 다음 주에 볼 것 -->
+    <p class="note">(작성 전)</p>
+  </section>
+</div>
+</body>
+</html>
