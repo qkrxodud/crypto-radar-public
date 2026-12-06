@@ -2455,14 +2455,22 @@ async function init(){
       ge('accExpert').style.display='';
       ge('expertCnt').textContent=axRows.length+T({ko:'개 분석',en:' analyses'});
       var xl=ge('expertList');
+      /* [V17-08] 자체 척도(손절·켈리·노이즈 등)는 매집·분배 색·라벨 대신 중립색 + 정책 문구 */
       axRows.forEach(function(e){
-        var col=scoreColor(e.score);
+        var own=e.scale==='OWN_SCALE';
+        var col=own?'var(--t2)':scoreColor(e.score);
         var nm=isEnX?(e.displayNameEn||e.displayName):e.displayName;
+        var lab=own?(isEnX?'own scale':(e.labelDisplay||'')):ML(e.labelDisplay||'');
         var cell=mk('div','acc-cell',
           '<div class="l" title="'+(e.description||'')+' — '+(e.detail||'')+'">'+nm+'</div>'+
-          '<div class="v" style="color:'+col+'">'+e.score+' <small style="color:'+col+';opacity:.8;font-size:11px">'+ML(e.labelDisplay||'')+'</small></div>');
+          '<div class="v" style="color:'+col+'">'+e.score+' <small style="color:'+(own?'var(--t3)':col)+';opacity:.8;font-size:11px">'+lab+'</small></div>');
         xl.appendChild(cell);
       });
+      if(axRows.some(function(e){return e.scale==='OWN_SCALE';})){
+        var axNote=mk('div','', T({ko:'회색 점수는 매집·분배 척도가 아닌 자체 척도(손절 버퍼·켈리 비율·추세 순도 등)라 점수가 낮아도 "분배"를 뜻하지 않습니다.',en:'Grey scores are on their own scale (stop-loss buffer, Kelly fraction, trend purity, etc.), so a low number does not mean "distribution".'}));
+        axNote.style.cssText='grid-column:1/-1;font-size:11.5px;color:var(--t3);margin-top:6px';
+        xl.appendChild(axNote);
+      }
     }
   }catch(e){console.warn('[dashboard] expert scores render failed:',e&&e.message);}
 
