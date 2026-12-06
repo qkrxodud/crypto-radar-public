@@ -1125,6 +1125,8 @@ function mapReason(s){
   if(!m)return ML(s);
   var st=m[1].match(/^연속 강세 (\d+)일$/);
   if(st)return T({ko:s,en:st[1]+'-day winning streak'+m[2]});
+  var st2=m[1].match(/^점수 60 이상 (\d+)일 연속$/);
+  if(st2)return T({ko:s,en:'Score ≥60 for '+st2[1]+' days'+m[2]});
   return ML(m[1])+m[2];
 }
 function ML(s){return (window.BTCI18N&&window.BTCI18N.mapLabel)?window.BTCI18N.mapLabel(s):s;}
@@ -1913,7 +1915,9 @@ async function init(){
   var rm=sys.regimeMatrix||{};
   if(rm&&rm.label){
     ge('regimeCnt').textContent=rm.quadrant||T({ko:'현재 국면',en:'Current phase'});
-    var rmCol=rm.color||AMBER;
+    // 백엔드 color는 이름(green/yellow/red/gray) — 뒤에 알파 hex를 붙이므로 hex로 변환한다
+    var RM_COL={green:GREEN,yellow:AMBER,red:RED,gray:'#8b93a7'};
+    var rmCol=RM_COL[rm.color]||rm.color||AMBER;
     ge('regimeBox').innerHTML=
       '<div class="quad" style="background:'+rmCol+'1a;border:1px solid '+rmCol+'44;color:'+rmCol+'">'
         +'<span class="q">'+(rm.score!=null?rm.score:'--')+'</span>'
