@@ -1429,8 +1429,10 @@ async function init(){
         var up30=cb.length?parseFloat(cb[0].upRate):null;
         var cautionEn=tv.label==='MILD_SELL'||tv.label==='OVERVALUED'
           ?'Distribution band — in the past, price was lower 30 days later '+(up30!=null?(100-up30).toFixed(1)+'% of the time':'most of the time')+'. A backdrop for reviewing position size rather than adding.'
-          :tv.label==='UNDERVALUED'
-            ?'Strong accumulation is a long-term backdrop, not a short-term bounce signal — its 90-day up-rate has trailed the base rate.'
+          :tv.strongBuyCaution
+            ?(function(c){return (c.yardstick==='FULL'?'Score ':'Long-sample basis score ')+c.score+' is in the strong-accumulation band (82+). In the past, days in this band saw price higher '+c.horizonDays+' days later '+c.upRate+' of the time, '+(c.belowBaseline?'below':'above')+' the '+c.baseUpRate+' base rate, with a median return of '+c.medianReturn+' (n='+c.sampleDays+' days)'+(c.belowBaseline?' — a long-term accumulation backdrop, not a short-term bounce signal.':'.');})(tv.strongBuyCaution)
+            :tv.label==='UNDERVALUED'
+              ?'Strong accumulation is a long-term backdrop, not a short-term bounce signal — its 90-day up-rate has trailed the base rate.'
             :'Neutral, but score '+tv.score+' is higher than only '+tv.percentileRank+'% of sample days — close to the distribution band (53 or below).';
         hc.textContent='⚠ '+(tvEn?cautionEn:String(tv.caution).replace(/하위 (\d+)%/g,'과거 $1%의 날보다 높은 수준'));
       }
