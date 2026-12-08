@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-07T15:11:16Z",
+  "updatedAt": "2026-12-08T06:09:47Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -61,17 +61,17 @@
       "historicalVolatility": "0.71",
       "btcClose": "43315.32",
       "macd": {
-        "macdLine": "-6067.52",
-        "signalLine": "-5125.41",
-        "histogram": "-942.11",
+        "macdLine": "-6014.17",
+        "signalLine": "-5295.04",
+        "histogram": "-719.14",
         "crossType": "NONE",
         "crossLabel": "크로스 없음",
         "bullish": false
       },
       "adx": {
-        "adx": "57.3",
-        "plusDi": "11.0",
-        "minusDi": "40.5",
+        "adx": "57.5",
+        "plusDi": "10.8",
+        "minusDi": "39.6",
         "strength": "STRONG_DOWN",
         "strengthLabel": "강한 하락 추세",
         "trending": true
@@ -365,10 +365,10 @@
       "cumulativeFunding7d": "0.0002",
       "cumulativeFunding30d": "0.001490",
       "ivRv": {
-        "iv": "100.80",
+        "iv": "69.17",
         "rv": "71.00",
-        "spread": "+29.80",
-        "label": "과대"
+        "spread": "-1.83",
+        "label": "균형"
       },
       "fearGreedMa": {
         "currentFg": 8,
@@ -1277,7 +1277,7 @@
     },
     "api_dashboard_etf_flow_history": {
       "hasData": true,
-      "total90d": "-1788.3",
+      "total90d": "-2333.5",
       "trend": "순유출",
       "trendClass": "red",
       "history": [
@@ -1728,8 +1728,8 @@
         },
         {
           "date": "2026-12-04",
-          "daily": "-248.8",
-          "cumulative": "-1788.3"
+          "daily": "-794.0",
+          "cumulative": "-2333.5"
         }
       ],
       "errorMessage": null
@@ -2526,9 +2526,9 @@
     },
     "api_bitcoin_mempool": {
       "hasData": true,
-      "txCount": 94621,
-      "vsizeMb": "37.54",
-      "totalFeeBtc": "0.1066",
+      "txCount": 90609,
+      "vsizeMb": "34.34",
+      "totalFeeBtc": "0.0628",
       "congestionLevel": "혼잡 — 수수료 상승 중",
       "congestionClass": "text-yellow-400",
       "errorMessage": null
@@ -2538,36 +2538,36 @@
       "pools": [
         {
           "name": "AntPool",
-          "sharePct": "22.04"
+          "sharePct": "22.68"
         },
         {
           "name": "Foundry USA",
-          "sharePct": "21.10"
+          "sharePct": "21.23"
         },
         {
           "name": "F2Pool",
-          "sharePct": "17.26"
+          "sharePct": "16.65"
         },
         {
           "name": "ViaBTC",
-          "sharePct": "8.94"
+          "sharePct": "8.84"
         },
         {
           "name": "SpiderPool",
-          "sharePct": "8.00"
+          "sharePct": "8.12"
         }
       ],
-      "top3Concentration": "60.40",
+      "top3Concentration": "60.56",
       "signal": "집중도 위험 -- 51% 공격 리스크 상승",
       "signalClass": "text-red-400",
       "errorMessage": null
     },
     "api_bitcoin_lightning": {
       "hasData": true,
-      "channelCount": 32536,
-      "nodeCount": 16228,
-      "capacityBtc": "3753.4053",
-      "avgChannelSizeBtc": "0.115362",
+      "channelCount": 41080,
+      "nodeCount": 17438,
+      "capacityBtc": "4898.2676",
+      "avgChannelSizeBtc": "0.119237",
       "signal": "Lightning 초기 단계 -- 채택률 모니터링 필요",
       "signalClass": "text-gray-300",
       "errorMessage": null
@@ -4167,9 +4167,9 @@
     },
     "api_dashboard_stablecoin_supply": {
       "hasData": true,
-      "totalMarketCapUsd": "241631699307.54473",
-      "marketCap30dAgoUsd": "247299554145.13575",
-      "growth30dPercent": "-2.29",
+      "totalMarketCapUsd": "241117781624.25141",
+      "marketCap30dAgoUsd": "247218509606.49985",
+      "growth30dPercent": "-2.47",
       "signal": "CONTRACTING",
       "signalLabel": "공급 축소",
       "signalDescription": "자금 이탈/상환 — 약세 압력",
@@ -4177,11 +4177,11 @@
     },
     "api_dashboard_net_liquidity": {
       "hasData": true,
-      "netLiquidityUsdM": "5774569.000",
-      "change4wUsdM": "-217133.000",
-      "change4wPercent": "-3.62",
+      "netLiquidityUsdM": "5774387.000",
+      "change4wUsdM": "-217415.000",
+      "change4wPercent": "-3.63",
       "fedAssetsUsdM": "6737773",
-      "reverseRepoUsdM": "504.000",
+      "reverseRepoUsdM": "686.000",
       "treasuryAccountUsdM": "962700",
       "rrpIncluded": true,
       "signal": "CONTRACTING",
@@ -4230,63 +4230,63 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "47161.70",
-      "openInterestUsd": "5292268750.43577300",
-      "longAccountRatio": "0.6761",
-      "shortAccountRatio": "0.3239",
-      "downsideLiquidationUsd": "3578102902.17",
-      "upsideLiquidationUsd": "1714165848.27",
+      "currentPrice": "47517.70",
+      "openInterestUsd": "5288762876.49690000",
+      "longAccountRatio": "0.6801",
+      "shortAccountRatio": "0.3199",
+      "downsideLiquidationUsd": "3596887632.31",
+      "upsideLiquidationUsd": "1691875244.19",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "42445.53",
+          "price": "42765.93",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1431241160.87"
+          "notionalUsd": "1438755052.92"
         },
         {
-          "price": "51877.87",
+          "price": "52269.47",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "685666339.31"
+          "notionalUsd": "676750097.68"
         },
         {
-          "price": "45275.23",
+          "price": "45616.99",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1252336015.76"
+          "notionalUsd": "1258910671.31"
         },
         {
-          "price": "49048.17",
+          "price": "49418.41",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "599958046.89"
+          "notionalUsd": "592156335.47"
         },
         {
-          "price": "46218.47",
+          "price": "46567.35",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "715620580.43"
+          "notionalUsd": "719377526.46"
         },
         {
-          "price": "48104.93",
+          "price": "48468.05",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "342833169.65"
+          "notionalUsd": "338375048.84"
         },
         {
-          "price": "46690.08",
+          "price": "47042.52",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "178905145.11"
+          "notionalUsd": "179844381.62"
         },
         {
-          "price": "47633.32",
+          "price": "47992.88",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "85708292.41"
+          "notionalUsd": "84593762.21"
         }
       ],
       "errorMessage": null
@@ -5635,7 +5635,7 @@
     },
     "api_ai_digest": {
       "hasData": true,
-      "generatedAt": "2026-12-07T15:11:08.337952Z",
+      "generatedAt": "2026-12-08T06:09:36.028765Z",
       "compositeScore": 63,
       "tone": "NEUTRAL",
       "toneDisplay": "중립",
@@ -5644,30 +5644,30 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "현재 시장은 중립적인 상태로, 공포와 탐욕이 극단적으로 나타나고 있다."
+          "content": "현재 시장은 중립적인 상태로, 공포와 탐욕 지수가 낮고 알트시즌 지수가 높아 다소 긍정적이나, 기술적 지표는 약세를 보임."
         },
         {
           "type": "RISK",
-          "content": "낮은 RSI 수치로 인해 매도 압력이 지속될 가능성이 있다."
+          "content": "낮은 RSI 수치로 인해 매도 압력이 클 수 있음."
         },
         {
           "type": "RISK",
-          "content": "BTC 도미넌스가 높은 상황에서 알트코인 시장이 불안정할 수 있다."
+          "content": "BTC 도미넌스가 높아 알트코인에 대한 투자 위험이 존재."
         },
         {
           "type": "ACTION",
-          "content": "시장의 변동성을 주의 깊게 관찰하며 매매 결정을 내리라."
+          "content": "시장 상황을 면밀히 관찰하며 소액 투자 유지."
         },
         {
           "type": "ACTION",
-          "content": "포트폴리오 다각화를 고려하여 리스크를 분산시키는 것이 바람직하다."
+          "content": "기술적 반등을 기다리며 매수 기회를 노려보는 것이 바람직."
         }
       ],
       "errorMessage": null
     },
     "api_ai_digest_en": {
       "hasData": true,
-      "generatedAt": "2026-12-07T15:11:10.519048Z",
+      "generatedAt": "2026-12-08T06:09:39.907166Z",
       "compositeScore": 63,
       "tone": "NEUTRAL",
       "toneDisplay": "Neutral",
@@ -5676,31 +5676,31 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "The market is currently neutral with mixed indicators suggesting caution."
+          "content": "The market sentiment is neutral with indicators showing mixed signals across various categories."
         },
         {
           "type": "RISK",
-          "content": "Low RSI values indicate potential oversold conditions."
+          "content": "High fear sentiment at 8 may indicate potential for further declines."
         },
         {
           "type": "RISK",
-          "content": "High altcoin season index may lead to volatility in BTC."
+          "content": "Low RSI levels suggest oversold conditions, but recovery may be slow."
         },
         {
           "type": "ACTION",
-          "content": "Monitor BTC dominance for potential shifts in market sentiment."
+          "content": "Consider monitoring for signs of reversal before entering new positions."
         },
         {
           "type": "ACTION",
-          "content": "Consider reducing exposure to high-risk assets in the current environment."
+          "content": "Stay cautious with investments due to current market volatility."
         }
       ],
       "errorMessage": null
     },
     "api_ai_news_sentiment": {
       "hasData": true,
-      "generatedAt": "2026-12-07T15:11:14.300174Z",
-      "compositeScore": "0.081",
+      "generatedAt": "2026-12-08T06:09:42.350305Z",
+      "compositeScore": "-0.013",
       "label": "NEUTRAL",
       "labelDisplay": "중립",
       "labelHexColor": "#FBBF24",
@@ -5708,116 +5708,116 @@
       "modelName": "gpt-4o-mini",
       "items": [
         {
-          "title": "Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms",
+          "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
           "source": "CoinDesk",
-          "url": "https://www.coindesk.com/business/2026/12/07/coinbase-to-move-european-cash-accounts-to-luxembourg-uniting-fiat-and-crypto-arms",
-          "publishedAt": "2026-12-07T12:43:01Z",
-          "score": "0.3"
+          "url": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
+          "publishedAt": "2026-12-08T04:02:52Z",
+          "score": "-0.6"
         },
         {
-          "title": "Bitcoinâs price crash may be nearing bottom as it drops through key Fibonacci level",
+          "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
           "source": "CoinDesk",
-          "url": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
-          "publishedAt": "2026-12-07T12:27:04Z",
-          "score": "-0.5"
-        },
-        {
-          "title": "Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9",
-          "publishedAt": "2026-12-07T12:00:36Z",
-          "score": "0.0"
-        },
-        {
-          "title": "Live updates: Modest bounce for bitcoin as markets brace for Fed rate hike",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
-          "publishedAt": "2026-12-07T11:49:40Z",
+          "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+          "publishedAt": "2026-12-08T01:27:08Z",
           "score": "0.2"
         },
         {
-          "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+          "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
           "source": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
-          "publishedAt": "2026-12-07T11:41:50Z",
+          "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+          "publishedAt": "2026-12-07T23:21:40Z",
+          "score": "0.1"
+        },
+        {
+          "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
+          "publishedAt": "2026-12-07T19:09:10Z",
+          "score": "0.0"
+        },
+        {
+          "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
+          "publishedAt": "2026-12-07T18:54:56Z",
           "score": "0.4"
         },
         {
-          "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
+          "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
           "source": "CoinDesk",
-          "url": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears",
-          "publishedAt": "2026-12-07T10:09:20Z",
-          "score": "0.1"
-        },
-        {
-          "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead",
-          "publishedAt": "2026-12-07T09:53:15Z",
-          "score": "0.0"
-        },
-        {
-          "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
-          "publishedAt": "2026-12-07T05:27:16Z",
+          "url": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
+          "publishedAt": "2026-12-07T18:23:11Z",
           "score": "0.5"
         },
         {
-          "title": "Here’s what happened in crypto today",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-12-07T14:10:09Z",
-          "score": "0.0"
-        },
-        {
-          "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-12-07T13:51:07Z",
-          "score": "0.2"
-        },
-        {
-          "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-12-07T13:29:45Z",
+          "title": "NYSE owner ICE turns to Circleâs USDC for futures collateral as Wall Street embraces longer hours",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
+          "publishedAt": "2026-12-07T17:02:30Z",
           "score": "0.3"
         },
         {
-          "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-12-07T13:08:46Z",
-          "score": "-0.4"
+          "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+          "publishedAt": "2026-12-07T16:47:27Z",
+          "score": "-0.8"
         },
         {
-          "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+          "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
           "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-12-07T11:38:28Z",
-          "score": "0.1"
+          "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedAt": "2026-12-08T03:22:43Z",
+          "score": "0.3"
         },
         {
-          "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+          "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
           "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-12-07T10:36:57Z",
+          "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedAt": "2026-12-08T00:57:41Z",
+          "score": "-0.7"
+        },
+        {
+          "title": "Bitcoin treasury firms split on strategy amid market downturn",
+          "source": "CoinTelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedAt": "2026-12-07T22:18:21Z",
+          "score": "-0.5"
+        },
+        {
+          "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+          "source": "CoinTelegraph",
+          "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedAt": "2026-12-07T22:05:31Z",
+          "score": "0.0"
+        },
+        {
+          "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+          "source": "CoinTelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedAt": "2026-12-07T21:21:48Z",
+          "score": "0.4"
+        },
+        {
+          "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+          "source": "CoinTelegraph",
+          "url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedAt": "2026-12-07T20:21:25Z",
+          "score": "0.0"
+        },
+        {
+          "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+          "source": "CoinTelegraph",
+          "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedAt": "2026-12-07T19:56:18Z",
           "score": "0.6"
         },
         {
-          "title": "UK targets near-final tokenized securities framework by mid-2028",
+          "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
           "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-12-07T10:08:30Z",
-          "score": "0.2"
-        },
-        {
-          "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-12-07T08:40:22Z",
-          "score": "-0.7"
+          "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedAt": "2026-12-07T18:29:37Z",
+          "score": "-0.4"
         }
       ],
       "errorMessage": null
@@ -6833,8 +6833,8 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 194795.92,
-      "currentPrice": 48390.35,
-      "deviationPct": -75.16,
+      "currentPrice": 48950.71,
+      "deviationPct": -74.87,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
@@ -7032,10 +7032,10 @@
       "hasData": true
     },
     "api_expert_sth_cost_basis": {
-      "sthCostBasis": 71539.07,
-      "currentPrice": 48390.35,
-      "priceToSthRatio": 0.6764,
-      "premiumPct": -32.36,
+      "sthCostBasis": 71440.42,
+      "currentPrice": 48950.71,
+      "priceToSthRatio": 0.6852,
+      "premiumPct": -31.48,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
@@ -7065,7 +7065,7 @@
       "hasData": true
     },
     "api_expert_crowd_extreme": {
-      "compositeScore": -43.6,
+      "compositeScore": -44.4,
       "extreme": {
         "name": "CAPITULATION_EXTREME",
         "description": "극단 항복 — 강한 매집 신호"
