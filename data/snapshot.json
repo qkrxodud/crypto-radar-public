@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-09T12:16:57Z",
+  "updatedAt": "2026-12-09T12:37:10Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -61,9 +61,9 @@
       "historicalVolatility": "0.79",
       "btcClose": "47380.24",
       "macd": {
-        "macdLine": "-5853.35",
-        "signalLine": "-5417.54",
-        "histogram": "-435.81",
+        "macdLine": "-5821.40",
+        "signalLine": "-5411.15",
+        "histogram": "-410.25",
         "crossType": "NONE",
         "crossLabel": "크로스 없음",
         "bullish": false
@@ -369,10 +369,10 @@
       "cumulativeFunding7d": "0.0002",
       "cumulativeFunding30d": "0.000866",
       "ivRv": {
-        "iv": "83.09",
+        "iv": "68.54",
         "rv": "79.00",
-        "spread": "+4.09",
-        "label": "균형"
+        "spread": "-10.46",
+        "label": "저평가"
       },
       "fearGreedMa": {
         "currentFg": 5,
@@ -2530,9 +2530,9 @@
     },
     "api_bitcoin_mempool": {
       "hasData": true,
-      "txCount": 69551,
-      "vsizeMb": "31.01",
-      "totalFeeBtc": "0.0456",
+      "txCount": 65682,
+      "vsizeMb": "30.68",
+      "totalFeeBtc": "0.0380",
       "congestionLevel": "혼잡 — 수수료 상승 중",
       "congestionClass": "text-yellow-400",
       "errorMessage": null
@@ -2542,36 +2542,36 @@
       "pools": [
         {
           "name": "Foundry USA",
-          "sharePct": "21.99"
+          "sharePct": "21.94"
         },
         {
           "name": "AntPool",
-          "sharePct": "21.47"
+          "sharePct": "21.53"
         },
         {
           "name": "F2Pool",
-          "sharePct": "16.34"
+          "sharePct": "16.30"
         },
         {
           "name": "ViaBTC",
-          "sharePct": "9.01"
+          "sharePct": "8.99"
         },
         {
           "name": "SpiderPool",
-          "sharePct": "8.48"
+          "sharePct": "8.57"
         }
       ],
-      "top3Concentration": "59.80",
+      "top3Concentration": "59.77",
       "signal": "집중도 주의 -- 상위 풀 과점 경계",
       "signalClass": "text-yellow-400",
       "errorMessage": null
     },
     "api_bitcoin_lightning": {
       "hasData": true,
-      "channelCount": 32536,
-      "nodeCount": 16228,
-      "capacityBtc": "3753.4053",
-      "avgChannelSizeBtc": "0.115362",
+      "channelCount": 41087,
+      "nodeCount": 17437,
+      "capacityBtc": "4896.6034",
+      "avgChannelSizeBtc": "0.119176",
       "signal": "Lightning 초기 단계 -- 채택률 모니터링 필요",
       "signalClass": "text-gray-300",
       "errorMessage": null
@@ -4238,63 +4238,63 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "48664.50",
-      "openInterestUsd": "5395863792.23920000",
-      "longAccountRatio": "0.6324",
-      "shortAccountRatio": "0.3676",
-      "downsideLiquidationUsd": "3412344262.21",
-      "upsideLiquidationUsd": "1983519530.03",
+      "currentPrice": "49074.10",
+      "openInterestUsd": "5414551973.37470000",
+      "longAccountRatio": "0.6328",
+      "shortAccountRatio": "0.3672",
+      "downsideLiquidationUsd": "3426328488.75",
+      "upsideLiquidationUsd": "1988223484.62",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "43798.05",
+          "price": "44166.69",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1364937704.88"
+          "notionalUsd": "1370531395.50"
         },
         {
-          "price": "53530.95",
+          "price": "53981.51",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "793407812.01"
+          "notionalUsd": "795289393.85"
         },
         {
-          "price": "46717.92",
+          "price": "47111.14",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1194320491.77"
+          "notionalUsd": "1199214971.06"
         },
         {
-          "price": "50611.08",
+          "price": "51037.06",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "694231835.51"
+          "notionalUsd": "695878219.62"
         },
         {
-          "price": "47691.21",
+          "price": "48092.62",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "682468852.44"
+          "notionalUsd": "685265697.75"
         },
         {
-          "price": "49637.79",
+          "price": "50055.58",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "396703906.01"
+          "notionalUsd": "397644696.92"
         },
         {
-          "price": "48177.86",
+          "price": "48583.36",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "170617213.11"
+          "notionalUsd": "171316424.44"
         },
         {
-          "price": "49151.15",
+          "price": "49564.84",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "99175976.50"
+          "notionalUsd": "99411174.23"
         }
       ],
       "errorMessage": null
@@ -5643,7 +5643,7 @@
     },
     "api_ai_digest": {
       "hasData": true,
-      "generatedAt": "2026-12-09T12:16:51.528986Z",
+      "generatedAt": "2026-12-09T12:37:04.181143Z",
       "compositeScore": 64,
       "tone": "NEUTRAL",
       "toneDisplay": "중립",
@@ -5652,30 +5652,30 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "현재 시장은 중립적인 상태로, 공포와 탐욕이 혼재되어 있으며 알트코인 시장이 활발하다."
+          "content": "현재 시장은 중립적인 상태로, 공포와 탐욕 지수가 낮아 투자 심리가 위축되어 있다."
         },
         {
           "type": "RISK",
-          "content": "낮은 RSI 수치로 인해 매도 압력이 지속될 가능성이 있다."
+          "content": "낮은 RSI 수치로 인해 추가 하락 가능성이 존재한다."
         },
         {
           "type": "RISK",
-          "content": "BTC 도미넌스가 높아 알트코인에 대한 투자 심리가 약해질 수 있다."
+          "content": "BTC 도미넌스가 높아 알트코인에 대한 투자 위험이 증가하고 있다."
         },
         {
           "type": "ACTION",
-          "content": "시장의 변동성을 고려하여 보수적인 투자 전략을 유지하라."
+          "content": "시장 상황을 면밀히 관찰하며 신중한 접근이 필요하다."
         },
         {
           "type": "ACTION",
-          "content": "알트코인에 대한 관심을 지속하되, 리스크 관리에 유의하라."
+          "content": "단기 거래보다는 장기 투자 전략을 고려하는 것이 바람직하다."
         }
       ],
       "errorMessage": null
     },
     "api_ai_digest_en": {
       "hasData": true,
-      "generatedAt": "2026-12-09T12:16:53.565500Z",
+      "generatedAt": "2026-12-09T12:37:06.640271Z",
       "compositeScore": 64,
       "tone": "NEUTRAL",
       "toneDisplay": "Neutral",
@@ -5684,31 +5684,31 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "The market shows a neutral sentiment with mixed indicators suggesting potential caution."
+          "content": "The market shows a neutral stance with mixed indicators reflecting cautious sentiment."
         },
         {
           "type": "RISK",
-          "content": "Low RSI values indicate oversold conditions, signaling potential price declines."
+          "content": "Low RSI values indicate potential oversold conditions."
         },
         {
           "type": "RISK",
-          "content": "High BTC dominance may limit altcoin growth opportunities."
+          "content": "High BTC dominance suggests altcoins may underperform."
         },
         {
           "type": "ACTION",
-          "content": "Monitor market closely for signs of recovery or further decline."
+          "content": "Monitor market sentiment closely for shifts in fear and greed."
         },
         {
           "type": "ACTION",
-          "content": "Consider reducing exposure to high-risk assets until clearer trends emerge."
+          "content": "Consider diversifying into altcoins if the altseason index remains high."
         }
       ],
       "errorMessage": null
     },
     "api_ai_news_sentiment": {
       "hasData": true,
-      "generatedAt": "2026-12-09T12:16:55.905244Z",
-      "compositeScore": "-0.019",
+      "generatedAt": "2026-12-09T12:37:09.167790Z",
+      "compositeScore": "0.006",
       "label": "NEUTRAL",
       "labelDisplay": "중립",
       "labelHexColor": "#FBBF24",
@@ -5716,39 +5716,53 @@
       "modelName": "gpt-4o-mini",
       "items": [
         {
+          "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
+          "publishedAt": "2026-12-09T12:25:59Z",
+          "score": "0.5"
+        },
+        {
+          "title": "Polymarket's $1 billion raise stalls as Kalshi widens lead and regulatory risks mount",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
+          "publishedAt": "2026-12-09T12:24:29Z",
+          "score": "-0.4"
+        },
+        {
           "title": "With U.S. rate increase priced in, crypto markets brace for Fedâs 2027 outlook",
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
           "publishedAt": "2026-12-09T11:54:09Z",
-          "score": "0.0"
+          "score": "0.2"
         },
         {
           "title": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert",
           "publishedAt": "2026-12-09T11:09:22Z",
-          "score": "0.2"
+          "score": "0.1"
         },
         {
           "title": "Bitcoin 'implied volatility' cools after a panic spike to 170%",
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170",
           "publishedAt": "2026-12-09T10:21:15Z",
-          "score": "-0.3"
+          "score": "0.0"
         },
         {
           "title": "Fed is about to make a big mistake, experts say. Bitcoin tops $48,000",
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
           "publishedAt": "2026-12-09T10:19:09Z",
-          "score": "0.5"
+          "score": "0.6"
         },
         {
           "title": "XRP Ledger catches a flaw that could have charged borrowers twice before lending launch",
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
           "publishedAt": "2026-12-09T08:07:41Z",
-          "score": "-0.4"
+          "score": "-0.3"
         },
         {
           "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
@@ -5756,20 +5770,6 @@
           "url": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
           "publishedAt": "2026-12-09T07:22:00Z",
           "score": "0.4"
-        },
-        {
-          "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
-          "publishedAt": "2026-12-09T07:09:51Z",
-          "score": "0.3"
-        },
-        {
-          "title": "Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition",
-          "publishedAt": "2026-12-09T06:53:45Z",
-          "score": "0.0"
         },
         {
           "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
@@ -5783,7 +5783,7 @@
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-09T10:51:03Z",
-          "score": "-0.6"
+          "score": "-0.2"
         },
         {
           "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
@@ -5804,7 +5804,7 @@
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-09T08:20:00Z",
-          "score": "-0.2"
+          "score": "-0.6"
         },
         {
           "title": "Here’s what happened in crypto today",
@@ -6841,8 +6841,8 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 194969.87,
-      "currentPrice": 49720.99,
-      "deviationPct": -74.5,
+      "currentPrice": 50115.24,
+      "deviationPct": -74.3,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
@@ -7041,9 +7041,9 @@
     },
     "api_expert_sth_cost_basis": {
       "sthCostBasis": 71230.83,
-      "currentPrice": 49720.99,
-      "priceToSthRatio": 0.698,
-      "premiumPct": -30.2,
+      "currentPrice": 50115.24,
+      "priceToSthRatio": 0.7036,
+      "premiumPct": -29.64,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
