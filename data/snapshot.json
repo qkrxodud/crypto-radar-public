@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-10T04:49:43Z",
+  "updatedAt": "2026-12-10T05:09:58Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -61,9 +61,9 @@
       "historicalVolatility": "0.83",
       "btcClose": "50211.86",
       "macd": {
-        "macdLine": "-5516.33",
-        "signalLine": "-5419.19",
-        "histogram": "-97.14",
+        "macdLine": "-5531.10",
+        "signalLine": "-5422.15",
+        "histogram": "-108.96",
         "crossType": "NONE",
         "crossLabel": "크로스 없음",
         "bullish": false
@@ -377,10 +377,10 @@
       "cumulativeFunding7d": "0.0002",
       "cumulativeFunding30d": "0.000809",
       "ivRv": {
-        "iv": "66.67",
+        "iv": "81.16",
         "rv": "83.00",
-        "spread": "-16.33",
-        "label": "저평가"
+        "spread": "-1.84",
+        "label": "균형"
       },
       "fearGreedMa": {
         "currentFg": 5,
@@ -2538,9 +2538,9 @@
     },
     "api_bitcoin_mempool": {
       "hasData": true,
-      "txCount": 83022,
-      "vsizeMb": "32.72",
-      "totalFeeBtc": "0.0464",
+      "txCount": 86117,
+      "vsizeMb": "34.00",
+      "totalFeeBtc": "0.0695",
       "congestionLevel": "혼잡 — 수수료 상승 중",
       "congestionClass": "text-yellow-400",
       "errorMessage": null
@@ -2550,36 +2550,36 @@
       "pools": [
         {
           "name": "AntPool",
-          "sharePct": "22.25"
+          "sharePct": "22.21"
         },
         {
           "name": "Foundry USA",
-          "sharePct": "21.71"
+          "sharePct": "21.78"
         },
         {
           "name": "F2Pool",
-          "sharePct": "15.83"
+          "sharePct": "15.88"
         },
         {
           "name": "ViaBTC",
-          "sharePct": "8.98"
+          "sharePct": "9.01"
         },
         {
           "name": "SpiderPool",
-          "sharePct": "8.02"
+          "sharePct": "7.94"
         }
       ],
-      "top3Concentration": "59.79",
+      "top3Concentration": "59.87",
       "signal": "집중도 주의 -- 상위 풀 과점 경계",
       "signalClass": "text-yellow-400",
       "errorMessage": null
     },
     "api_bitcoin_lightning": {
       "hasData": true,
-      "channelCount": 32536,
-      "nodeCount": 16228,
-      "capacityBtc": "3753.4053",
-      "avgChannelSizeBtc": "0.115362",
+      "channelCount": 41087,
+      "nodeCount": 17437,
+      "capacityBtc": "4896.6034",
+      "avgChannelSizeBtc": "0.119176",
       "signal": "Lightning 초기 단계 -- 채택률 모니터링 필요",
       "signalClass": "text-gray-300",
       "errorMessage": null
@@ -4250,63 +4250,63 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "48934.80",
-      "openInterestUsd": "5362761636.50483600",
-      "longAccountRatio": "0.6286",
-      "shortAccountRatio": "0.3714",
-      "downsideLiquidationUsd": "3371031964.71",
-      "upsideLiquidationUsd": "1991729671.80",
+      "currentPrice": "48774.00",
+      "openInterestUsd": "5342102280.42120000",
+      "longAccountRatio": "0.6295",
+      "shortAccountRatio": "0.3705",
+      "downsideLiquidationUsd": "3362853385.53",
+      "upsideLiquidationUsd": "1979248894.90",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "44041.32",
+          "price": "43896.60",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1348412785.88"
+          "notionalUsd": "1345141354.21"
         },
         {
-          "price": "53828.28",
+          "price": "53651.40",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "796691868.72"
+          "notionalUsd": "791699557.96"
         },
         {
-          "price": "46977.41",
+          "price": "46823.04",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1179861187.65"
+          "notionalUsd": "1176998684.93"
         },
         {
-          "price": "50892.19",
+          "price": "50724.96",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "697105385.13"
+          "notionalUsd": "692737113.21"
         },
         {
-          "price": "47956.10",
+          "price": "47798.52",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "674206392.94"
+          "notionalUsd": "672570677.11"
         },
         {
-          "price": "49913.50",
+          "price": "49749.48",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "398345934.36"
+          "notionalUsd": "395849778.98"
         },
         {
-          "price": "48445.45",
+          "price": "48286.26",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "168551598.24"
+          "notionalUsd": "168142669.28"
         },
         {
-          "price": "49424.15",
+          "price": "49261.74",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "99586483.59"
+          "notionalUsd": "98962444.74"
         }
       ],
       "errorMessage": null
@@ -5655,7 +5655,7 @@
     },
     "api_ai_digest": {
       "hasData": true,
-      "generatedAt": "2026-12-10T04:49:38.824956Z",
+      "generatedAt": "2026-12-10T05:09:52.783068Z",
       "compositeScore": 66,
       "tone": "NEUTRAL",
       "toneDisplay": "중립",
@@ -5664,30 +5664,30 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "현재 매집 우세로 보이나, 전반적인 시장 심리는 공포 단계에 있음."
+          "content": "현재 시장은 매집 우세로, 공포와 탐욕이 혼재된 상태이다."
         },
         {
           "type": "RISK",
-          "content": "낮은 RSI 수치로 인해 추가 하락 가능성이 존재."
+          "content": "낮은 RSI 수치로 인해 추가 하락 가능성이 존재한다."
         },
         {
           "type": "RISK",
-          "content": "거래소 순유입이 감소하고 있어 매도 압력이 우려됨."
+          "content": "거래소 순유입이 마이너스여서 매도 압력이 우려된다."
         },
         {
           "type": "ACTION",
-          "content": "매수 기회를 염두에 두되, 시장 심리를 주의 깊게 살펴야 함."
+          "content": "매수 기회를 포착하되, 손절매 설정을 권장한다."
         },
         {
           "type": "ACTION",
-          "content": "포트폴리오 다각화를 고려하여 리스크를 분산할 필요가 있음."
+          "content": "시장 심리를 주의 깊게 모니터링하며 추가 매수 여부를 결정하라."
         }
       ],
       "errorMessage": null
     },
     "api_ai_digest_en": {
       "hasData": true,
-      "generatedAt": "2026-12-10T04:49:40.357479Z",
+      "generatedAt": "2026-12-10T05:09:54.828391Z",
       "compositeScore": 66,
       "tone": "NEUTRAL",
       "toneDisplay": "Neutral",
@@ -5696,31 +5696,31 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "The market shows a slight bullish sentiment with accumulation dominance, but indicators suggest caution."
+          "content": "The market shows signs of accumulation but remains cautious with low RSI values and mixed sentiment indicators."
         },
         {
           "type": "RISK",
-          "content": "Low RSI values indicate potential oversold conditions."
+          "content": "Low RSI indicates potential oversold conditions."
         },
         {
           "type": "RISK",
-          "content": "Negative NUPL suggests unrealized losses among holders."
+          "content": "Negative funding rates suggest bearish sentiment among traders."
         },
         {
           "type": "ACTION",
-          "content": "Monitor market sentiment closely for signs of recovery."
+          "content": "Monitor market closely for signs of reversal or increased buying pressure."
         },
         {
           "type": "ACTION",
-          "content": "Consider gradual accumulation if bullish signals emerge."
+          "content": "Consider accumulating during dips while managing risk exposure."
         }
       ],
       "errorMessage": null
     },
     "api_ai_news_sentiment": {
       "hasData": true,
-      "generatedAt": "2026-12-10T04:49:41.892065Z",
-      "compositeScore": "-0.094",
+      "generatedAt": "2026-12-10T05:09:57.283250Z",
+      "compositeScore": "-0.088",
       "label": "NEUTRAL",
       "labelDisplay": "중립",
       "labelHexColor": "#FBBF24",
@@ -5732,7 +5732,7 @@
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
           "publishedAt": "2026-12-10T04:48:57Z",
-          "score": "-0.5"
+          "score": "-0.6"
         },
         {
           "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
@@ -5760,7 +5760,7 @@
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
           "publishedAt": "2026-12-09T18:59:39Z",
-          "score": "-0.6"
+          "score": "-0.5"
         },
         {
           "title": "Bitcoin and Ethereumâs quantum race will heat up in 2027. Hereâs what insiders expect",
@@ -5837,7 +5837,7 @@
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-09T19:05:45Z",
-          "score": "-0.6"
+          "score": "-0.5"
         }
       ],
       "errorMessage": null
@@ -6853,8 +6853,8 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 195143.94,
-      "currentPrice": 49907.91,
-      "deviationPct": -74.43,
+      "currentPrice": 49741.17,
+      "deviationPct": -74.51,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
@@ -7053,9 +7053,9 @@
     },
     "api_expert_sth_cost_basis": {
       "sthCostBasis": 69749.34,
-      "currentPrice": 49907.91,
-      "priceToSthRatio": 0.7155,
-      "premiumPct": -28.45,
+      "currentPrice": 49741.17,
+      "priceToSthRatio": 0.7131,
+      "premiumPct": -28.69,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
