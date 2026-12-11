@@ -143,6 +143,8 @@
     'BTC 시즌': { en: 'BTC Season', zh: 'BTC 季节' },
     '알트 시즌': { en: 'Altcoin Season', zh: '山寨季' },
     '알트시즌': { en: 'Altcoin Season', zh: '山寨季' },
+    '혼합장': { en: 'Mixed market', zh: '混合行情' },  /* altcoin.altseasonLabel (도미넌스 40~55%) */
+    '극단 과열': { en: 'Extremely overheated', zh: '极度过热' },  /* Mayer Multiple > 2.4 */
     '중립 구간': { en: 'Neutral zone', zh: '中性区间' },
 
     /* dcaZones[].signal ('강력 매수'는 위 매수 계열에서 이미 정의) */
