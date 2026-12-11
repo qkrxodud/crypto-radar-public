@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-11T11:45:12Z",
+  "updatedAt": "2026-12-11T12:05:28Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -61,9 +61,9 @@
       "historicalVolatility": "0.85",
       "btcClose": "46937.69",
       "macd": {
-        "macdLine": "-5589.71",
-        "signalLine": "-5487.92",
-        "histogram": "-101.79",
+        "macdLine": "-5596.81",
+        "signalLine": "-5489.34",
+        "histogram": "-107.48",
         "crossType": "NONE",
         "crossLabel": "크로스 없음",
         "bullish": false
@@ -381,9 +381,9 @@
       "cumulativeFunding7d": "0.0003",
       "cumulativeFunding30d": "0.000816",
       "ivRv": {
-        "iv": "69.16",
+        "iv": "69.33",
         "rv": "85.00",
-        "spread": "-15.84",
+        "spread": "-15.68",
         "label": "저평가"
       },
       "fearGreedMa": {
@@ -2541,31 +2541,52 @@
       "hasData": true
     },
     "api_bitcoin_mempool": {
-      "hasData": false,
-      "txCount": null,
-      "vsizeMb": null,
-      "totalFeeBtc": null,
-      "congestionLevel": null,
-      "congestionClass": null,
-      "errorMessage": "No mempool data available"
+      "hasData": true,
+      "txCount": 81000,
+      "vsizeMb": "32.95",
+      "totalFeeBtc": "0.0514",
+      "congestionLevel": "혼잡 — 수수료 상승 중",
+      "congestionClass": "text-yellow-400",
+      "errorMessage": null
     },
     "api_bitcoin_mining_pools": {
-      "hasData": false,
-      "pools": null,
-      "top3Concentration": null,
-      "signal": null,
-      "signalClass": null,
-      "errorMessage": "No mining pool data available"
+      "hasData": true,
+      "pools": [
+        {
+          "name": "Foundry USA",
+          "sharePct": "22.65"
+        },
+        {
+          "name": "AntPool",
+          "sharePct": "21.69"
+        },
+        {
+          "name": "F2Pool",
+          "sharePct": "14.96"
+        },
+        {
+          "name": "ViaBTC",
+          "sharePct": "9.62"
+        },
+        {
+          "name": "SpiderPool",
+          "sharePct": "8.76"
+        }
+      ],
+      "top3Concentration": "59.30",
+      "signal": "집중도 주의 -- 상위 풀 과점 경계",
+      "signalClass": "text-yellow-400",
+      "errorMessage": null
     },
     "api_bitcoin_lightning": {
-      "hasData": false,
-      "channelCount": null,
-      "nodeCount": null,
-      "capacityBtc": null,
-      "avgChannelSizeBtc": null,
-      "signal": null,
-      "signalClass": null,
-      "errorMessage": "No Lightning Network data available"
+      "hasData": true,
+      "channelCount": 32536,
+      "nodeCount": 16228,
+      "capacityBtc": "3753.4053",
+      "avgChannelSizeBtc": "0.115362",
+      "signal": "Lightning 초기 단계 -- 채택률 모니터링 필요",
+      "signalClass": "text-gray-300",
+      "errorMessage": null
     },
     "api_dashboard_buy_timing": {
       "hasData": true,
@@ -4162,9 +4183,9 @@
     },
     "api_dashboard_stablecoin_supply": {
       "hasData": true,
-      "totalMarketCapUsd": "241432983055.00315",
+      "totalMarketCapUsd": "241449170594.49338",
       "marketCap30dAgoUsd": "245352484225.09024",
-      "growth30dPercent": "-1.60",
+      "growth30dPercent": "-1.59",
       "signal": "STABLE",
       "signalLabel": "중립",
       "signalDescription": "스테이블코인 공급 횡보 — 자금 흐름 균형",
@@ -4233,63 +4254,63 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "46908.80",
-      "openInterestUsd": "5282700935.11288600",
-      "longAccountRatio": "0.6963",
-      "shortAccountRatio": "0.3037",
-      "downsideLiquidationUsd": "3678344661.12",
-      "upsideLiquidationUsd": "1604356273.99",
+      "currentPrice": "46816.80",
+      "openInterestUsd": "5283398824.47532100",
+      "longAccountRatio": "0.6960",
+      "shortAccountRatio": "0.3040",
+      "downsideLiquidationUsd": "3677245581.83",
+      "upsideLiquidationUsd": "1606153242.64",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "42217.92",
+          "price": "42135.12",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1471337864.45"
+          "notionalUsd": "1470898232.73"
         },
         {
-          "price": "51599.68",
+          "price": "51498.48",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "641742509.60"
+          "notionalUsd": "642461297.06"
         },
         {
-          "price": "45032.45",
+          "price": "44944.13",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1287420631.39"
+          "notionalUsd": "1287035953.64"
         },
         {
-          "price": "48785.15",
+          "price": "48689.47",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "561524695.90"
+          "notionalUsd": "562153634.92"
         },
         {
-          "price": "45970.62",
+          "price": "45880.46",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "735668932.22"
+          "notionalUsd": "735449116.37"
         },
         {
-          "price": "47846.98",
+          "price": "47753.14",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "320871254.80"
+          "notionalUsd": "321230648.53"
         },
         {
-          "price": "46439.71",
+          "price": "46348.63",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "183917233.06"
+          "notionalUsd": "183862279.09"
         },
         {
-          "price": "47377.89",
+          "price": "47284.97",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "80217813.70"
+          "notionalUsd": "80307662.13"
         }
       ],
       "errorMessage": null
@@ -5638,7 +5659,7 @@
     },
     "api_ai_digest": {
       "hasData": true,
-      "generatedAt": "2026-12-11T11:45:05.262670Z",
+      "generatedAt": "2026-12-11T12:05:20.997249Z",
       "compositeScore": 66,
       "tone": "NEUTRAL",
       "toneDisplay": "중립",
@@ -5647,30 +5668,30 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "매집 우세 속에서 시장 심리가 공포에 가까워지고 있다."
+          "content": "현재 매집 우세로 보이며, 심리 지표가 공포에 가까운 상태이다."
         },
         {
           "type": "RISK",
-          "content": "시장 심리가 극단적인 공포 상태로, 추가 하락 가능성이 있다."
+          "content": "시장 심리가 극단적인 공포로 치닫고 있어 추가 하락 가능성이 존재한다."
         },
         {
           "type": "RISK",
-          "content": "RSI 지표가 모두 30 이하로 과매도 상태를 나타내고 있다."
+          "content": "RSI가 낮아 과매도 상태로, 반등이 어려울 수 있다."
         },
         {
           "type": "ACTION",
-          "content": "매수 기회를 엿보며 시장 상황을 주의 깊게 관찰하라."
+          "content": "매수 기회를 염두에 두되, 시장 심리를 주의 깊게 살펴야 한다."
         },
         {
           "type": "ACTION",
-          "content": "손실을 최소화하기 위해 포지션 조정 고려하라."
+          "content": "손절매 설정을 통해 리스크를 관리하는 것이 필요하다."
         }
       ],
       "errorMessage": null
     },
     "api_ai_digest_en": {
       "hasData": true,
-      "generatedAt": "2026-12-11T11:45:06.782224Z",
+      "generatedAt": "2026-12-11T12:05:24.083640Z",
       "compositeScore": 66,
       "tone": "NEUTRAL",
       "toneDisplay": "Neutral",
@@ -5679,7 +5700,7 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "The market shows a slight bullish sentiment with accumulation dominance despite mixed indicators."
+          "content": "The market shows a slight bullish sentiment with accumulation dominance despite some bearish indicators."
         },
         {
           "type": "RISK",
@@ -5687,23 +5708,23 @@
         },
         {
           "type": "RISK",
-          "content": "High BTC dominance suggests altcoin weakness."
+          "content": "Negative NUPL suggests unrealized losses among holders."
         },
         {
           "type": "ACTION",
-          "content": "Consider accumulating BTC in the current market phase."
+          "content": "Consider accumulating BTC during this accumulation phase."
         },
         {
           "type": "ACTION",
-          "content": "Monitor altcoin performance closely for potential entry points."
+          "content": "Monitor macroeconomic factors that could impact market sentiment."
         }
       ],
       "errorMessage": null
     },
     "api_ai_news_sentiment": {
       "hasData": true,
-      "generatedAt": "2026-12-11T11:45:09.756593Z",
-      "compositeScore": "-0.181",
+      "generatedAt": "2026-12-11T12:05:26.546732Z",
+      "compositeScore": "-0.138",
       "label": "NEUTRAL",
       "labelDisplay": "중립",
       "labelHexColor": "#FBBF24",
@@ -5715,14 +5736,14 @@
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
           "publishedAt": "2026-12-11T11:02:33Z",
-          "score": "-0.6"
+          "score": "-0.7"
         },
         {
-          "title": "Live news: Oil slides 4% as bitcoin trades around $48,000",
+          "title": "Live news: Oil slides 4% on Iran peace hopes as bitcoin hovers near $47,000",
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
           "publishedAt": "2026-12-11T10:27:34Z",
-          "score": "-0.3"
+          "score": "0.1"
         },
         {
           "title": "Zcashâs quantum-resistant payment upgrade goes live on official testnet",
@@ -5736,21 +5757,21 @@
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
           "publishedAt": "2026-12-11T06:42:11Z",
-          "score": "-0.4"
+          "score": "-0.5"
         },
         {
           "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
           "publishedAt": "2026-12-11T06:06:46Z",
-          "score": "-0.7"
+          "score": "-0.8"
         },
         {
           "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
           "publishedAt": "2026-12-11T05:50:37Z",
-          "score": "-0.5"
+          "score": "-0.6"
         },
         {
           "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
@@ -5767,11 +5788,18 @@
           "score": "0.0"
         },
         {
+          "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+          "source": "CoinTelegraph",
+          "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedAt": "2026-12-11T11:52:08Z",
+          "score": "0.3"
+        },
+        {
           "title": "THORChain proposal offers nodes a way to turn away illicit funds",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-11T11:08:00Z",
-          "score": "0.3"
+          "score": "0.2"
         },
         {
           "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
@@ -5813,14 +5841,7 @@
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-11T02:43:27Z",
-          "score": "0.3"
-        },
-        {
-          "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-12-11T00:55:47Z",
-          "score": "-0.6"
+          "score": "0.2"
         }
       ],
       "errorMessage": null
@@ -6836,8 +6857,8 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 195318.15,
-      "currentPrice": 48103.22,
-      "deviationPct": -75.37,
+      "currentPrice": 48014.73,
+      "deviationPct": -75.42,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
@@ -7036,9 +7057,9 @@
     },
     "api_expert_sth_cost_basis": {
       "sthCostBasis": 68735.35,
-      "currentPrice": 48103.22,
-      "priceToSthRatio": 0.6998,
-      "premiumPct": -30.02,
+      "currentPrice": 48014.73,
+      "priceToSthRatio": 0.6985,
+      "premiumPct": -30.15,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
