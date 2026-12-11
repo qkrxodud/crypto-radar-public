@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-11T00:24:48Z",
+  "updatedAt": "2026-12-11T00:45:02Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -61,17 +61,17 @@
       "historicalVolatility": "0.85",
       "btcClose": "46937.69",
       "macd": {
-        "macdLine": "-5594.68",
-        "signalLine": "-5488.91",
-        "histogram": "-105.77",
+        "macdLine": "-5576.62",
+        "signalLine": "-5485.30",
+        "histogram": "-91.32",
         "crossType": "NONE",
         "crossLabel": "크로스 없음",
         "bullish": false
       },
       "adx": {
         "adx": "56.8",
-        "plusDi": "14.1",
-        "minusDi": "33.5",
+        "plusDi": "14.0",
+        "minusDi": "33.4",
         "strength": "STRONG_DOWN",
         "strengthLabel": "강한 하락 추세",
         "trending": true
@@ -381,9 +381,9 @@
       "cumulativeFunding7d": "0.0003",
       "cumulativeFunding30d": "0.000816",
       "ivRv": {
-        "iv": "74.68",
+        "iv": "74.81",
         "rv": "85.00",
-        "spread": "-10.32",
+        "spread": "-10.20",
         "label": "저평가"
       },
       "fearGreedMa": {
@@ -2542,9 +2542,9 @@
     },
     "api_bitcoin_mempool": {
       "hasData": true,
-      "txCount": 82432,
-      "vsizeMb": "33.38",
-      "totalFeeBtc": "0.0703",
+      "txCount": 82765,
+      "vsizeMb": "33.20",
+      "totalFeeBtc": "0.0662",
       "congestionLevel": "혼잡 — 수수료 상승 중",
       "congestionClass": "text-yellow-400",
       "errorMessage": null
@@ -2554,7 +2554,7 @@
       "pools": [
         {
           "name": "Foundry USA",
-          "sharePct": "22.53"
+          "sharePct": "22.42"
         },
         {
           "name": "AntPool",
@@ -2573,17 +2573,17 @@
           "sharePct": "8.29"
         }
       ],
-      "top3Concentration": "59.61",
+      "top3Concentration": "59.50",
       "signal": "집중도 주의 -- 상위 풀 과점 경계",
       "signalClass": "text-yellow-400",
       "errorMessage": null
     },
     "api_bitcoin_lightning": {
       "hasData": true,
-      "channelCount": 41087,
-      "nodeCount": 17437,
-      "capacityBtc": "4896.6034",
-      "avgChannelSizeBtc": "0.119176",
+      "channelCount": 32536,
+      "nodeCount": 16228,
+      "capacityBtc": "3753.4053",
+      "avgChannelSizeBtc": "0.115362",
       "signal": "Lightning 초기 단계 -- 채택률 모니터링 필요",
       "signalClass": "text-gray-300",
       "errorMessage": null
@@ -4183,12 +4183,12 @@
     },
     "api_dashboard_stablecoin_supply": {
       "hasData": true,
-      "totalMarketCapUsd": "241424961400.10493",
-      "marketCap30dAgoUsd": "246671110785.31893",
-      "growth30dPercent": "-2.13",
-      "signal": "CONTRACTING",
-      "signalLabel": "공급 축소",
-      "signalDescription": "자금 이탈/상환 — 약세 압력",
+      "totalMarketCapUsd": "241404525209.19786",
+      "marketCap30dAgoUsd": "245352484225.09024",
+      "growth30dPercent": "-1.61",
+      "signal": "STABLE",
+      "signalLabel": "중립",
+      "signalDescription": "스테이블코인 공급 횡보 — 자금 흐름 균형",
       "errorMessage": null
     },
     "api_dashboard_net_liquidity": {
@@ -4254,63 +4254,63 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "46847.50",
-      "openInterestUsd": "5266854381.56750000",
-      "longAccountRatio": "0.6678",
-      "shortAccountRatio": "0.3322",
-      "downsideLiquidationUsd": "3517205356.01",
-      "upsideLiquidationUsd": "1749649025.56",
+      "currentPrice": "47072.40",
+      "openInterestUsd": "5275208333.07120000",
+      "longAccountRatio": "0.6680",
+      "shortAccountRatio": "0.3320",
+      "downsideLiquidationUsd": "3523839166.49",
+      "upsideLiquidationUsd": "1751369166.58",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "42162.75",
+          "price": "42365.16",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1406882142.40"
+          "notionalUsd": "1409535666.60"
         },
         {
-          "price": "51532.25",
+          "price": "51779.64",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "699859610.22"
+          "notionalUsd": "700547666.63"
         },
         {
-          "price": "44973.60",
+          "price": "45189.50",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1231021874.60"
+          "notionalUsd": "1233343708.27"
         },
         {
-          "price": "48721.40",
+          "price": "48955.30",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "612377158.94"
+          "notionalUsd": "612979208.30"
         },
         {
-          "price": "45910.55",
+          "price": "46130.95",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "703441071.20"
+          "notionalUsd": "704767833.30"
         },
         {
-          "price": "47784.45",
+          "price": "48013.85",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "349929805.11"
+          "notionalUsd": "350273833.32"
         },
         {
-          "price": "46379.03",
+          "price": "46601.68",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "175860267.80"
+          "notionalUsd": "176191958.32"
         },
         {
-          "price": "47315.98",
+          "price": "47543.12",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "87482451.28"
+          "notionalUsd": "87568458.33"
         }
       ],
       "errorMessage": null
@@ -5659,7 +5659,7 @@
     },
     "api_ai_digest": {
       "hasData": true,
-      "generatedAt": "2026-12-11T00:24:41.532980Z",
+      "generatedAt": "2026-12-11T00:44:55.640135Z",
       "compositeScore": 66,
       "tone": "NEUTRAL",
       "toneDisplay": "중립",
@@ -5668,30 +5668,30 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "현재 시장은 매집 우세로 보이며, 심리 지표는 공포 상태에 가까움."
+          "content": "현재 시장은 매집 우세 상태로, 공포와 탐욕이 혼재된 상황이다."
         },
         {
           "type": "RISK",
-          "content": "공포탐욕 지표가 5로 극단적인 공포를 나타냄."
+          "content": "낮은 RSI 수치로 인해 추가 하락 가능성이 존재한다."
         },
         {
           "type": "RISK",
-          "content": "RSI(일) 30.07로 과매도 상태에 있음."
+          "content": "거래소 순유입이 마이너스인 점은 매도 압력을 시사한다."
         },
         {
           "type": "ACTION",
-          "content": "매수 기회를 고려하되, 손절매 설정 필수."
+          "content": "매수 기회를 모색하되, 손절 라인을 설정하라."
         },
         {
           "type": "ACTION",
-          "content": "시장 심리 회복을 기다리며 관망하는 것도 좋은 선택."
+          "content": "시장 심리를 주의 깊게 관찰하며 추가 매수 여부를 결정하라."
         }
       ],
       "errorMessage": null
     },
     "api_ai_digest_en": {
       "hasData": true,
-      "generatedAt": "2026-12-11T00:24:43.484023Z",
+      "generatedAt": "2026-12-11T00:44:57.119227Z",
       "compositeScore": 66,
       "tone": "NEUTRAL",
       "toneDisplay": "Neutral",
@@ -5700,7 +5700,7 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "Market sentiment shows accumulation dominance with mixed on-chain and technical indicators."
+          "content": "Market sentiment shows accumulation dominance, but technical indicators suggest caution."
         },
         {
           "type": "RISK",
@@ -5712,19 +5712,19 @@
         },
         {
           "type": "ACTION",
-          "content": "Consider accumulating BTC as sentiment shifts towards accumulation."
+          "content": "Consider gradual accumulation in strong projects."
         },
         {
           "type": "ACTION",
-          "content": "Monitor on-chain metrics for signs of recovery."
+          "content": "Monitor market sentiment and adjust positions accordingly."
         }
       ],
       "errorMessage": null
     },
     "api_ai_news_sentiment": {
       "hasData": true,
-      "generatedAt": "2026-12-11T00:24:46.344157Z",
-      "compositeScore": "-0.150",
+      "generatedAt": "2026-12-11T00:45:00.175487Z",
+      "compositeScore": "-0.106",
       "label": "NEUTRAL",
       "labelDisplay": "중립",
       "labelHexColor": "#FBBF24",
@@ -5736,7 +5736,7 @@
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat",
           "publishedAt": "2026-12-10T23:29:41Z",
-          "score": "-0.4"
+          "score": "-0.5"
         },
         {
           "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
@@ -5750,7 +5750,7 @@
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
           "publishedAt": "2026-12-10T19:55:57Z",
-          "score": "-0.5"
+          "score": "-0.4"
         },
         {
           "title": "How the Trump family's crypto venture became lender, borrower and depositor all at once",
@@ -5820,21 +5820,21 @@
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-10T21:14:54Z",
-          "score": "-0.4"
+          "score": "0.2"
         },
         {
           "title": "Ethereum weighs greater power for large validators to counter quantum threats",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-10T20:52:35Z",
-          "score": "0.2"
+          "score": "0.1"
         },
         {
           "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-10T19:01:26Z",
-          "score": "-0.6"
+          "score": "-0.4"
         },
         {
           "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
@@ -6857,8 +6857,8 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 195318.15,
-      "currentPrice": 48071.45,
-      "deviationPct": -75.39,
+      "currentPrice": 48349.77,
+      "deviationPct": -75.25,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
@@ -7057,9 +7057,9 @@
     },
     "api_expert_sth_cost_basis": {
       "sthCostBasis": 69749.34,
-      "currentPrice": 48071.45,
-      "priceToSthRatio": 0.6892,
-      "premiumPct": -31.08,
+      "currentPrice": 48349.77,
+      "priceToSthRatio": 0.6932,
+      "premiumPct": -30.68,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
