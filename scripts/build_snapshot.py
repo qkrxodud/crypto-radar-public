@@ -71,16 +71,21 @@ def get(path):
         print(f"  [WARN] {path}: {e}")
         return {"hasData": False, "errorMessage": str(e)}
 
+# 응답 성공 여부 — 대부분 hasData를 쓰지만 /api/expert/* 일부(rainbow-chart, sth-cost-basis)는 isAvailable을 쓴다.
+# hasData만 보면 이 둘이 매번 NG로 찍히고 앱 다운 가드의 NG 수에도 섞였다.
+def has_data(v):
+    return bool(v.get("hasData") or v.get("isAvailable"))
+
 print("[build_snapshot] Fetching all endpoints...")
 data = {}
 for ep in ENDPOINTS:
     key = KEY_OVERRIDES.get(ep) or ep.lstrip("/").replace("/", "_").replace("-", "_").replace("?days=90","")
     data[key] = get(ep)
-    print(f"  {'OK' if data[key].get('hasData') else 'NG'}  {ep}")
+    print(f"  {'OK' if has_data(data[key]) else 'NG'}  {ep}")
 
 # 앱 다운 가드: NG가 절반을 넘으면(정상 상태는 2/48) 빈 스냅샷으로 사이트를 덮지 않는다.
 # 2026-09-16 사고 — 앱이 꺼진 4시간 동안 48/48 NG 스냅샷이 그대로 푸시돼 공개 사이트가 빈 화면.
-ng_count = sum(1 for v in data.values() if not v.get("hasData"))
+ng_count = sum(1 for v in data.values() if not has_data(v))
 if ng_count > len(data) // 2:
     print(f"\n[build_snapshot] ABORT: {ng_count}/{len(data)} endpoints NG — app looks down, keeping last snapshot")
     sys.exit(2)
