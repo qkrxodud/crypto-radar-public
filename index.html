@@ -889,6 +889,7 @@
                 <tbody id="verdictRows"></tbody>
               </table></div>
               <div id="verdictNote" style="margin-top:8px;font-size:12px;color:var(--t3)"></div>
+              <div id="verdictFootnote" style="display:none;margin-top:6px;font-size:11.5px;color:var(--t3);line-height:1.55"></div>
               <div id="adverseBlock" style="display:none">
                 <div class="ch" style="margin:16px 0 8px" data-en="Drawdown after entry — if you had bought on a day in each band, how far did price fall below your entry within 90 / 180 days, and how long until it was back? (median, with the worst 10% in brackets)">진입 후 역행폭 — 각 구간이던 날 샀다면 90 / 180일 안에 진입가보다 얼마나 밀렸고, 언제 진입가로 돌아왔나 (중앙값, 괄호는 나쁜 쪽 10%)</div>
                 <div class="xscroll"><table style="width:100%;border-collapse:collapse;font-size:12px;white-space:nowrap">
@@ -918,6 +919,7 @@
                 </tr></thead>
                 <tbody id="landmarkRows"></tbody>
               </table></div>
+              <div id="landmarkFootnote" style="display:none;margin-top:6px;font-size:11.5px;color:var(--t3);line-height:1.55"></div>
             </div>
             <div id="shadowBlock" style="display:none">
               <div class="ch" style="margin:16px 0 8px" data-en="Shadow threshold tracking — would a stricter buy bar (70) have done better than the live one (65)? Observation only; the live threshold changes only after a statistical significance gate.">그림자 임계값 추적 — 실전 매수 기준(65점)보다 엄격한 기준(70점)이 더 나았을까요? 관찰 전용이며, 실전 기준 변경은 통계적 유의성 게이트 통과 후에만 검토합니다.</div>
@@ -1499,24 +1501,65 @@ async function init(){
       var lm=tv.landmarks;
       if(lm&&lm.rows&&lm.rows.length){
         ge('landmarkBlock').style.display='';
-        ge('landmarkSummary').textContent=tvEn?('On '+lm.hitCount+' of '+lm.total+' well-known cycle tops and bottoms, that day\'s label pointed the right way (top = distribution label, bottom = accumulation label; neutral counts as a miss).'):lm.summary;
+        var lmEx=lm.excludedCount||0;
+        ge('landmarkSummary').textContent=tvEn?('On '+lm.hitCount+' of '+(lm.total-lmEx)+' well-known cycle tops and bottoms'+(lmEx?' ('+lmEx+' excluded)':'')+', that day\'s label pointed the right way (top = distribution label, bottom = accumulation label; neutral counts as a miss'+(lmEx?'; partial-collection days are excluded':'')+').'):lm.summary;
         var ltb=ge('landmarkRows');ltb.innerHTML='';
         lm.rows.forEach(function(r){
           var col=bandCol[r.label]||'var(--t2)';
           var kindCol=r.kind==='TOP'?RED:BLUE;
           var tr=document.createElement('tr');
-          tr.style.cssText='border-top:1px solid var(--line);text-align:right;font-family:var(--mono)';
+          tr.style.cssText='border-top:1px solid var(--line);text-align:right;font-family:var(--mono)'+(r.excluded?';opacity:.55':'');
+          if(r.excluded) col='var(--t3)';
           tr.innerHTML='<td style="text-align:left;padding:6px 8px 6px 0;font-family:inherit;color:var(--t1)">'+r.date+' <span style="color:var(--t3)">'+(tvEn?'':r.event)+'</span></td>'
             +'<td style="padding:6px 8px;color:'+kindCol+'">'+(tvEn?(r.kind==='TOP'?'Top':'Bottom'):r.kindDisplay)+'</td>'
             +'<td style="padding:6px 8px;color:var(--t2)">'+(r.btcClose?'$'+Number(r.btcClose).toLocaleString('en-US'):'--')+'</td>'
             +'<td style="padding:6px 8px;color:'+col+'">'+r.score+' · '+ML(r.labelDisplay||r.label)+'</td>'
-            +'<td style="padding:6px 8px;color:'+(r.hit?GREEN:RED)+'">'+(r.hit?'✓':'✗')+'</td>'
+            +(r.excluded
+              ?'<td style="padding:6px 8px;color:var(--t3);font-family:inherit">'+(tvEn?'Excluded (partial collection day)':(r.excludedReason||'판정 제외'))+'</td>'
+              :'<td style="padding:6px 8px;color:'+(r.hit?GREEN:RED)+'">'+(r.hit?'✓':'✗')+'</td>')
             +'<td style="padding:6px 0 6px 8px;color:'+(r.forward90dReturn&&r.forward90dReturn.charAt(0)==='-'?RED:GREEN)+'">'+(r.forward90dReturn||'--')+'</td>';
           ltb.appendChild(tr);
         });
       }
     }
   }catch(e){console.warn('[dashboard] timing-verdict render failed:',e&&e.message);}
+  /* [V17-02 후속] 근거표·랜드마크 각주 — 표본 시작부 웜업(warmupNote)과 부분 수집 행 제외. 수치는 응답에서 계산 */
+  try{
+    var tvf=d.api_dashboard_timing_verdict||{};
+    var fEn=window.BTCI18N&&window.BTCI18N.lang==='en';
+    var notes=[];
+    if(tvf.warmupNote){
+      var wd=String(tvf.warmupNote).match(/\d{4}-\d{2}-\d{2}/g)||[];
+      notes.push(fEn
+        ?'Sample warm-up: from '+(wd[0]||'the start of the sample')+' to '+(wd[1]||'--')+', price history was still building up, so some long-term indicators had not been computed yet and the score was calculated without them. There is no settled level to compare against, so these days are not marked provisional.'
+        :String(tvf.warmupNote));
+    }
+    var pd=(tvf.provisionalDates||[]).slice().sort();
+    if(pd.length){
+      /* 가장 긴 연속 구간과 전체 일수 */
+      var best={s:pd[0],e:pd[0],n:1},cur={s:pd[0],e:pd[0],n:1};
+      for(var i=1;i<pd.length;i++){
+        var gap=(Date.parse(pd[i])-Date.parse(pd[i-1]))/86400000;
+        if(gap===1){cur.e=pd[i];cur.n++;}else{cur={s:pd[i],e:pd[i],n:1};}
+        if(cur.n>best.n) best={s:cur.s,e:cur.e,n:cur.n};
+      }
+      var others=pd.length-best.n;
+      notes.push(fEn
+        ?'Since 2026-12-11, partially collected rows ('+best.s.slice(0,7)+' to '+best.e.slice(0,7)+', '+best.n+' days'+(others?', plus '+others+' other days':'')+') are excluded from this table, so figures may differ from those published earlier.'
+        :'2026-12-11부터 부분 수집 행('+best.s.slice(0,7)+'~'+best.e.slice(0,7)+', '+best.n+'일'+(others?' 외 '+others+'일':'')+')을 근거표에서 제외 — 이전 공개 수치와 다를 수 있음');
+    }
+    if(notes.length){
+      var vf=ge('verdictFootnote');vf.style.display='';vf.innerHTML=notes.map(function(n){return '※ '+n;}).join('<br>');
+      var lmf=(tvf.landmarks||{}).excludedCount||0;
+      if(lmf||pd.length){
+        var lf=ge('landmarkFootnote');lf.style.display='';
+        lf.innerHTML='※ '+(fEn
+          ?'Landmarks that fall on a partially collected day are shown as "excluded" and left out of the hit count; their stored score and label are shown as they are.'
+          :'부분 수집일에 걸린 랜드마크는 "판정 제외"로 표시하고 적중 집계에서 뺍니다. 점수·라벨은 저장값 그대로 보여줍니다.')
+          +(pd.length?'<br>※ '+notes[notes.length-1]:'');
+      }
+    }
+  }catch(e){console.warn('[dashboard] verdict footnote render failed:',e&&e.message);}
   /* [V17-N3] 급락 국면 배너 — 사전 고정 조건(일봉 7일 ≤ −20%) 발동일에만. 표본 30일 미만 시계는 분포 대신 에피소드 날짜 */
   try{
     var cr=(d.api_dashboard_timing_verdict||{}).crashRegime;
