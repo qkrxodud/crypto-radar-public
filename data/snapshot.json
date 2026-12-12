@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-12T08:13:48Z",
+  "updatedAt": "2026-12-12T08:34:16Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -60,9 +60,9 @@
       "historicalVolatility": "0.85",
       "btcClose": "47568.07",
       "macd": {
-        "macdLine": "-5413.08",
-        "signalLine": "-5478.31",
-        "histogram": "65.23",
+        "macdLine": "-5409.57",
+        "signalLine": "-5477.60",
+        "histogram": "68.04",
         "crossType": "GOLDEN",
         "crossLabel": "골든크로스",
         "bullish": false
@@ -3223,52 +3223,31 @@
       "hasData": true
     },
     "api_bitcoin_mempool": {
-      "hasData": true,
-      "txCount": 73074,
-      "vsizeMb": "31.20",
-      "totalFeeBtc": "0.0560",
-      "congestionLevel": "혼잡 — 수수료 상승 중",
-      "congestionClass": "text-yellow-400",
-      "errorMessage": null
+      "hasData": false,
+      "txCount": null,
+      "vsizeMb": null,
+      "totalFeeBtc": null,
+      "congestionLevel": null,
+      "congestionClass": null,
+      "errorMessage": "No mempool data available"
     },
     "api_bitcoin_mining_pools": {
-      "hasData": true,
-      "pools": [
-        {
-          "name": "Foundry USA",
-          "sharePct": "23.45"
-        },
-        {
-          "name": "AntPool",
-          "sharePct": "21.52"
-        },
-        {
-          "name": "F2Pool",
-          "sharePct": "15.31"
-        },
-        {
-          "name": "ViaBTC",
-          "sharePct": "9.42"
-        },
-        {
-          "name": "SpiderPool",
-          "sharePct": "8.89"
-        }
-      ],
-      "top3Concentration": "60.28",
-      "signal": "집중도 위험 -- 51% 공격 리스크 상승",
-      "signalClass": "text-red-400",
-      "errorMessage": null
+      "hasData": false,
+      "pools": null,
+      "top3Concentration": null,
+      "signal": null,
+      "signalClass": null,
+      "errorMessage": "No mining pool data available"
     },
     "api_bitcoin_lightning": {
-      "hasData": true,
-      "channelCount": 32536,
-      "nodeCount": 16228,
-      "capacityBtc": "3753.4053",
-      "avgChannelSizeBtc": "0.115362",
-      "signal": "Lightning 초기 단계 -- 채택률 모니터링 필요",
-      "signalClass": "text-gray-300",
-      "errorMessage": null
+      "hasData": false,
+      "channelCount": null,
+      "nodeCount": null,
+      "capacityBtc": null,
+      "avgChannelSizeBtc": null,
+      "signal": null,
+      "signalClass": null,
+      "errorMessage": "No Lightning Network data available"
     },
     "api_dashboard_buy_timing": {
       "hasData": true,
@@ -4931,63 +4910,63 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "47422.10",
-      "openInterestUsd": "5119027666.84800000",
-      "longAccountRatio": "0.7002",
-      "shortAccountRatio": "0.2998",
-      "downsideLiquidationUsd": "3584343172.33",
-      "upsideLiquidationUsd": "1534684494.52",
+      "currentPrice": "47444.30",
+      "openInterestUsd": "5130076794.79827300",
+      "longAccountRatio": "0.6976",
+      "shortAccountRatio": "0.3024",
+      "downsideLiquidationUsd": "3578741572.05",
+      "upsideLiquidationUsd": "1551335222.75",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "42679.89",
+          "price": "42699.87",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1433737268.93"
+          "notionalUsd": "1431496628.82"
         },
         {
-          "price": "52164.31",
+          "price": "52188.73",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "613873797.81"
+          "notionalUsd": "620534089.10"
         },
         {
-          "price": "45525.22",
+          "price": "45546.53",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1254520110.31"
+          "notionalUsd": "1252559550.22"
         },
         {
-          "price": "49318.98",
+          "price": "49342.07",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "537139573.08"
+          "notionalUsd": "542967327.96"
         },
         {
-          "price": "46473.66",
+          "price": "46495.41",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "716868634.47"
+          "notionalUsd": "715748314.41"
         },
         {
-          "price": "48370.54",
+          "price": "48393.19",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "306936898.90"
+          "notionalUsd": "310267044.55"
         },
         {
-          "price": "46947.88",
+          "price": "46969.86",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "179217158.62"
+          "notionalUsd": "178937078.60"
         },
         {
-          "price": "47896.32",
+          "price": "47918.74",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "76734224.73"
+          "notionalUsd": "77566761.14"
         }
       ],
       "errorMessage": null
@@ -6395,7 +6374,7 @@
     },
     "api_ai_digest": {
       "hasData": true,
-      "generatedAt": "2026-12-12T08:00:03.508279Z",
+      "generatedAt": "2026-12-12T08:30:03.093350Z",
       "compositeScore": 67,
       "tone": "NEUTRAL",
       "toneDisplay": "중립",
@@ -6404,30 +6383,30 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "최근 BTC 가격이 하락세를 보이고 있으며, 현재 시장은 극도의 공포 상태에 있다."
+          "content": "최근 7일 동안 BTC 가격이 상승했으나, 30일 기준으로 가격 하락이 지속되고 있다."
         },
         {
           "type": "RISK",
-          "content": "BTC 가격이 사상 최고가 대비 61.8% 하락하여 투자 심리가 위축되고 있다."
+          "content": "공포탐욕 지수가 7로 극단적인 공포를 나타낸다."
         },
         {
           "type": "RISK",
-          "content": "공포탐욕 지수가 7로, 시장의 불안정성이 높다."
+          "content": "RSI 지수가 30 이하로 과매도 상태에 있다."
         },
         {
           "type": "ACTION",
-          "content": "현재 매수보다는 관망하며 시장 상황을 주의 깊게 살펴보는 것이 좋다."
+          "content": "단기 반등을 노리며 매수 기회를 고려하라."
         },
         {
           "type": "ACTION",
-          "content": "추가적인 하락 가능성을 염두에 두고 손실을 최소화하는 전략을 고려하라."
+          "content": "손실을 줄이기 위해 포지션 조정을 검토하라."
         }
       ],
       "errorMessage": null
     },
     "api_ai_digest_en": {
       "hasData": true,
-      "generatedAt": "2026-12-12T07:53:40.604181Z",
+      "generatedAt": "2026-12-12T08:34:13.036566Z",
       "compositeScore": 67,
       "tone": "NEUTRAL",
       "toneDisplay": "Neutral",
@@ -6436,23 +6415,23 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "The market shows a slight bullish sentiment despite a significant long-term price decline."
+          "content": "The market shows signs of accumulation despite a significant price decline of 35.7% over the last 30 days."
         },
         {
           "type": "RISK",
-          "content": "High fear level at 7 indicates extreme market pessimism."
+          "content": "Extreme fear in the market with a Fear & Greed index at 7."
         },
         {
           "type": "RISK",
-          "content": "BTC's drawdown from its all-time high is severe at -61.8%."
+          "content": "BTC's drawdown from its all-time high is at 61.8%, indicating potential long-term bearish sentiment."
         },
         {
           "type": "ACTION",
-          "content": "Consider accumulating BTC as it shows signs of potential recovery."
+          "content": "Consider accumulating BTC at current levels, as indicators suggest potential for recovery."
         },
         {
           "type": "ACTION",
-          "content": "Monitor market sentiment and adjust positions accordingly."
+          "content": "Monitor on-chain metrics closely for signs of reversal in market sentiment."
         }
       ],
       "errorMessage": null
@@ -7669,14 +7648,14 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 195492.49,
-      "currentPrice": 47426.85,
-      "deviationPct": -75.74,
+      "currentPrice": 47471.28,
+      "deviationPct": -75.72,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
       "priceSourceLabel": "바이낸스 현물 실시간",
       "priceSource": "BINANCE_SPOT_LIVE",
-      "priceAsOf": "2026-12-12T17:13:46.859132+09:00",
+      "priceAsOf": "2026-12-12T17:34:13.269104+09:00",
       "isAvailable": true
     },
     "api_analysis_mayer_multiple": {
@@ -7872,9 +7851,9 @@
     },
     "api_expert_sth_cost_basis": {
       "sthCostBasis": 66969.24,
-      "currentPrice": 47426.85,
-      "priceToSthRatio": 0.7082,
-      "premiumPct": -29.18,
+      "currentPrice": 47471.28,
+      "priceToSthRatio": 0.7089,
+      "premiumPct": -29.11,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
@@ -7884,7 +7863,7 @@
       "method": "온체인 실측 STH 실현가 (bitcoin-data.com)",
       "priceSourceLabel": "바이낸스 현물 실시간",
       "priceSource": "BINANCE_SPOT_LIVE",
-      "priceAsOf": "2026-12-12T17:13:46.942624+09:00"
+      "priceAsOf": "2026-12-12T17:34:15.242456+09:00"
     },
     "api_analysis_season_scores": {
       "btcSeasonScore": 42,
