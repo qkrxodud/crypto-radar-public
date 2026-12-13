@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-13T05:46:20Z",
+  "updatedAt": "2026-12-13T06:22:22Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -61,9 +61,9 @@
       "historicalVolatility": "0.83",
       "btcClose": "47625.38",
       "macd": {
-        "macdLine": "-5122.95",
-        "signalLine": "-5411.87",
-        "histogram": "288.92",
+        "macdLine": "-5125.27",
+        "signalLine": "-5412.33",
+        "histogram": "287.07",
         "crossType": "NONE",
         "crossLabel": "크로스 없음",
         "bullish": false
@@ -389,7 +389,7 @@
       "fearGreedMa": {
         "currentFg": 7,
         "fgMa30": "10.0",
-        "btcMa30": "56508.60",
+        "btcMa30": "56488.42",
         "consecutiveFear": 30,
         "maxConsecutiveFear": 30,
         "interpretation": "극도 공포 구간, 매수 고려"
@@ -456,7 +456,7 @@
             {
               "date": "12-12",
               "color": "down",
-              "value": "31.90"
+              "value": "30.14"
             },
             {
               "date": "12-13",
@@ -576,7 +576,7 @@
             {
               "date": "12-12",
               "color": "down",
-              "value": "-0.09"
+              "value": "-0.10"
             },
             {
               "date": "12-13",
@@ -1279,7 +1279,7 @@
         {
           "date": "2026-12-12",
           "score": 67,
-          "btcClose": "47568.07",
+          "btcClose": "46962.88",
           "provisional": false
         },
         {
@@ -3224,31 +3224,52 @@
       "hasData": true
     },
     "api_bitcoin_mempool": {
-      "hasData": false,
-      "txCount": null,
-      "vsizeMb": null,
-      "totalFeeBtc": null,
-      "congestionLevel": null,
-      "congestionClass": null,
-      "errorMessage": "No mempool data available"
+      "hasData": true,
+      "txCount": 82795,
+      "vsizeMb": "32.73",
+      "totalFeeBtc": "0.0427",
+      "congestionLevel": "혼잡 — 수수료 상승 중",
+      "congestionClass": "text-yellow-400",
+      "errorMessage": null
     },
     "api_bitcoin_mining_pools": {
-      "hasData": false,
-      "pools": null,
-      "top3Concentration": null,
-      "signal": null,
-      "signalClass": null,
-      "errorMessage": "No mining pool data available"
+      "hasData": true,
+      "pools": [
+        {
+          "name": "Foundry USA",
+          "sharePct": "24.00"
+        },
+        {
+          "name": "AntPool",
+          "sharePct": "21.38"
+        },
+        {
+          "name": "F2Pool",
+          "sharePct": "14.47"
+        },
+        {
+          "name": "SpiderPool",
+          "sharePct": "9.22"
+        },
+        {
+          "name": "ViaBTC",
+          "sharePct": "9.12"
+        }
+      ],
+      "top3Concentration": "59.85",
+      "signal": "집중도 주의 -- 상위 풀 과점 경계",
+      "signalClass": "text-yellow-400",
+      "errorMessage": null
     },
     "api_bitcoin_lightning": {
-      "hasData": false,
-      "channelCount": null,
-      "nodeCount": null,
-      "capacityBtc": null,
-      "avgChannelSizeBtc": null,
-      "signal": null,
-      "signalClass": null,
-      "errorMessage": "No Lightning Network data available"
+      "hasData": true,
+      "channelCount": 41080,
+      "nodeCount": 17438,
+      "capacityBtc": "4898.2676",
+      "avgChannelSizeBtc": "0.119237",
+      "signal": "Lightning 초기 단계 -- 채택률 모니터링 필요",
+      "signalClass": "text-gray-300",
+      "errorMessage": null
     },
     "api_dashboard_buy_timing": {
       "hasData": true,
@@ -3307,21 +3328,21 @@
           "window": "30일",
           "avgScore": 69,
           "buyPct": "73.3%",
-          "avgBtc": "$56,509",
+          "avgBtc": "$56,488",
           "n": 30
         },
         {
           "window": "60일",
           "avgScore": 64,
           "buyPct": "36.7%",
-          "avgBtc": "$67,646",
+          "avgBtc": "$67,636",
           "n": 60
         },
         {
           "window": "90일",
           "avgScore": 63,
           "buyPct": "24.4%",
-          "avgBtc": "$72,674",
+          "avgBtc": "$72,667",
           "n": 90
         }
       ],
@@ -3430,14 +3451,14 @@
           "date": "2026-12-12",
           "score": 67,
           "scoreDelta": 1,
-          "pricePct": "1.34",
+          "pricePct": "0.05",
           "divergenceType": "수렴"
         },
         {
           "date": "2026-12-13",
           "score": 66,
           "scoreDelta": -1,
-          "pricePct": "0.12",
+          "pricePct": "1.41",
           "divergenceType": "부정 다이버전스"
         }
       ],
@@ -3452,16 +3473,16 @@
         {
           "label": "65점 이상 매수",
           "entryCount": 22,
-          "avgEntry": "$56418",
+          "avgEntry": "$56390",
           "todayClose": "$47625",
-          "returnPct": "-15.58"
+          "returnPct": "-15.54"
         },
         {
           "label": "50점 이상 매수",
           "entryCount": 90,
-          "avgEntry": "$72674",
+          "avgEntry": "$72667",
           "todayClose": "$47625",
-          "returnPct": "-34.47"
+          "returnPct": "-34.46"
         }
       ],
       "indicatorBreakdown": {
@@ -3603,9 +3624,9 @@
         },
         {
           "name": "RSI",
-          "correlation": "-0.524",
+          "correlation": "-0.525",
           "strength": "보통 음의 상관",
-          "absValue": "0.524"
+          "absValue": "0.525"
         },
         {
           "name": "OI비율",
@@ -3641,13 +3662,13 @@
         },
         {
           "period": "3일후",
-          "pearsonR": "-0.036",
+          "pearsonR": "-0.037",
           "strength": "약함",
           "sampleCount": 87
         },
         {
           "period": "7일후",
-          "pearsonR": "-0.375",
+          "pearsonR": "-0.377",
           "strength": "중간",
           "sampleCount": 83
         }
@@ -4157,13 +4178,13 @@
         {
           "day": "토",
           "dayOfWeek": "SATURDAY",
-          "avgReturn": "-0.8980",
+          "avgReturn": "-0.9972",
           "count": 13
         },
         {
           "day": "일",
           "dayOfWeek": "SUNDAY",
-          "avgReturn": "-1.0601",
+          "avgReturn": "-0.9609",
           "count": 13
         }
       ],
@@ -4916,72 +4937,72 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "48460.00",
-      "openInterestUsd": "5146260056.14480000",
-      "longAccountRatio": "0.6781",
-      "shortAccountRatio": "0.3219",
-      "downsideLiquidationUsd": "3489678944.07",
-      "upsideLiquidationUsd": "1656581112.07",
+      "currentPrice": "48536.00",
+      "openInterestUsd": "5168862195.78050000",
+      "longAccountRatio": "0.6780",
+      "shortAccountRatio": "0.3220",
+      "downsideLiquidationUsd": "3504488568.74",
+      "upsideLiquidationUsd": "1664373627.04",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "43614.00",
+          "price": "43682.40",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1395871577.63"
+          "notionalUsd": "1401795427.50"
         },
         {
-          "price": "53306.00",
+          "price": "53389.60",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "662632444.83"
+          "notionalUsd": "665749450.82"
         },
         {
-          "price": "46521.60",
+          "price": "46594.56",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1221387630.43"
+          "notionalUsd": "1226570999.06"
         },
         {
-          "price": "50398.40",
+          "price": "50477.44",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "579803389.23"
+          "notionalUsd": "582530769.46"
         },
         {
-          "price": "47490.80",
+          "price": "47565.28",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "697935788.81"
+          "notionalUsd": "700897713.75"
         },
         {
-          "price": "49429.20",
+          "price": "49506.72",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "331316222.41"
+          "notionalUsd": "332874725.41"
         },
         {
-          "price": "47975.40",
+          "price": "48050.64",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "174483947.20"
+          "notionalUsd": "175224428.44"
         },
         {
-          "price": "48944.60",
+          "price": "49021.36",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "82829055.60"
+          "notionalUsd": "83218681.35"
         }
       ],
       "errorMessage": null
     },
     "api_dashboard_rolling_correlation": {
       "hasData": true,
-      "btcVsSpx": "0.9601",
-      "btcVsDxy": "0.9558",
-      "btcVsGold": "0.9461",
+      "btcVsSpx": "0.9598",
+      "btcVsDxy": "0.9554",
+      "btcVsGold": "0.9457",
       "windowDays": 30,
       "regime": "RISK_ON",
       "regimeLabel": "위험자산 동조",
@@ -6367,16 +6388,16 @@
           "date": "2026-12-12",
           "fearGreed": 7,
           "mvrvZScore": "-0.29",
-          "rsiDaily": "31.90",
-          "rsiWeekly": "29.29",
+          "rsiDaily": "30.14",
+          "rsiWeekly": "28.53",
           "fundingRate": "-0.00000112",
-          "nupl": "-0.09",
+          "nupl": "-0.10",
           "sopr": "0.9343",
           "longShortRatio": "2.34",
           "btcDominance": "54",
           "openInterestRatio": "1.06",
           "putCallRatio": "0.7962",
-          "btcClose": "47568.07",
+          "btcClose": "46962.88",
           "readinessScore": 67
         },
         {
@@ -6402,7 +6423,7 @@
     },
     "api_ai_digest": {
       "hasData": true,
-      "generatedAt": "2026-12-13T05:39:35.486905Z",
+      "generatedAt": "2026-12-13T06:00:03.209663Z",
       "compositeScore": 66,
       "tone": "NEUTRAL",
       "toneDisplay": "중립",
@@ -6411,30 +6432,30 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "최근 BTC 가격이 7일 동안 10% 상승했으나, 30일 기준으로는 33.4% 하락했습니다."
+          "content": "최근 BTC 가격이 7일 동안 10% 상승했으나, 30일 동안 33.4% 하락하여 가격 하락세가 우려된다."
         },
         {
           "type": "RISK",
-          "content": "공포탐욕 지수가 7로 극단적인 공포를 나타냅니다."
+          "content": "공포탐욕 지수가 7로 극단적 공포를 나타내고 있다."
         },
         {
           "type": "RISK",
-          "content": "RSI가 30 이하로 과매도 상태입니다."
+          "content": "RSI 지수가 32.06으로 과매도 상태에 있다."
         },
         {
           "type": "ACTION",
-          "content": "단기 반등을 이용해 매도 고려하십시오."
+          "content": "단기 반등 가능성을 고려하여 매수 기회를 탐색하라."
         },
         {
           "type": "ACTION",
-          "content": "시장의 전반적인 하락세를 주의 깊게 관찰하십시오."
+          "content": "가격 하락에 대비해 손절매 설정을 권장한다."
         }
       ],
       "errorMessage": null
     },
     "api_ai_digest_en": {
       "hasData": true,
-      "generatedAt": "2026-12-13T05:46:16.431864Z",
+      "generatedAt": "2026-12-13T06:22:19.831705Z",
       "compositeScore": 66,
       "tone": "NEUTRAL",
       "toneDisplay": "Neutral",
@@ -6443,30 +6464,30 @@
       "sections": [
         {
           "type": "SUMMARY",
-          "content": "The market shows signs of accumulation despite a significant price decline of 33.4% over the past month."
+          "content": "The market shows a slight bullish sentiment despite a significant price decline over the past month."
         },
         {
           "type": "RISK",
-          "content": "High fear sentiment at 7 indicates potential market panic."
+          "content": "High fear level at 7 indicates extreme market pessimism."
         },
         {
           "type": "RISK",
-          "content": "RSI levels are low (daily 32.06, weekly 27.64), suggesting oversold conditions."
+          "content": "BTC's drawdown from its all-time high is severe at -61.8%."
         },
         {
           "type": "ACTION",
-          "content": "Consider accumulating BTC as it shows signs of recovery with a 10% increase over the past week."
+          "content": "Monitor for potential recovery signals in the next few weeks."
         },
         {
           "type": "ACTION",
-          "content": "Monitor market sentiment closely for further signs of stability."
+          "content": "Consider accumulating BTC at current levels for long-term investment."
         }
       ],
       "errorMessage": null
     },
     "api_ai_news_sentiment": {
       "hasData": true,
-      "generatedAt": "2026-12-13T05:44:35.177264Z",
+      "generatedAt": "2026-12-13T06:05:04.561077Z",
       "compositeScore": "-0.106",
       "label": "NEUTRAL",
       "labelDisplay": "중립",
@@ -6593,7 +6614,7 @@
       "hasScoreHistoryChart": true,
       "scoreHistoryLabels": "[\"2026-06-17\",\"2026-06-18\",\"2026-06-19\",\"2026-06-20\",\"2026-06-21\",\"2026-06-22\",\"2026-06-23\",\"2026-06-24\",\"2026-06-25\",\"2026-06-26\",\"2026-06-27\",\"2026-06-28\",\"2026-06-29\",\"2026-06-30\",\"2026-07-01\",\"2026-07-02\",\"2026-07-03\",\"2026-07-04\",\"2026-07-05\",\"2026-07-06\",\"2026-07-07\",\"2026-07-08\",\"2026-07-09\",\"2026-07-10\",\"2026-07-11\",\"2026-07-12\",\"2026-07-13\",\"2026-07-14\",\"2026-07-15\",\"2026-07-16\",\"2026-07-17\",\"2026-07-18\",\"2026-07-19\",\"2026-07-20\",\"2026-07-21\",\"2026-07-22\",\"2026-07-23\",\"2026-07-24\",\"2026-07-25\",\"2026-07-26\",\"2026-07-27\",\"2026-07-28\",\"2026-07-29\",\"2026-07-30\",\"2026-07-31\",\"2026-08-01\",\"2026-08-02\",\"2026-08-03\",\"2026-08-04\",\"2026-08-05\",\"2026-08-06\",\"2026-08-07\",\"2026-08-08\",\"2026-08-09\",\"2026-08-10\",\"2026-08-11\",\"2026-08-12\",\"2026-08-13\",\"2026-08-14\",\"2026-08-15\",\"2026-08-16\",\"2026-08-17\",\"2026-08-18\",\"2026-08-19\",\"2026-08-20\",\"2026-08-21\",\"2026-08-22\",\"2026-08-23\",\"2026-08-24\",\"2026-08-25\",\"2026-08-26\",\"2026-08-27\",\"2026-08-28\",\"2026-08-29\",\"2026-08-30\",\"2026-08-31\",\"2026-09-01\",\"2026-09-02\",\"2026-09-03\",\"2026-09-04\",\"2026-09-05\",\"2026-09-06\",\"2026-09-07\",\"2026-09-08\",\"2026-09-09\",\"2026-09-10\",\"2026-09-11\",\"2026-09-12\",\"2026-09-13\",\"2026-09-14\",\"2026-09-15\",\"2026-09-16\",\"2026-09-17\",\"2026-09-18\",\"2026-09-19\",\"2026-09-20\",\"2026-09-21\",\"2026-09-22\",\"2026-09-23\",\"2026-09-24\",\"2026-09-25\",\"2026-09-26\",\"2026-09-27\",\"2026-09-28\",\"2026-09-29\",\"2026-09-30\",\"2026-10-01\",\"2026-10-02\",\"2026-10-03\",\"2026-10-04\",\"2026-10-05\",\"2026-10-06\",\"2026-10-07\",\"2026-10-08\",\"2026-10-09\",\"2026-10-10\",\"2026-10-11\",\"2026-10-12\",\"2026-10-13\",\"2026-10-14\",\"2026-10-15\",\"2026-10-16\",\"2026-10-17\",\"2026-10-18\",\"2026-10-19\",\"2026-10-20\",\"2026-10-21\",\"2026-10-22\",\"2026-10-23\",\"2026-10-24\",\"2026-10-25\",\"2026-10-26\",\"2026-10-27\",\"2026-10-28\",\"2026-10-29\",\"2026-10-30\",\"2026-10-31\",\"2026-11-01\",\"2026-11-02\",\"2026-11-03\",\"2026-11-04\",\"2026-11-05\",\"2026-11-06\",\"2026-11-07\",\"2026-11-08\",\"2026-11-09\",\"2026-11-10\",\"2026-11-11\",\"2026-11-12\",\"2026-11-13\",\"2026-11-14\",\"2026-11-15\",\"2026-11-16\",\"2026-11-17\",\"2026-11-18\",\"2026-11-19\",\"2026-11-20\",\"2026-11-21\",\"2026-11-22\",\"2026-11-23\",\"2026-11-24\",\"2026-11-25\",\"2026-11-26\",\"2026-11-27\",\"2026-11-28\",\"2026-11-29\",\"2026-11-30\",\"2026-12-01\",\"2026-12-02\",\"2026-12-03\",\"2026-12-04\",\"2026-12-05\",\"2026-12-06\",\"2026-12-07\",\"2026-12-08\",\"2026-12-09\",\"2026-12-10\",\"2026-12-11\",\"2026-12-12\",\"2026-12-13\"]",
       "scoreHistoryScores": "[81,64,65,65,65,63,82,62,63,64,63,65,66,66,65,67,65,68,67,65,64,65,65,78,65,64,63,60,65,63,65,64,67,64,64,74,66,63,63,63,60,59,60,62,65,79,65,65,65,68,69,69,70,69,66,62,62,62,63,62,63,61,64,64,64,63,62,62,61,62,61,61,61,60,62,61,63,60,62,61,62,65,62,61,60,61,59,60,60,61,61,57,61,62,59,60,60,59,59,61,62,60,60,59,57,59,59,61,62,60,60,59,61,59,60,59,61,59,60,61,60,61,59,60,58,60,61,64,59,61,57,57,58,59,61,62,62,61,61,59,58,61,59,61,58,59,58,58,61,59,61,64,67,66,67,67,84,67,66,68,62,64,83,66,83,82,82,82,65,64,63,66,63,69,67,64,66,66,67,66]",
-      "scoreHistoryBtcPrices": "[64509,64610,62981,63510,64255,63434,62735,62747,61102,59826,60112,60041,62619,62619,58726,59911,62619,62922,63070,63710,64059,63431,62206,64162,64104,63896,63875,62314,65001,64826,63790,63920,64835,64642,65234,66114,66138,65030,64167,64388,65286,63757,64042,64018,64879,62824,62897,63511,63585,64076,64620,64354,64920,64964,64896,63945,63566,63460,63474,63026,63073,62909,64482,64633,69549,73098,78193,77136,77617,78535,78612,78857,80158,77814,78205,77805,78150,77450,77350,81166,79641,79879,80326,76846,78150,78347,76662,77300,77282,76846,75951,76206,76269,76426,80872,81212,81408,86416,83931,84460,84520,84060,83931,84551,83528,83670,83535,84772,84476,84819,86434,85803,85503,83246,81814,82595,83000,83760,81470,83227,81821,82285,81601,81411,81470,80673,81470,84235,81274,80673,80811,80022,80200,80834,81300,78004,77326,77544,78455,76787,77474,80624,76267,75901,75823,74590,75344,73787,74025,71482,68368,61975,61939,61939,61939,61939,58952,61939,60210,61222,61239,59801,60577,60645,59373,60013,59613,59696,59817,59100,52893,45176,43315,46429,47428,47380,50212,46938,47568,47625]",
+      "scoreHistoryBtcPrices": "[64509,64610,62981,63510,64255,63434,62735,62747,61102,59826,60112,60041,62619,62619,58726,59911,62619,62922,63070,63710,64059,63431,62206,64162,64104,63896,63875,62314,65001,64826,63790,63920,64835,64642,65234,66114,66138,65030,64167,64388,65286,63757,64042,64018,64879,62824,62897,63511,63585,64076,64620,64354,64920,64964,64896,63945,63566,63460,63474,63026,63073,62909,64482,64633,69549,73098,78193,77136,77617,78535,78612,78857,80158,77814,78205,77805,78150,77450,77350,81166,79641,79879,80326,76846,78150,78347,76662,77300,77282,76846,75951,76206,76269,76426,80872,81212,81408,86416,83931,84460,84520,84060,83931,84551,83528,83670,83535,84772,84476,84819,86434,85803,85503,83246,81814,82595,83000,83760,81470,83227,81821,82285,81601,81411,81470,80673,81470,84235,81274,80673,80811,80022,80200,80834,81300,78004,77326,77544,78455,76787,77474,80624,76267,75901,75823,74590,75344,73787,74025,71482,68368,61975,61939,61939,61939,61939,58952,61939,60210,61222,61239,59801,60577,60645,59373,60013,59613,59696,59817,59100,52893,45176,43315,46429,47428,47380,50212,46938,46963,47625]",
       "scoreHistoryCount": 180,
       "hasData": true,
       "scoreHistoryProvisional": [
@@ -7676,14 +7697,14 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 195666.95,
-      "currentPrice": 48446.45,
-      "deviationPct": -75.24,
+      "currentPrice": 48437.21,
+      "deviationPct": -75.25,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
       "priceSource": "BINANCE_SPOT_LIVE",
       "priceSourceLabel": "바이낸스 현물 실시간",
-      "priceAsOf": "2026-12-13T14:46:16.583833+09:00",
+      "priceAsOf": "2026-12-13T15:22:20.160672+09:00",
       "isAvailable": true
     },
     "api_analysis_mayer_multiple": {
@@ -7872,16 +7893,16 @@
         0.671,
         0.712,
         0.667,
-        0.677,
+        0.668,
         0.679
       ],
       "hasData": true
     },
     "api_expert_sth_cost_basis": {
       "sthCostBasis": 65208.47,
-      "currentPrice": 48446.45,
-      "priceToSthRatio": 0.7429,
-      "premiumPct": -25.71,
+      "currentPrice": 48437.21,
+      "priceToSthRatio": 0.7428,
+      "premiumPct": -25.72,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
@@ -7891,7 +7912,7 @@
       "method": "온체인 실측 STH 실현가 (bitcoin-data.com)",
       "priceSource": "BINANCE_SPOT_LIVE",
       "priceSourceLabel": "바이낸스 현물 실시간",
-      "priceAsOf": "2026-12-13T14:46:18.790158+09:00"
+      "priceAsOf": "2026-12-13T15:22:21.318905+09:00"
     },
     "api_analysis_season_scores": {
       "btcSeasonScore": 52,
