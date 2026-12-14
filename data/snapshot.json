@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-14T13:08:29Z",
+  "updatedAt": "2026-12-14T13:28:36Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -61,9 +61,9 @@
       "historicalVolatility": "0.83",
       "btcClose": "47624.52",
       "macd": {
-        "macdLine": "-5035.69",
-        "signalLine": "-5356.37",
-        "histogram": "320.69",
+        "macdLine": "-5026.50",
+        "signalLine": "-5354.54",
+        "histogram": "328.03",
         "crossType": "NONE",
         "crossLabel": "크로스 없음",
         "bullish": false
@@ -3225,9 +3225,9 @@
     },
     "api_bitcoin_mempool": {
       "hasData": true,
-      "txCount": 85484,
-      "vsizeMb": "33.49",
-      "totalFeeBtc": "0.0480",
+      "txCount": 83826,
+      "vsizeMb": "33.26",
+      "totalFeeBtc": "0.0431",
       "congestionLevel": "혼잡 — 수수료 상승 중",
       "congestionClass": "text-yellow-400",
       "errorMessage": null
@@ -3237,15 +3237,15 @@
       "pools": [
         {
           "name": "Foundry USA",
-          "sharePct": "25.20"
+          "sharePct": "25.31"
         },
         {
           "name": "AntPool",
-          "sharePct": "22.03"
+          "sharePct": "22.13"
         },
         {
           "name": "F2Pool",
-          "sharePct": "13.73"
+          "sharePct": "13.63"
         },
         {
           "name": "SpiderPool",
@@ -3256,17 +3256,17 @@
           "sharePct": "9.12"
         }
       ],
-      "top3Concentration": "60.96",
+      "top3Concentration": "61.07",
       "signal": "집중도 위험 -- 51% 공격 리스크 상승",
       "signalClass": "text-red-400",
       "errorMessage": null
     },
     "api_bitcoin_lightning": {
       "hasData": true,
-      "channelCount": 32536,
-      "nodeCount": 16228,
-      "capacityBtc": "3753.4053",
-      "avgChannelSizeBtc": "0.115362",
+      "channelCount": 41080,
+      "nodeCount": 17438,
+      "capacityBtc": "4898.2676",
+      "avgChannelSizeBtc": "0.119237",
       "signal": "Lightning 초기 단계 -- 채택률 모니터링 필요",
       "signalClass": "text-gray-300",
       "errorMessage": null
@@ -4937,63 +4937,63 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "46783.40",
-      "openInterestUsd": "4928688108.57335950",
-      "longAccountRatio": "0.6774",
-      "shortAccountRatio": "0.3226",
-      "downsideLiquidationUsd": "3338693324.75",
-      "upsideLiquidationUsd": "1589994783.83",
+      "currentPrice": "46903.70",
+      "openInterestUsd": "4950070123.79280000",
+      "longAccountRatio": "0.6766",
+      "shortAccountRatio": "0.3234",
+      "downsideLiquidationUsd": "3349217445.76",
+      "upsideLiquidationUsd": "1600852678.03",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "42105.06",
+          "price": "42213.33",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1335477329.90"
+          "notionalUsd": "1339686978.30"
         },
         {
-          "price": "51461.74",
+          "price": "51594.07",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "635997913.53"
+          "notionalUsd": "640341071.21"
         },
         {
-          "price": "44912.06",
+          "price": "45027.55",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1168542663.66"
+          "notionalUsd": "1172226106.02"
         },
         {
-          "price": "48654.74",
+          "price": "48779.85",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "556498174.34"
+          "notionalUsd": "560298437.31"
         },
         {
-          "price": "45847.73",
+          "price": "45965.63",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "667738664.95"
+          "notionalUsd": "669843489.15"
         },
         {
-          "price": "47719.07",
+          "price": "47841.77",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "317998956.77"
+          "notionalUsd": "320170535.61"
         },
         {
-          "price": "46315.57",
+          "price": "46434.66",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "166934666.24"
+          "notionalUsd": "167460872.29"
         },
         {
-          "price": "47251.23",
+          "price": "47372.74",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "79499739.19"
+          "notionalUsd": "80042633.90"
         }
       ],
       "errorMessage": null
@@ -7697,14 +7697,14 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 195841.55,
-      "currentPrice": 46826.42,
-      "deviationPct": -76.09,
+      "currentPrice": 46789.98,
+      "deviationPct": -76.11,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
       "priceSource": "BINANCE_SPOT_LIVE",
       "priceSourceLabel": "바이낸스 현물 실시간",
-      "priceAsOf": "2026-12-14T22:08:28.648040+09:00",
+      "priceAsOf": "2026-12-14T22:28:33.602509+09:00",
       "isAvailable": true
     },
     "api_analysis_mayer_multiple": {
@@ -7900,9 +7900,9 @@
     },
     "api_expert_sth_cost_basis": {
       "sthCostBasis": 64709.89,
-      "currentPrice": 46826.42,
-      "priceToSthRatio": 0.7236,
-      "premiumPct": -27.64,
+      "currentPrice": 46789.98,
+      "priceToSthRatio": 0.7231,
+      "premiumPct": -27.69,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
@@ -7912,7 +7912,7 @@
       "method": "온체인 실측 STH 실현가 (bitcoin-data.com)",
       "priceSource": "BINANCE_SPOT_LIVE",
       "priceSourceLabel": "바이낸스 현물 실시간",
-      "priceAsOf": "2026-12-14T22:08:28.711017+09:00"
+      "priceAsOf": "2026-12-14T22:28:35.321450+09:00"
     },
     "api_analysis_season_scores": {
       "btcSeasonScore": 52,
