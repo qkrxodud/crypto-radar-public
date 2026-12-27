@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-27T19:52:29Z",
+  "updatedAt": "2026-12-27T20:12:37Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -61,9 +61,9 @@
       "historicalVolatility": "0.88",
       "btcClose": "49304.43",
       "macd": {
-        "macdLine": "-1820.26",
-        "signalLine": "-3103.49",
-        "histogram": "1283.23",
+        "macdLine": "-1830.62",
+        "signalLine": "-3105.56",
+        "histogram": "1274.94",
         "crossType": "NONE",
         "crossLabel": "크로스 없음",
         "bullish": false
@@ -3245,9 +3245,9 @@
     },
     "api_bitcoin_mempool": {
       "hasData": true,
-      "txCount": 169412,
-      "vsizeMb": "44.57",
-      "totalFeeBtc": "0.0590",
+      "txCount": 169349,
+      "vsizeMb": "44.61",
+      "totalFeeBtc": "0.0606",
       "congestionLevel": "극혼잡 — 수수료 급등 구간",
       "congestionClass": "text-red-400",
       "errorMessage": null
@@ -3257,26 +3257,26 @@
       "pools": [
         {
           "name": "Foundry USA",
-          "sharePct": "25.80"
+          "sharePct": "25.77"
         },
         {
           "name": "AntPool",
-          "sharePct": "20.18"
+          "sharePct": "20.15"
         },
         {
           "name": "F2Pool",
-          "sharePct": "17.20"
+          "sharePct": "16.96"
         },
         {
           "name": "SpiderPool",
-          "sharePct": "10.14"
+          "sharePct": "10.13"
         },
         {
           "name": "ViaBTC",
-          "sharePct": "8.05"
+          "sharePct": "8.15"
         }
       ],
-      "top3Concentration": "63.18",
+      "top3Concentration": "62.88",
       "signal": "집중도 위험 -- 51% 공격 리스크 상승",
       "signalClass": "text-red-400",
       "errorMessage": null
@@ -4957,63 +4957,63 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "50188.80",
-      "openInterestUsd": "6004498072.00687000",
-      "longAccountRatio": "0.5608",
-      "shortAccountRatio": "0.4392",
-      "downsideLiquidationUsd": "3367322518.78",
-      "upsideLiquidationUsd": "2637175553.23",
+      "currentPrice": "50062.00",
+      "openInterestUsd": "5986661882.67100000",
+      "longAccountRatio": "0.5599",
+      "shortAccountRatio": "0.4401",
+      "downsideLiquidationUsd": "3351931988.11",
+      "upsideLiquidationUsd": "2634729894.56",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "45169.92",
+          "price": "45055.80",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1346929007.51"
+          "notionalUsd": "1340772795.24"
         },
         {
-          "price": "55207.68",
+          "price": "55068.20",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "1054870221.29"
+          "notionalUsd": "1053891957.83"
         },
         {
-          "price": "48181.25",
+          "price": "48059.52",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1178562881.57"
+          "notionalUsd": "1173176195.84"
         },
         {
-          "price": "52196.35",
+          "price": "52064.48",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "923011443.63"
+          "notionalUsd": "922155463.10"
         },
         {
-          "price": "49185.02",
+          "price": "49060.76",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "673464503.76"
+          "notionalUsd": "670386397.62"
         },
         {
-          "price": "51192.58",
+          "price": "51063.24",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "527435110.65"
+          "notionalUsd": "526945978.91"
         },
         {
-          "price": "49686.91",
+          "price": "49561.38",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "168366125.94"
+          "notionalUsd": "167596599.41"
         },
         {
-          "price": "50690.69",
+          "price": "50562.62",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "131858777.66"
+          "notionalUsd": "131736494.73"
         }
       ],
       "errorMessage": null
@@ -6515,14 +6515,21 @@
     },
     "api_ai_news_sentiment": {
       "hasData": true,
-      "generatedAt": "2026-12-27T19:12:10.014999Z",
-      "compositeScore": "-0.150",
-      "label": "NEUTRAL",
-      "labelDisplay": "중립",
-      "labelHexColor": "#FBBF24",
+      "generatedAt": "2026-12-27T20:12:36.149162Z",
+      "compositeScore": "-0.206",
+      "label": "NEGATIVE",
+      "labelDisplay": "부정",
+      "labelHexColor": "#F97316",
       "scoredCount": 16,
       "modelName": "gpt-4o-mini",
       "items": [
+        {
+          "title": "How to talk to journalists: State of Crypto",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+          "publishedAt": "2026-12-27T19:30:00Z",
+          "score": "0.0"
+        },
         {
           "title": "Bitcoinâs 'Santa rally' reputation is mostly a myth, an 11-year review finds",
           "source": "CoinDesk",
@@ -6542,7 +6549,7 @@
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
           "publishedAt": "2026-12-26T02:00:00Z",
-          "score": "-0.2"
+          "score": "-0.3"
         },
         {
           "title": "Inside Venice, bitcoin pioneer Erik Voorheesâ $1 billion private AI company",
@@ -6556,7 +6563,7 @@
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
           "publishedAt": "2026-12-25T15:00:00Z",
-          "score": "0.0"
+          "score": "0.1"
         },
         {
           "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
@@ -6573,25 +6580,18 @@
           "score": "0.5"
         },
         {
-          "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
-          "publishedAt": "2026-12-25T12:30:00Z",
-          "score": "0.4"
-        },
-        {
           "title": "The $10B question: Where is crypto safe after 2026?",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-27T18:00:00Z",
-          "score": "-0.3"
+          "score": "-0.2"
         },
         {
           "title": "The West is building walls. Build your plan B first",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-27T14:00:00Z",
-          "score": "-0.1"
+          "score": "-0.3"
         },
         {
           "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
@@ -6605,35 +6605,35 @@
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-26T18:00:00Z",
-          "score": "0.1"
+          "score": "0.4"
         },
         {
           "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-26T12:00:00Z",
-          "score": "-0.4"
+          "score": "-0.5"
         },
         {
           "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-25T21:50:46Z",
-          "score": "-0.5"
+          "score": "-0.6"
         },
         {
           "title": "Bitcoin went mainstream, but can it stay revolutionary?",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-25T18:00:00Z",
-          "score": "0.3"
+          "score": "0.0"
         },
         {
           "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-25T16:04:58Z",
-          "score": "-0.2"
+          "score": "-0.4"
         }
       ],
       "errorMessage": null
@@ -7725,14 +7725,14 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 198299.45,
-      "currentPrice": 50200.01,
-      "deviationPct": -74.68,
+      "currentPrice": 50086.22,
+      "deviationPct": -74.74,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
       "priceSource": "BINANCE_SPOT_LIVE",
       "priceSourceLabel": "바이낸스 현물 실시간",
-      "priceAsOf": "2026-12-28T04:52:28.193570+09:00",
+      "priceAsOf": "2026-12-28T05:12:36.214237+09:00",
       "isAvailable": true
     },
     "api_analysis_mayer_multiple": {
@@ -7928,9 +7928,9 @@
     },
     "api_expert_sth_cost_basis": {
       "sthCostBasis": 58010.7,
-      "currentPrice": 50200.01,
-      "priceToSthRatio": 0.8654,
-      "premiumPct": -13.46,
+      "currentPrice": 50086.22,
+      "priceToSthRatio": 0.8634,
+      "premiumPct": -13.66,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
@@ -7940,7 +7940,7 @@
       "method": "온체인 실측 STH 실현가 (bitcoin-data.com)",
       "priceSource": "BINANCE_SPOT_LIVE",
       "priceSourceLabel": "바이낸스 현물 실시간",
-      "priceAsOf": "2026-12-28T04:52:28.255052+09:00"
+      "priceAsOf": "2026-12-28T05:12:36.267199+09:00"
     },
     "api_analysis_season_scores": {
       "btcSeasonScore": 62,
