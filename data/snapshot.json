@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-28T21:02:19Z",
+  "updatedAt": "2026-12-28T21:22:38Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -61,9 +61,9 @@
       "historicalVolatility": "0.88",
       "btcClose": "49171.55",
       "macd": {
-        "macdLine": "-1716.68",
-        "signalLine": "-2847.66",
-        "histogram": "1130.97",
+        "macdLine": "-1703.02",
+        "signalLine": "-2844.92",
+        "histogram": "1141.90",
         "crossType": "NONE",
         "crossLabel": "크로스 없음",
         "bullish": false
@@ -3252,42 +3252,21 @@
       "hasData": true
     },
     "api_bitcoin_mempool": {
-      "hasData": true,
-      "txCount": 190770,
-      "vsizeMb": "47.83",
-      "totalFeeBtc": "0.0759",
-      "congestionLevel": "극혼잡 — 수수료 급등 구간",
-      "congestionClass": "text-red-400",
-      "errorMessage": null
+      "hasData": false,
+      "txCount": null,
+      "vsizeMb": null,
+      "totalFeeBtc": null,
+      "congestionLevel": null,
+      "congestionClass": null,
+      "errorMessage": "No mempool data available"
     },
     "api_bitcoin_mining_pools": {
-      "hasData": true,
-      "pools": [
-        {
-          "name": "Foundry USA",
-          "sharePct": "26.22"
-        },
-        {
-          "name": "AntPool",
-          "sharePct": "20.50"
-        },
-        {
-          "name": "F2Pool",
-          "sharePct": "16.75"
-        },
-        {
-          "name": "SpiderPool",
-          "sharePct": "9.78"
-        },
-        {
-          "name": "ViaBTC",
-          "sharePct": "8.32"
-        }
-      ],
-      "top3Concentration": "63.47",
-      "signal": "집중도 위험 -- 51% 공격 리스크 상승",
-      "signalClass": "text-red-400",
-      "errorMessage": null
+      "hasData": false,
+      "pools": null,
+      "top3Concentration": null,
+      "signal": null,
+      "signalClass": null,
+      "errorMessage": "No mining pool data available"
     },
     "api_bitcoin_lightning": {
       "hasData": false,
@@ -4965,63 +4944,63 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "48674.30",
-      "openInterestUsd": "5721734518.14140000",
-      "longAccountRatio": "0.6347",
-      "shortAccountRatio": "0.3653",
-      "downsideLiquidationUsd": "3631584898.66",
-      "upsideLiquidationUsd": "2090149619.48",
+      "currentPrice": "48829.10",
+      "openInterestUsd": "5737965335.48455400",
+      "longAccountRatio": "0.6353",
+      "shortAccountRatio": "0.3647",
+      "downsideLiquidationUsd": "3645329377.63",
+      "upsideLiquidationUsd": "2092635957.85",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "43806.87",
+          "price": "43946.19",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1452633959.47"
+          "notionalUsd": "1458131751.05"
         },
         {
-          "price": "53541.73",
+          "price": "53712.01",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "836059847.79"
+          "notionalUsd": "837054383.14"
         },
         {
-          "price": "46727.33",
+          "price": "46875.94",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1271054714.53"
+          "notionalUsd": "1275865282.17"
         },
         {
-          "price": "50621.27",
+          "price": "50782.26",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "731552366.82"
+          "notionalUsd": "732422585.25"
         },
         {
-          "price": "47700.81",
+          "price": "47852.52",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "726316979.73"
+          "notionalUsd": "729065875.53"
         },
         {
-          "price": "49647.79",
+          "price": "49805.68",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "418029923.90"
+          "notionalUsd": "418527191.57"
         },
         {
-          "price": "48187.56",
+          "price": "48340.81",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "181579244.93"
+          "notionalUsd": "182266468.88"
         },
         {
-          "price": "49161.04",
+          "price": "49317.39",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "104507480.97"
+          "notionalUsd": "104631797.89"
         }
       ],
       "errorMessage": null
@@ -6531,20 +6510,27 @@
     },
     "api_ai_news_sentiment": {
       "hasData": true,
-      "generatedAt": "2026-12-28T20:21:57.998025Z",
-      "compositeScore": "-0.219",
-      "label": "NEGATIVE",
-      "labelDisplay": "부정",
-      "labelHexColor": "#F97316",
+      "generatedAt": "2026-12-28T21:05:03.156533Z",
+      "compositeScore": "-0.156",
+      "label": "NEUTRAL",
+      "labelDisplay": "중립",
+      "labelHexColor": "#FBBF24",
       "scoredCount": 16,
       "modelName": "gpt-4o-mini",
       "items": [
+        {
+          "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+          "publishedAt": "2026-12-28T20:34:24Z",
+          "score": "0.5"
+        },
         {
           "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
           "publishedAt": "2026-12-28T10:20:49Z",
-          "score": "-0.5"
+          "score": "-0.4"
         },
         {
           "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
@@ -6579,7 +6565,7 @@
           "source": "CoinDesk",
           "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
           "publishedAt": "2026-12-28T05:08:50Z",
-          "score": "0.1"
+          "score": "-0.5"
         },
         {
           "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
@@ -6589,53 +6575,53 @@
           "score": "-0.6"
         },
         {
-          "title": "How to talk to journalists: State of Crypto",
-          "source": "CoinDesk",
-          "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
-          "publishedAt": "2026-12-27T19:30:00Z",
-          "score": "0.0"
+          "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+          "source": "CoinTelegraph",
+          "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedAt": "2026-12-28T20:56:12Z",
+          "score": "0.3"
         },
         {
           "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-28T19:40:06Z",
-          "score": "-0.2"
+          "score": "0.0"
         },
         {
           "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-28T19:17:10Z",
-          "score": "-0.4"
+          "score": "-0.8"
         },
         {
           "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-28T16:43:29Z",
-          "score": "-0.5"
+          "score": "-0.4"
         },
         {
           "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-28T14:17:03Z",
-          "score": "-0.1"
+          "score": "-0.2"
         },
         {
           "title": "Vietnam grants first crypto exchange license to SCEX",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-28T13:48:41Z",
-          "score": "0.4"
+          "score": "0.6"
         },
         {
           "title": "Here’s what happened in crypto today",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-28T13:30:05Z",
-          "score": "0.0"
+          "score": "0.1"
         },
         {
           "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
@@ -6643,13 +6629,6 @@
           "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-28T13:02:24Z",
           "score": "-0.3"
-        },
-        {
-          "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-12-28T12:16:09Z",
-          "score": "-0.6"
         }
       ],
       "errorMessage": null
@@ -7741,14 +7720,14 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 198475.99,
-      "currentPrice": 48669.64,
-      "deviationPct": -75.48,
+      "currentPrice": 48788.6,
+      "deviationPct": -75.42,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
       "priceSource": "BINANCE_SPOT_LIVE",
       "priceSourceLabel": "바이낸스 현물 실시간",
-      "priceAsOf": "2026-12-29T06:02:18.424637+09:00",
+      "priceAsOf": "2026-12-29T06:22:37.615980+09:00",
       "isAvailable": true
     },
     "api_analysis_mayer_multiple": {
@@ -7944,9 +7923,9 @@
     },
     "api_expert_sth_cost_basis": {
       "sthCostBasis": 57716.18,
-      "currentPrice": 48669.64,
-      "priceToSthRatio": 0.8433,
-      "premiumPct": -15.67,
+      "currentPrice": 48788.6,
+      "priceToSthRatio": 0.8453,
+      "premiumPct": -15.47,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
@@ -7956,7 +7935,7 @@
       "method": "온체인 실측 STH 실현가 (bitcoin-data.com)",
       "priceSource": "BINANCE_SPOT_LIVE",
       "priceSourceLabel": "바이낸스 현물 실시간",
-      "priceAsOf": "2026-12-29T06:02:18.493710+09:00"
+      "priceAsOf": "2026-12-29T06:22:37.696330+09:00"
     },
     "api_analysis_season_scores": {
       "btcSeasonScore": 62,
