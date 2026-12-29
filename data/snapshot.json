@@ -1,6 +1,6 @@
 {
   "hasData": true,
-  "updatedAt": "2026-12-29T01:04:00Z",
+  "updatedAt": "2026-12-29T01:24:06Z",
   "data": {
     "api_dashboard": {
       "hasData": true,
@@ -61,17 +61,17 @@
       "historicalVolatility": "0.88",
       "btcClose": "49073.02",
       "macd": {
-        "macdLine": "-1521.15",
-        "signalLine": "-2582.86",
-        "histogram": "1061.71",
+        "macdLine": "-1506.29",
+        "signalLine": "-2579.89",
+        "histogram": "1073.60",
         "crossType": "NONE",
         "crossLabel": "크로스 없음",
         "bullish": false
       },
       "adx": {
         "adx": "26.5",
-        "plusDi": "21.3",
-        "minusDi": "24.8",
+        "plusDi": "21.2",
+        "minusDi": "24.7",
         "strength": "MODERATE_DOWN",
         "strengthLabel": "보통 하락 추세",
         "trending": true
@@ -3261,9 +3261,9 @@
     },
     "api_bitcoin_mempool": {
       "hasData": true,
-      "txCount": 177993,
-      "vsizeMb": "45.61",
-      "totalFeeBtc": "0.0638",
+      "txCount": 179161,
+      "vsizeMb": "45.98",
+      "totalFeeBtc": "0.0713",
       "congestionLevel": "극혼잡 — 수수료 급등 구간",
       "congestionClass": "text-red-400",
       "errorMessage": null
@@ -3299,10 +3299,10 @@
     },
     "api_bitcoin_lightning": {
       "hasData": true,
-      "channelCount": 41087,
-      "nodeCount": 17437,
-      "capacityBtc": "4896.6034",
-      "avgChannelSizeBtc": "0.119176",
+      "channelCount": 32536,
+      "nodeCount": 16228,
+      "capacityBtc": "3753.4053",
+      "avgChannelSizeBtc": "0.115362",
       "signal": "Lightning 초기 단계 -- 채택률 모니터링 필요",
       "signalClass": "text-gray-300",
       "errorMessage": null
@@ -4973,63 +4973,63 @@
     },
     "api_dashboard_liquidation_heatmap": {
       "hasData": true,
-      "currentPrice": "48815.70",
-      "openInterestUsd": "5779890890.03460000",
-      "longAccountRatio": "0.6191",
-      "shortAccountRatio": "0.3809",
-      "downsideLiquidationUsd": "3578330450.02",
-      "upsideLiquidationUsd": "2201560440.01",
+      "currentPrice": "49010.60",
+      "openInterestUsd": "5791831685.41500000",
+      "longAccountRatio": "0.6200",
+      "shortAccountRatio": "0.3800",
+      "downsideLiquidationUsd": "3590935644.96",
+      "upsideLiquidationUsd": "2200896040.46",
       "cascadeDirection": "DOWNSIDE",
       "cascadeLabel": "하락 청산 위험",
       "cascadeDescription": "롱 포지션 편중 — 가격 하락 시 롱 청산 캐스케이드 위험",
       "levels": [
         {
-          "price": "43934.13",
+          "price": "44109.54",
           "side": "LONG",
           "leverage": 10,
-          "notionalUsd": "1431332180.01"
+          "notionalUsd": "1436374257.98"
         },
         {
-          "price": "53697.27",
+          "price": "53911.66",
           "side": "SHORT",
           "leverage": 10,
-          "notionalUsd": "880624176.01"
+          "notionalUsd": "880358416.18"
         },
         {
-          "price": "46863.07",
+          "price": "47050.18",
           "side": "LONG",
           "leverage": 25,
-          "notionalUsd": "1252415657.51"
+          "notionalUsd": "1256827475.74"
         },
         {
-          "price": "50768.33",
+          "price": "50971.02",
           "side": "SHORT",
           "leverage": 25,
-          "notionalUsd": "770546154.00"
+          "notionalUsd": "770313614.16"
         },
         {
-          "price": "47839.39",
+          "price": "48030.39",
           "side": "LONG",
           "leverage": 50,
-          "notionalUsd": "715666090.00"
+          "notionalUsd": "718187128.99"
         },
         {
-          "price": "49792.01",
+          "price": "49990.81",
           "side": "SHORT",
           "leverage": 50,
-          "notionalUsd": "440312088.00"
+          "notionalUsd": "440179208.09"
         },
         {
-          "price": "48327.54",
+          "price": "48520.49",
           "side": "LONG",
           "leverage": 100,
-          "notionalUsd": "178916522.50"
+          "notionalUsd": "179546782.25"
         },
         {
-          "price": "49303.86",
+          "price": "49500.71",
           "side": "SHORT",
           "leverage": 100,
-          "notionalUsd": "110078022.00"
+          "notionalUsd": "110044802.02"
         }
       ],
       "errorMessage": null
@@ -6547,11 +6547,11 @@
     },
     "api_ai_news_sentiment": {
       "hasData": true,
-      "generatedAt": "2026-12-29T00:05:03.072997Z",
-      "compositeScore": "-0.144",
-      "label": "NEUTRAL",
-      "labelDisplay": "중립",
-      "labelHexColor": "#FBBF24",
+      "generatedAt": "2026-12-29T01:05:03.119169Z",
+      "compositeScore": "-0.213",
+      "label": "NEGATIVE",
+      "labelDisplay": "부정",
+      "labelHexColor": "#F97316",
       "scoredCount": 16,
       "modelName": "gpt-4o-mini",
       "items": [
@@ -6612,18 +6612,25 @@
           "score": "-0.6"
         },
         {
+          "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+          "source": "CoinTelegraph",
+          "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedAt": "2026-12-29T00:20:45Z",
+          "score": "-0.4"
+        },
+        {
           "title": "Here’s what happened in crypto today",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-28T21:59:07Z",
-          "score": "0.0"
+          "score": "0.1"
         },
         {
           "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-28T21:14:45Z",
-          "score": "0.1"
+          "score": "0.0"
         },
         {
           "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
@@ -6644,28 +6651,21 @@
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-28T19:17:10Z",
-          "score": "-0.8"
+          "score": "-0.6"
         },
         {
           "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-28T16:43:29Z",
-          "score": "-0.4"
+          "score": "-0.5"
         },
         {
           "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
           "source": "CoinTelegraph",
           "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "publishedAt": "2026-12-28T14:17:03Z",
-          "score": "-0.1"
-        },
-        {
-          "title": "Vietnam grants first crypto exchange license to SCEX",
-          "source": "CoinTelegraph",
-          "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedAt": "2026-12-28T13:48:41Z",
-          "score": "0.6"
+          "score": "-0.3"
         }
       ],
       "errorMessage": null
@@ -7757,14 +7757,14 @@
       "color": "#1a5c32",
       "action": "분할 매수",
       "regressionPrice": 198475.99,
-      "currentPrice": 48949.76,
-      "deviationPct": -75.34,
+      "currentPrice": 49099.53,
+      "deviationPct": -75.26,
       "isOversold": true,
       "isBubble": false,
       "isFairValue": false,
       "priceSource": "BINANCE_SPOT_LIVE",
       "priceSourceLabel": "바이낸스 현물 실시간",
-      "priceAsOf": "2026-12-29T10:03:59.204349+09:00",
+      "priceAsOf": "2026-12-29T10:24:05.242660+09:00",
       "isAvailable": true
     },
     "api_analysis_mayer_multiple": {
@@ -7960,9 +7960,9 @@
     },
     "api_expert_sth_cost_basis": {
       "sthCostBasis": 57716.18,
-      "currentPrice": 48949.76,
-      "priceToSthRatio": 0.8481,
-      "premiumPct": -15.19,
+      "currentPrice": 49099.53,
+      "priceToSthRatio": 0.8507,
+      "premiumPct": -14.93,
       "signal": {
         "name": "BELOW_BAND",
         "description": "STH 원가 디스카운트 — 저점 매집 구간"
@@ -7972,7 +7972,7 @@
       "method": "온체인 실측 STH 실현가 (bitcoin-data.com)",
       "priceSource": "BINANCE_SPOT_LIVE",
       "priceSourceLabel": "바이낸스 현물 실시간",
-      "priceAsOf": "2026-12-29T10:03:59.276593+09:00"
+      "priceAsOf": "2026-12-29T10:24:05.332328+09:00"
     },
     "api_analysis_season_scores": {
       "btcSeasonScore": 52,
